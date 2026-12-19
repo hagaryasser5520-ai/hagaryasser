@@ -14,18 +14,21 @@
   <meta property="og:description" content="Practical pharmacy SEO for independent pharmacies. Rank in Google Maps, build FDA-compliant service pages, and win local prescription transfers.">
   <meta property="og:url" content="https://www.hagaryasser.com/blog/pharmacy-seo-for-independent-pharmacies/">
   <meta property="og:image" content="https://www.hagaryasser.com/blog/pharmacy-seo-for-independent-pharmacies/featured.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
   <meta property="article:published_time" content="2026-12-19">
   <meta property="article:modified_time" content="2026-12-19">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" sizes="96x96" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#14213D">
   <meta name="twitter:title" content="Pharmacy SEO for Independent Pharmacies: A 2026 Guide">
   <meta name="twitter:description" content="Practical pharmacy SEO for independent pharmacies. Rank in Google Maps, build FDA-compliant service pages, and win local prescription transfers.">
   <meta name="twitter:image" content="https://www.hagaryasser.com/blog/pharmacy-seo-for-independent-pharmacies/featured.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -33,24 +36,26 @@
       theme: {
         extend: {
           colors: {
-            brandNavy: '#0B1D36',
-            brandNavyLight: '#132B4F',
-            brandSlate: '#1E293B',
-            brandMuted: '#475569',
-            brandAmber: '#D9822B',
-            brandAmberSoft: '#FDF8F2',
-            brandAmberBorder: '#F0DEC6',
+            brandNavy: '#14213D',
+            brandNavyLight: '#0C1428',
+            brandSlate: '#34405A',
+            brandMuted: '#4A5570',
+            brandAmber: '#C8243A',
+            brandAmberSoft: '#F4F6FA',
+            brandAmberBorder: '#E3E6EE',
             brandTeal: '#0F766E',
             brandTealSoft: '#F0FDFA',
             brandTealBorder: '#CCFBF1',
-            brandCrimson: '#B91C1C',
+            brandCrimson: '#C8243A',
             brandCrimsonSoft: '#FEF2F2',
             brandCrimsonBorder: '#FECACA',
-            brandSurface: '#FAF9F6'
+            brandSurface: '#FFFFFF',
+            brandRedDark: '#A51E33',
+            brandGold: '#E2A03F'
           },
           fontFamily: {
-            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
-            body: ['"Inter"', 'sans-serif']
+            heading: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            body: ['Figtree', 'system-ui', 'sans-serif']
           }
         }
       }
@@ -58,75 +63,60 @@
   </script>
 
   <style>
-    html {
-      scroll-behavior: smooth;
-    }
-    body {
-      background-color: #FAF9F6;
-      color: #1E293B;
-      font-family: 'Inter', sans-serif;
-      font-size: 17px;
-      line-height: 1.78;
-      -webkit-font-smoothing: antialiased;
-    }
-    h1, h2, h3, h4, .font-heading {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      color: #0B1D36;
-    }
-    .article-prose p {
-      margin-bottom: 1.35rem;
-      color: #1E293B;
-    }
-    .article-prose h2 {
-      font-size: 1.65rem;
-      line-height: 1.3;
-      font-weight: 800;
-      margin-top: 3rem;
-      margin-bottom: 1rem;
-      scroll-margin-top: 6rem;
-      letter-spacing: -0.015em;
-    }
-    .article-prose h3 {
-      font-size: 1.22rem;
-      line-height: 1.4;
-      font-weight: 700;
-      margin-top: 2rem;
-      margin-bottom: 0.75rem;
-      color: #0B1D36;
-    }
-    .article-prose a.inline-link {
-      color: #0B1D36;
-      font-weight: 600;
-      text-decoration: underline;
-      text-decoration-color: #D9822B;
-      text-decoration-thickness: 2px;
-      text-underline-offset: 3px;
-      transition: all 0.2s ease;
-    }
-    .article-prose a.inline-link:hover {
-      color: #D9822B;
-      background-color: #FDF8F2;
-    }
-    .toc-link {
-      transition: all 0.2s ease;
-      border-left: 2px solid transparent;
-    }
-    .toc-link.active {
-      color: #0B1D36;
-      font-weight: 600;
-      border-left-color: #D9822B;
-      background-color: #FDF8F2;
-    }
-    details > summary {
-      list-style: none;
-    }
-    details > summary::-webkit-details-marker {
-      display: none;
-    }
-    details[open] .faq-chevron {
-      transform: rotate(180deg);
-    }
-  </style>
+:root{--navy:#14213D;--navy-d:#0C1428;--red:#C8243A;--red-d:#A51E33;--gold:#E2A03F;--gold-l:#F3C77A;--text:#34405A;--muted:#4A5570;--rule:#E3E6EE;--mist:#F4F6FA;--serif:'Cormorant Garamond',Georgia,serif;--sans:Figtree,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#fff;color:var(--navy);font-family:var(--sans);overflow-x:clip}
+img{max-width:100%}
+a{color:var(--navy)}a:hover{color:var(--red)}
+h1,h2,h3{font-variant-numeric:lining-nums;text-wrap:balance}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed var(--red);outline-offset:4px}
+.wm{font-family:var(--serif);font-weight:700;line-height:1;white-space:nowrap}
+.tw{position:relative;display:inline-block;width:.583em;height:.871em;vertical-align:-.088em;margin-left:-.04em}
+.tw img{display:block;width:100%;height:100%}
+.go-in{animation:rise 1.5s cubic-bezier(.6,.1,.2,1)}
+.shine{position:absolute;inset:0;opacity:0;background:linear-gradient(0deg,transparent 0%,transparent 38%,#FFF4D6 50%,transparent 62%,transparent 100%);background-size:100% 300%;background-position:0 0;animation:shine 2.4s ease-in-out 1.4s 1;-webkit-mask:url(/brand/T-lines.png) 0 0/100% 100% no-repeat;mask:url(/brand/T-lines.png) 0 0/100% 100% no-repeat}
+.oto{margin-left:-.14em}
+.mk{background:linear-gradient(transparent 58%,rgba(200,36,58,.2) 58%,rgba(200,36,58,.2) 90%,transparent 90%)}
+.amp{font-family:var(--sans);font-weight:500;font-style:normal;font-size:.78em}
+.pw{position:relative;display:inline-block;font:italic 600 30px/1 var(--serif);color:var(--red);white-space:nowrap;animation:pw 12.6s ease-in-out infinite backwards}
+.stack{display:grid}.stack>*{grid-area:1/1;justify-self:center}
+#q::after{content:"";display:inline-block;width:2px;height:1.1em;background:var(--red);vertical-align:-3px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes shine{0%{background-position:0 0;opacity:1}95%{background-position:0 100%;opacity:1}100%{background-position:0 100%;opacity:0}}
+@keyframes pw{0%{opacity:0;transform:translateY(10px)}6%,28%{opacity:1;transform:none}36%,100%{opacity:0;transform:translateY(-6px)}}
+@keyframes blink{50%{opacity:0}}
+
+/* top bar */
+.topbar{background:var(--navy);padding:0 5%;position:sticky;top:0;z-index:20}
+.topbar .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.plaque{align-self:flex-start;margin-bottom:-46px;display:flex;flex-direction:column;align-items:center;gap:10px;padding:20px 30px 16px;background:var(--navy);border-bottom:4px solid var(--red);border-radius:0 0 22px 22px;text-decoration:none;font-size:62px;box-shadow:0 22px 30px -20px rgba(20,33,61,.55)}
+.plaque .tag{font:600 11.5px/1 var(--sans);letter-spacing:.3em;color:var(--gold)}
+.links{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap;padding:18px 0}
+.links a{padding:10px 11px;font-size:16px;color:#D6DBE7;text-decoration:none}
+.links a:hover,.links a[aria-current=page]{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:8px}
+.navcta{margin-left:auto;display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff!important;font-size:15px;font-weight:600;text-decoration:none;flex:none}
+.menu{display:none;position:relative}
+.menu summary{list-style:none;cursor:pointer;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.35);color:#fff}
+.menu summary::-webkit-details-marker{display:none}
+.menu nav{position:absolute;right:0;top:54px;min-width:220px;background:#fff;border-radius:14px;box-shadow:0 24px 40px -18px rgba(20,33,61,.5);padding:8px;display:grid}
+.menu nav a{padding:12px 14px;border-radius:10px;text-decoration:none;font-size:16px;color:var(--navy)}
+.menu nav a:hover{background:var(--mist)}
+@media(max-width:1120px){.links{display:none}.menu{display:block}.navcta{margin-left:auto}}
+@media(max-width:820px){.plaque{font-size:34px;padding:12px 16px 10px;margin-bottom:-28px;gap:7px}.plaque .tag{font-size:8.5px;letter-spacing:.2em}.navcta{padding:0 16px;font-size:14px}}
+body{font-size:17px;line-height:1.75;color:#34405A;-webkit-font-smoothing:antialiased}
+.font-heading,h1,h2,h3,h4{font-family:var(--serif);color:var(--navy);font-variant-numeric:lining-nums}
+.article-prose p{margin-bottom:1.35rem;color:#34405A}
+.article-prose h1{font-weight:700;letter-spacing:-.01em}
+.article-prose h2{font-size:2.15rem;line-height:1.15;font-weight:700;margin-top:3rem;margin-bottom:1rem;scroll-margin-top:7rem}
+.article-prose h3{font-size:1.55rem;line-height:1.25;font-weight:700;margin-top:2rem;margin-bottom:.75rem}
+.article-prose a.inline-link{color:var(--navy);font-weight:600;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px;transition:all .2s ease}
+.article-prose a.inline-link:hover{color:var(--red);background:var(--mist)}
+.toc-link{transition:all .2s ease;border-left:2px solid transparent}
+.toc-link.active{color:var(--navy);font-weight:600;border-left-color:var(--red);background:var(--mist)}
+details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+details[open] .faq-chevron{transform:rotate(180deg)}
+</style>
 
   <script type="application/ld+json">
   {
@@ -169,18 +159,7 @@
         "@id": "https://www.hagaryasser.com/#hagar-toto",
         "name": "Hagar Toto, PharmD",
         "jobTitle": "Pharmacist, Medical Writer & Healthcare SEO Strategist",
-        "url": "https://www.hagaryasser.com/",
-        "sameAs": [
-          "https://www.linkedin.com/in/hagar-yasser/"
-        ],
-        "knowsAbout": [
-          "Pharmacy SEO",
-          "Medical Writing",
-          "Independent Community Pharmacies",
-          "FDA Section 502 Compliance",
-          "HIPAA Privacy Rule",
-          "Healthcare Answer Engine Optimization"
-        ]
+        "url": "https://www.hagaryasser.com/"
       },
       {
         "@type": "FAQPage",
@@ -199,7 +178,7 @@
             "name": "Can a single-store independent pharmacy outrank CVS and Walgreens on Google?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, independent pharmacies regularly outrank national chains in both the local Map Pack and neighborhood service searches. Corporate chains rely on thin store-locator templates and often carry low local star ratings. Publishing dedicated clinical pages and earning recent patient reviews gives community stores a clear local edge."
+              "text": "Yes, independent pharmacies regularly outrank national chains in both the local Map Pack and neighborhood service searches. Corporate chains rely on thin store-locator templates and often carry low local star ratings. Publishing dedicated clinical pages and earning recent patient reviews gives community stores a decisive local edge."
             }
           },
           {
@@ -207,7 +186,7 @@
             "name": "Does pharmacy SEO for independent pharmacies work without running Google Ads?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, organic local SEO generates steady prescription transfers and phone calls without paying for every click. Paid search ads restrict healthcare targeting for many prescription terms and stop delivering patients once you pause your budget. Organic Map Pack rankings and clinical service pages build lasting value over time."
+              "text": "Yes, organic local SEO generates steady prescription transfers and phone calls without paying for every click. Paid search ads can restrict healthcare targeting for prescription terms and stop delivering patients the moment you pause your budget. Organic Map Pack rankings and clinical service pages compound in value over time."
             }
           },
           {
@@ -215,7 +194,7 @@
             "name": "How should a multi-location independent pharmacy group structure its website?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Give every pharmacy branch its own dedicated location page with a unique URL, direct phone number, hours, pharmacist-in-charge bio, and individual Pharmacy schema block. Link each store's Google Business Profile to its matching location page rather than a shared homepage. That way, your branches don't compete against one another."
+              "text": "Give every pharmacy branch its own dedicated location page with a unique URL, direct phone number, hours, pharmacist-in-charge bio, and individual Pharmacy schema block. Link each store's Google Business Profile to its matching location page rather than a shared homepage so branches don't compete against one another."
             }
           },
           {
@@ -231,7 +210,7 @@
             "name": "What should I do with my Google Business Profile if I acquire an existing pharmacy?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Claim and update the existing Google Business Profile when taking over the same physical storefront so you keep years of neighborhood map history. Update the business name, website link, NPI citations, and signage photos at the same time. Avoid creating a duplicate listing at the same street address."
+              "text": "Claim and update the existing Google Business Profile when taking over the same physical storefront so you don't lose years of neighborhood map history. Update the business name, website link, NPI citations, and signage photos simultaneously, and avoid creating a duplicate listing at the same street address."
             }
           }
         ]
@@ -240,60 +219,24 @@
   }
   </script>
 </head>
-<body class="min-h-screen flex flex-col">
-
-  <script>
-    window.BRAND_LOGO_FALLBACK = "data:image/svg+xml;utf8," + encodeURIComponent(
-      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" fill="none">' +
-      '<path d="M24 38 C24 28, 96 28, 96 38 L88 52 L68 52 L68 116 L82 128 L38 128 L52 116 L52 52 L32 52 Z" fill="#0B1D36" stroke="#D9822B" stroke-width="4"/>' +
-      '<ellipse cx="60" cy="36" rx="36" ry="8" fill="#0B1D36" stroke="#D9822B" stroke-width="3.5"/>' +
-      '<path d="M76 34 L98 10 L105 17 L85 37" fill="#0B1D36" stroke="#D9822B" stroke-width="3.5" stroke-linejoin="round"/>' +
-      '<path d="M48 118 C28 102, 88 86, 44 66 C20 55, 16 24, 42 16 C52 13, 58 20, 52 24" stroke="#D9822B" stroke-width="4" stroke-linecap="round" fill="none"/>' +
-      '<circle cx="47" cy="19" r="2.2" fill="#B91C1C"/>' +
-      '</svg>'
-    );
-  </script>
+<body class="min-h-screen flex flex-col bg-white">
 
   <div class="fixed top-0 left-0 w-full h-1 bg-slate-200 z-50">
     <div id="reading-progress" class="h-full bg-brandAmber transition-all duration-150" style="width: 0%;"></div>
   </div>
+<header class="topbar">
+<div class="in">
+<a href="/" class="plaque" aria-label="Hagar Toto, home"><span class="wm" style="color: #FFFFFF">Hagar <span class="tw"><img src="/brand/T-white.png" alt="" width="241" height="360"><span class="shine" aria-hidden="true"></span></span><span class="oto">oto</span></span><span class="tag">MEDICAL WRITING <span class="amp">&amp;</span> SEO</span></a>
+<nav class="links" aria-label="Main"><a href="/#websites">Websites</a><a href="/#b2b">B2B</a><a href="/#seo">SEO</a><a href="/#content">Patient content</a><a href="/#social">Social</a><a href="/#about">About</a><a href="/blog/" aria-current="page">Blog</a></nav>
+<a href="#contact" class="navcta">Let's talk</a>
+<details class="menu"><summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><nav aria-label="Main"><a href="/#websites">Websites</a><a href="/#b2b">B2B</a><a href="/#seo">SEO</a><a href="/#content">Patient content</a><a href="/#social">Social</a><a href="/#about">About</a><a href="/blog/" aria-current="page">Blog</a></nav></details>
+</div>
+</header>
 
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
-    <div class="max-w-[1140px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="https://www.hagaryasser.com/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 group">
-        <img
-          src="../../brand/T.png"
-          alt="Hagar Toto PharmD Logo"
-          class="h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
-          onerror="this.onerror=null;this.src=window.BRAND_LOGO_FALLBACK;"
-        >
-        <div class="flex flex-col">
-          <span class="font-heading font-bold text-brandNavy text-base leading-tight tracking-tight">Hagar Toto, PharmD</span>
-          <span class="text-xs text-brandMuted leading-tight hidden sm:inline">Medical Writer &amp; Healthcare SEO</span>
-        </div>
-      </a>
-
-      <nav aria-label="Primary Navigation" class="flex items-center gap-4 sm:gap-6">
-        <a href="https://www.hagaryasser.com/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-brandMuted hover:text-brandNavy transition-colors">
-          Portfolio
-        </a>
-        <a href="https://www.hagaryasser.com/blog/" class="text-sm font-medium text-brandMuted hover:text-brandNavy transition-colors">
-          Blog
-        </a>
-        <a href="https://www.hagaryasser.com/#contact" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-heading font-semibold bg-brandNavy text-white px-4 py-2 rounded-lg hover:bg-brandNavyLight transition-colors shadow-sm">
-          <span>Work With Me</span>
-          <svg class="w-3.5 h-3.5 text-brandAmber" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/>
-          </svg>
-        </a>
-      </nav>
-    </div>
-  </header>
-
-  <div class="max-w-[1140px] mx-auto w-full px-4 sm:px-6 py-8 sm:py-12 flex-1">
+  <div class="max-w-[1140px] mx-auto w-full px-4 sm:px-6 pt-20 pb-12 sm:pt-24 flex-1">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
 
-      <aside class="hidden lg:block lg:col-span-4 sticky top-24 space-y-6">
+      <aside class="hidden lg:block lg:col-span-4 sticky top-28 space-y-6">
         <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
           <div class="text-xs font-heading font-bold uppercase tracking-wider text-brandAmber mb-3">
             On This Page
@@ -312,14 +255,6 @@
         </div>
 
         <div class="relative overflow-hidden bg-white rounded-xl border border-brandAmberBorder p-5 shadow-sm">
-          <img
-            src="../../brand/T.png"
-            alt=""
-            aria-hidden="true"
-            class="pointer-events-none select-none absolute -bottom-3 -right-2 h-24 w-auto object-contain"
-            style="opacity: 0.07;"
-            onerror="this.onerror=null;this.src=window.BRAND_LOGO_FALLBACK;"
-          >
           <div class="relative z-10">
             <span class="inline-block text-[11px] font-heading font-bold uppercase tracking-wider text-brandAmber bg-brandAmberSoft px-2.5 py-1 rounded-md border border-brandAmberBorder mb-2.5">
               PharmD Medical Writing &amp; SEO
@@ -330,7 +265,7 @@
             <p class="text-xs text-brandMuted leading-relaxed mb-4">
               Clinical service pages, compounding copy, and local search strategy written by a pharmacist who understands regulatory boundaries.
             </p>
-            <a href="https://www.hagaryasser.com/#contact" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-heading font-bold text-brandNavy hover:text-brandAmber transition-colors">
+            <a href="#contact" class="inline-flex items-center gap-1.5 text-xs font-heading font-bold text-brandNavy hover:text-brandAmber transition-colors">
               <span>Inquire About Content Strategy</span>
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/>
@@ -361,14 +296,13 @@
           <div class="flex flex-wrap items-center justify-between gap-4 py-3.5 px-4 bg-white rounded-xl border border-slate-200 mb-6 text-xs sm:text-sm text-brandMuted">
             <div class="flex items-center gap-2.5">
               <img
-                src="../../brand/T.png"
+                src="/icon-192.png"
                 alt="Hagar Toto, PharmD Emblem"
                 class="h-7 w-7 object-contain rounded"
-                onerror="this.onerror=null;this.src=window.BRAND_LOGO_FALLBACK;"
               >
               <span>
                 Written &amp; Clinically Reviewed by
-                <a href="https://www.hagaryasser.com/" target="_blank" rel="noopener noreferrer" class="font-semibold text-brandNavy hover:text-brandAmber transition-colors">Hagar Toto, PharmD</a>
+                <a href="/#about" class="font-semibold text-brandNavy hover:text-brandAmber transition-colors">Hagar Toto, PharmD</a>
               </span>
             </div>
             <div class="flex items-center gap-1.5 text-xs font-medium text-brandMuted">
@@ -382,10 +316,8 @@
           <figure class="mb-8 bg-white p-2 rounded-2xl border border-slate-200 shadow-sm">
             <img
               src="./featured.jpg"
-              width="1200"
-              height="630"
-              alt="Independent pharmacist reviewing local pharmacy search listings on a laptop at a wooden consultation counter"
-              class="w-full h-auto rounded-xl object-cover aspect-[1200/630]"
+              alt="Smiling independent pharmacist at a wooden consultation counter using a laptop displaying a local pharmacy map pin and search bar"
+              class="w-full h-auto rounded-xl object-cover aspect-[16/9]"
             >
           </figure>
 
@@ -397,19 +329,11 @@
               <span class="font-heading font-bold text-sm uppercase tracking-wider text-brandNavy">Quick Overview</span>
             </div>
             <p class="text-sm sm:text-base text-brandSlate leading-relaxed !mb-0">
-              Pharmacy SEO for independent pharmacies connects nearby patients to your counter right when they search for prescription transfers, vaccines, or custom compounding. A strong local search setup combines an accurate Google Business Profile, standalone FDA-compliant service pages, and a fast mobile transfer form. You win neighborhood commercial searches rather than textbook medical terms.
+              Pharmacy SEO for independent pharmacies connects nearby patients to your counter right when they search for prescription transfers, vaccines, or custom compounding. A strong local search setup combines an accurate Google Business Profile, standalone FDA-compliant service pages, and a fast mobile transfer form. You don't beat national medical portals on textbook terms; you win neighborhood commercial searches.
             </p>
           </section>
 
           <section aria-label="Key Takeaways" class="relative overflow-hidden bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 mb-8 shadow-sm">
-            <img
-              src="../../brand/T.png"
-              alt=""
-              aria-hidden="true"
-              class="pointer-events-none select-none absolute bottom-2 right-3 h-32 w-auto object-contain"
-              style="opacity: 0.07;"
-              onerror="this.onerror=null;this.src=window.BRAND_LOGO_FALLBACK;"
-            >
             <div class="relative z-10">
               <div role="heading" aria-level="2" class="mb-4 text-lg font-heading font-bold text-brandNavy flex items-center gap-2">
                 <span class="inline-block w-2 h-5 bg-brandAmber rounded-sm"></span>
@@ -418,7 +342,7 @@
               <ul class="space-y-3 text-sm sm:text-[15.5px] text-brandSlate">
                 <li class="flex items-start gap-3">
                   <span class="mt-1.5 w-2 h-2 rounded-full bg-brandAmber shrink-0"></span>
-                  <span><strong>Chain closures leave refills up for grabs:</strong> When chains close, 96.4% of prescription files get bulk-transferred to another chain unless patients find your local transfer page first (JAMA Health Forum, 2026).</span>
+                  <span><strong>Chain closures leave refills up for grabs:</strong> When chains close, 96.4% of prescription files get bulk-transferred to another chain unless patients find your local transfer page first (JAMA Health Forum).</span>
                 </li>
                 <li class="flex items-start gap-3">
                   <span class="mt-1.5 w-2 h-2 rounded-full bg-brandAmber shrink-0"></span>
@@ -461,10 +385,10 @@
           </details>
 
           <p>
-            Patients across the country are tired of hour-long chain lines, abrupt store closures, and out-of-stock prescriptions. Smart pharmacy SEO for independent pharmacies connects those frustrated neighbors to your counter right when they're ready to switch. Without local search visibility, 96.4% of closed chain prescription files get moved in bulk to another corporate store by default.
+            Patients across the country are tired of hour-long chain lines, abrupt store closures, and out-of-stock prescriptions. Smart pharmacy SEO for independent pharmacies connects those frustrated neighbors to your counter right when they're ready to switch. When a chain closes, its prescription files usually move to another chain by default, unless patients find you first.
           </p>
           <p>
-            As a <a href="https://www.hagaryasser.com/" target="_blank" rel="noopener noreferrer" class="inline-link">PharmD medical writer and healthcare SEO strategist</a>, I watch great community stores miss transfers simply because neighbors can't find them online. You don't need a massive ad budget to compete in your zip code. You need clear local signals, compliant clinical service pages, and an easy mobile transfer path that works in sixty seconds.
+            As a <a href="/#seo" class="inline-link">PharmD medical writer and healthcare SEO strategist</a>, I watch great community stores miss transfers just because neighbors can't find them online. You don't need a massive ad budget to compete in your zip code. You need clear local signals, compliant clinical service pages, and an easy mobile transfer path.
           </p>
 
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 my-8" aria-label="Independent Pharmacy Market Snapshot">
@@ -477,7 +401,7 @@
             <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
               <div class="font-heading font-extrabold text-2xl text-brandAmber mb-1">96.4%</div>
               <p class="text-xs text-brandMuted leading-snug !mb-0">
-                Closed chain prescription files automatically transferred in bulk to another corporate chain (JAMA Health Forum, 2026).
+                Closed chain prescription files automatically transferred in bulk to another corporate chain (JAMA Health Forum, 2025).
               </p>
             </div>
             <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
@@ -490,23 +414,23 @@
 
           <h2 id="why-local-seo-matters">Why Does Pharmacy SEO for Independent Pharmacies Matter Right Now?</h2>
           <p>
-            Local search visibility matters now because chain closures put thousands of neighborhood prescriptions in play. If your store doesn't show up in Google Maps when displaced patients search on their phones, another chain keeps their refills.
+            Local search visibility matters right now because corporate pharmacy closures have put thousands of neighborhood prescriptions in play across urban and suburban zip codes. If your store doesn't show up in Google Maps when displaced patients search on their phones, another chain usually keeps their refills.
           </p>
 
           <h3>Capturing Displaced Patients After Chain Closures</h3>
           <p>
-            Independent community stores anchor outpatient care. With nearly 18,900 locations in the <a href="https://ncpa.org/sites/default/files/2026-01/2025-digest.pdf" target="_blank" rel="noopener noreferrer" class="inline-link">2025 NCPA Digest report</a>, they represent roughly 37% of U.S. retail pharmacies. Over 90% give walk-in shots, and 48% offer compounding. See our <a href="https://www.hagaryasser.com/blog/#pharmacy" class="inline-link">pharmacy patient articles</a> for real examples of how plain-language pages turn clinical services into searches.
+            Independent community stores remain essential to outpatient care. They represent roughly 37% of U.S. retail pharmacies with nearly 18,900 locations in the <a href="https://ncpa.org/sites/default/files/2026-01/2025-digest.pdf" target="_blank" rel="noopener noreferrer" class="inline-link">2025 NCPA Digest report</a>. That same report shows 48% offer custom compounding and over 90% provide walk-in immunizations.
           </p>
           <p>
-            Meanwhile, national chains have closed hundreds of branches over the past two years. Many owners assume displaced patients walk into the nearest family-owned drugstore. Not always. Prescription file sales work against you.
+            Meanwhile, national retail chains have shuttered hundreds of branches over the past two years. Many owners assume displaced patients will naturally walk into the nearest family-owned drugstore. But prescription file sales work against you.
           </p>
           <p>
-            A 2026 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13329706/" target="_blank" rel="noopener noreferrer" class="inline-link">JAMA Health Forum study on chain closures</a> tracked 955 closed Rite Aid stores. Researchers found 96.4% of files were bulk-transferred to another chain. Many receiving stores sat over two miles away. Patients still hold the right to move refills anywhere, and strong pharmacy SEO for independent pharmacies puts your counter in front of them.
+            A 2025 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13329706/" target="_blank" rel="noopener noreferrer" class="inline-link">JAMA Health Forum study on chain closures</a> tracked 955 closed Rite Aid stores and found 96.4% of files were bulk-transferred to another chain. Many receiving stores sat more than two miles from patients' homes. Patients still hold the legal right to move refills anywhere, and strong local rankings put your counter in front of them.
           </p>
 
           <h3>High-Intent Local Searches vs. Broad Medical Traffic</h3>
           <p>
-            Chasing national medical keywords wastes money. You won't outrank Mayo Clinic or WebMD for broad disease definitions, and you shouldn't try. Intent changes everything. Profitable pharmacy traffic comes from nearby patients, parents, and caregivers with immediate needs.
+            Chasing national medical keywords is one of the costliest mistakes an independent owner can make. You won't outrank Mayo Clinic or WebMD for broad disease definitions, and you shouldn't try. Intent changes everything. Profitable pharmacy traffic comes from nearby patients and caregivers with immediate dispensing or clinical needs.
           </p>
 
           <div class="my-7 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
@@ -517,9 +441,9 @@
               <table class="w-full text-left border-collapse text-sm">
                 <thead>
                   <tr class="bg-slate-50 border-b border-slate-200 text-brandNavy font-heading">
-                    <th scope="col" class="py-3.5 px-4 font-bold w-1/4">Criteria</th>
-                    <th scope="col" class="py-3.5 px-4 font-bold w-[37.5%] text-brandCrimson">Broad Medical Queries (Low Local ROI)</th>
-                    <th scope="col" class="py-3.5 px-4 font-bold w-[37.5%] text-brandTeal">High-Intent Local Pharmacy Queries</th>
+                    <th class="py-3.5 px-4 font-bold w-1/4">Criteria</th>
+                    <th class="py-3.5 px-4 font-bold w-[37.5%] text-brandCrimson">Broad Medical Queries (Low Local ROI)</th>
+                    <th class="py-3.5 px-4 font-bold w-[37.5%] text-brandTeal">High-Intent Local Pharmacy Queries</th>
                   </tr>
                 </thead>
                 <tbody class="divide-y divide-slate-200 text-brandSlate">
@@ -561,16 +485,16 @@
             Independent pharmacies rank in the Google Map Pack by optimizing their Google Business Profile around three core local signals: relevance, distance, and community prominence. As <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener noreferrer" class="inline-link">Google's local ranking guidelines</a> confirm, you can't pay for higher organic map placement, so profile accuracy drives visibility.
           </p>
           <p>
-            Most patients tap one of the top three map pins first. Follow these four steps to strengthen your profile for local pharmacy SEO:
+            Most patients looking for a nearby drugstore tap one of the top three map pins. Follow these four steps in order to strengthen your profile:
           </p>
           <ol class="list-decimal pl-6 space-y-2.5 mb-5 text-brandSlate">
-            <li><strong>Pick accurate categories:</strong> Choose <code>Pharmacy</code> as your primary category, or <code>Compounding Pharmacy</code> for dedicated formulation labs. Add secondary categories like <code>Drug Store</code>, <code>Vitamin &amp; Supplements Store</code>, or <code>Medical Supply Store</code> only if you stock those departments.</li>
-            <li><strong>List every clinical service:</strong> Fill out the Services menu using everyday patient terms rather than internal billing codes. Include travel vaccines, blister packaging, Med Sync, pet compounding, free local delivery, and point-of-care testing where state law permits.</li>
-            <li><strong>Match your NAP details everywhere:</strong> Keep your Name, Address, and Phone number identical across healthcare and local directories. Check your website footer, NPPES NPI record, state board license, Apple Maps, Bing Places, and Chamber of Commerce page.</li>
-            <li><strong>Upload real photos and a transfer link:</strong> Skip generic white-coat stock photos. Post bright shots of your street sign, parking access, private counseling room, and team, and point your appointment link straight to your prescription transfer page.</li>
+            <li><strong>Pick accurate categories:</strong> Choose <code>Pharmacy</code> as your primary category, or <code>Compounding Pharmacy</code> for dedicated formulation labs. Add secondary categories like <code>Drug Store</code> or <code>Medical Supply Store</code> only if you stock those departments.</li>
+            <li><strong>List every clinical service:</strong> Fill out the Services menu using everyday patient terms. Include travel vaccines, blister packaging, Med Sync, pet compounding, delivery, and point-of-care testing where state law permits.</li>
+            <li><strong>Match your NAP details everywhere:</strong> Keep your Name, Address, and Phone number identical across directories. Check your website footer, NPPES NPI record, state board license, Apple Maps, and Chamber of Commerce page.</li>
+            <li><strong>Upload real photos and a transfer link:</strong> Skip generic white-coat stock photos. Post bright shots of your street sign, parking access, counseling room, and team, and point your booking link straight to your transfer page.</li>
           </ol>
           <p>
-            Update holiday hours before every long weekend. Acute antibiotic and pediatric scripts spike then. An outdated "Open now" badge sends sick neighbors to a locked door and earns fast one-star complaints. Post twice-monthly updates on flu shots or seasonal allergy consults too.
+            Don't forget holiday hours ahead of long weekends, when acute antibiotic and pediatric prescriptions spike. An outdated "Open now" badge that sends a sick neighbor to a locked door earns quick one-star complaints.
           </p>
 
           <h2 id="hipaa-safe-reviews">How Can You Get More Google Reviews Without Violating HIPAA?</h2>
@@ -580,18 +504,18 @@
 
           <h3>Why Recent Reviews Beat Old Star Counts</h3>
           <p>
-            Outdated praise won't convince a parent holding a sick child's amoxicillin prescription. According to the 2026 <a href="https://www.brightlocal.com/research/local-consumer-review-survey/" target="_blank" rel="noopener noreferrer" class="inline-link">BrightLocal Local Consumer Review Survey</a>, 68% of consumers skip businesses under four stars, and 74% focus on reviews from the past 90 days.
+            Outdated praise won't convince a parent holding a sick child's antibiotic prescription. According to the 2026 <a href="https://www.brightlocal.com/research/local-consumer-review-survey/" target="_blank" rel="noopener noreferrer" class="inline-link">BrightLocal Local Consumer Review Survey</a>, 68% of consumers skip businesses under four stars, and 74% focus on reviews from the past 90 days.
           </p>
           <p>
-            And 89% expect business owners to reply, though half say stiff copy-pasted templates feel dismissive. Place a small QR code sign near your register or include a direct Google review link in non-clinical delivery notifications. Forty thoughtful reviews earned steadily this year usually outperform 120 stale reviews from three years ago.
+            And 89% expect business owners to reply, though half say stiff copy-pasted templates feel dismissive. Forty thoughtful reviews earned steadily this year usually outperform 120 stale reviews from three years ago.
           </p>
 
           <h3>Replying to Reviews Without Disclosing PHI</h3>
           <p>
-            General agencies often suggest mentioning purchases in review replies to add keywords. Don't do it. In a pharmacy, that habit breaks federal law. Train your team and relief pharmacists on the exact line.
+            General marketing agencies often tell local owners to mention the customer's purchase in review replies. In a pharmacy, that habit breaks federal law. Train your front-end team too.
           </p>
           <p>
-            Under HIPAA, publicly confirming a reviewer filled a prescription discloses Protected Health Information. Even if the patient named the drug first, the rule stays the same. You can't confirm visit dates, prescriber calls, or insurance rejections in public.
+            Under the HIPAA Privacy Rule, publicly confirming that a named reviewer filled a prescription at your counter discloses Protected Health Information. Even if the patient mentioned their drug first, your legal duty doesn't change. You can't confirm visit dates or insurance details in public.
           </p>
           <p>
             In documented <a href="https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/elite/index.html" target="_blank" rel="noopener noreferrer" class="inline-link">HHS Office for Civil Rights enforcement settlements</a>, a healthcare practice paid $10,000 after revealing patient details in online review replies. Keep every public response warm, brief, and neutral about clinical care.
@@ -642,22 +566,21 @@
 
           <h3>Dedicated Service URLs and Mobile Transfer Forms</h3>
           <p>
-            Google ranks individual URLs by focused topic relevance. That makes clean site structure vital for independent stores. One ten-bullet list won't outrank a 600- to 900-word local service guide. Give each clinical revenue pillar its own page:
+            Google ranks individual URLs by focused topic relevance. A ten-bullet overview won't outrank a dedicated 600- to 900-word local service guide. Give each clinical revenue pillar its own page:
           </p>
           <ul class="list-disc pl-6 space-y-2 mb-5 text-brandSlate">
-            <li><strong>Custom Compounding:</strong> Detail bioidentical hormone formulations, dermatology topicals, dye-free pediatric suspensions, and flavored veterinary dosage forms.</li>
-            <li><strong>Immunizations and Travel Vaccines:</strong> List walk-in hours, age eligibility, Medicare Part D coverage, and flu, RSV, pneumonia, or shingles availability.</li>
-            <li><strong>Point-of-Care Testing:</strong> Explain rapid strep, flu, or COVID-19 swab workflows and turnaround times where state test-and-treat statutes allow.</li>
-            <li><strong>Blister Packaging and Med Sync:</strong> Show monthly color-coded multi-dose packs, caregiver refill coordination, and exact home delivery zip codes.</li>
-            <li><strong>Durable Medical Equipment (DME):</strong> Highlight compression stockings, walkers, diabetic testing supplies, and in-person fitting support if you bill Medicare Part B.</li>
+            <li><strong>Custom Compounding:</strong> Detail hormone formulations, dermatology topicals, dye-free pediatric suspensions, and veterinary dosage forms.</li>
+            <li><strong>Immunizations and Travel Vaccines:</strong> List walk-in hours, age eligibility, Medicare Part D coverage, and flu, RSV, or shingles availability.</li>
+            <li><strong>Point-of-Care Testing:</strong> Explain rapid strep, flu, or COVID-19 swab workflows where state prescribing statutes allow.</li>
+            <li><strong>Blister Packaging and Med Sync:</strong> Show monthly color-coded packs, caregiver coordination, and local home delivery zip codes.</li>
           </ul>
           <p>
-            Most local pharmacy lookups happen on smartphones, so keep a high-contrast "Transfer Rx" button pinned in your mobile header. Don't collect prescription numbers or birth dates through plain, unencrypted contact forms that email an office inbox. Link straight to your encrypted HIPAA refill portal, and add a click-to-call button for one-tap phone transfers.
+            Over three-quarters of local pharmacy lookups happen on phones, so keep a clear "Transfer Rx" button in your mobile header. Don't collect prescription numbers or birth dates through plain, unencrypted contact forms that email an office inbox. Link straight to your encrypted HIPAA refill portal, and add a click-to-call button for phone transfers.
           </p>
 
           <h3>FDA Section 502 Rules for Compounding and GLP-1 Copy</h3>
           <p>
-            In February 2026, an <a href="https://www.fda.gov/news-events/press-announcements/fda-intends-take-action-against-non-fda-approved-glp-1-drugs" target="_blank" rel="noopener noreferrer" class="inline-link">FDA announcement on non-FDA-approved GLP-1 marketing</a> highlighted strict scrutiny of misleading claims under FDCA Section 502. Strong <a href="https://www.hagaryasser.com/#seo" class="inline-link">healthcare SEO and clinical copywriting</a> keeps your 503A compounding pages persuasive without treating custom preparations like approved commercial drugs.
+            In February 2026, an <a href="https://www.fda.gov/news-events/press-announcements/fda-intends-take-action-against-non-fda-approved-glp-1-drugs" target="_blank" rel="noopener noreferrer" class="inline-link">FDA announcement on non-FDA-approved GLP-1 marketing</a> highlighted strict scrutiny of misleading promotional claims under FDCA Section 502. Investing in <a href="#contact" class="inline-link">custom pharmacy SEO and clinical copywriting</a> keeps your compounding pages persuasive without treating custom preparations like approved retail drugs.
           </p>
 
           <div class="my-7 bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm" aria-label="FDA Compounding Copy Guardrails">
@@ -669,7 +592,7 @@
               <div class="p-3.5 rounded-lg bg-brandCrimsonSoft border border-brandCrimsonBorder">
                 <div class="font-heading font-bold text-brandCrimson text-xs uppercase tracking-wide mb-1">High-Risk Promotional Language to Avoid</div>
                 <p class="text-brandSlate !mb-0 text-xs sm:text-sm">
-                  Calling compounded preparations "FDA-approved," marketing them as "generic Ozempic" or "identical active ingredients at half price," or making unverified efficacy claims.
+                  Calling compounded preparations "FDA-approved," marketing them as "generic Ozempic" or "identical active ingredients at half price," or making unverified weight-loss claims.
                 </p>
               </div>
               <div class="p-3.5 rounded-lg bg-brandTealSoft border border-brandTealBorder">
@@ -693,7 +616,7 @@
               <p class="!text-slate-200 text-sm sm:text-base leading-relaxed !mb-5">
                 Most generalist SEO writers miss 503A compounding rules, HIPAA review boundaries, and clinical search intent. Work directly with a PharmD medical writer to build accurate, search-focused pages for your pharmacy.
               </p>
-              <a href="https://www.hagaryasser.com/#contact" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-brandAmber hover:bg-amber-600 text-white font-heading font-bold text-sm px-5 py-3 rounded-xl transition-colors shadow-sm">
+              <a href="#contact" class="inline-flex items-center gap-2 bg-brandAmber hover:bg-brandRedDark text-white font-heading font-bold text-sm px-5 py-3 rounded-xl transition-colors shadow-sm">
                 <span>Discuss Your Pharmacy Content</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
@@ -709,18 +632,18 @@
 
           <h3>Why Pharmacist Insight Beats Generic AI Posts</h3>
           <p>
-            Flooding a pharmacy blog with cheap, unedited AI disease summaries has become a serious ranking risk. Textbook rewrites won't bring a neighbor to your counter. Patients spot thin fluff fast. Search quality raters do too.
+            Flooding a pharmacy blog with cheap, unedited AI disease summaries has become a ranking liability. In pharmacy SEO for independent pharmacies, textbook rewrites won't bring a neighbor to your counter. Patients spot thin fluff fast. Search raters do too.
           </p>
           <p>
-            In <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener noreferrer" class="inline-link">Google's people-first content guidelines</a>, medical pages perform best with credentialed clinical review. That review separates durable independent pharmacy SEO from generic agency templates. Practicing pharmacists catch real details like enteric coatings you can't split, pen stability after opening, and prior authorization delays. Automated drafts miss or invent those facts.
+            In <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener noreferrer" class="inline-link">Google's people-first content guidelines</a>, medical pages perform best when they're written or reviewed by credentialed clinicians with hands-on care experience. A practicing pharmacist catches real counseling details like do-not-crush tablet coatings, cold-chain storage limits, and regional prior authorization bottlenecks. Automated tools routinely miss or invent those facts.
           </p>
 
           <h3>Turning Counter Questions Into Trust-Building Guides</h3>
           <p>
-            As I share in my <a href="https://www.hagaryasser.com/blog/#writers" class="inline-link">healthcare SEO notes and case studies</a>, you don't need basic hypertension primers to earn trust. Answer the questions your staff hears at pickup every afternoon.
+            As I often share on my <a href="/blog/" class="inline-link">healthcare SEO blog</a>, you don't need basic hypertension primers to earn local trust. Write practical answers to the questions your staff hears at pickup every afternoon.
           </p>
           <p>
-            Cover county flu and RSV vaccine timing, safe prescriber steps during manufacturer backorders, Medicare Part D deductible resets in January, and OTC cold medicine interactions with blood pressure therapy. Display a visible <code>PharmD</code> or <code>RPh</code> reviewer byline, a clear review date, a short staff bio linked to state licensure, and citations to CDC schedules or FDA alerts.
+            Cover county vaccine timing, safe steps during manufacturer drug shortages, Medicare Part D plan changes, and supplement interactions with chronic prescriptions. Display a visible <code>PharmD</code> or <code>RPh</code> reviewer byline, a clear review date, and citations to CDC schedules, FDA alerts, or DailyMed labels.
           </p>
 
           <h2 id="ai-overviews-chatgpt">How Can Your Pharmacy Show Up in Google AI Overviews and ChatGPT?</h2>
@@ -728,13 +651,13 @@
             Your pharmacy can earn citations in Google AI Overviews and ChatGPT by answering real patient questions in the first two sentences under clear headings. Pairing direct clinical answers with neighborhood facts like accepted insurance plans and delivery zip codes helps AI assistants recommend you.
           </p>
           <p>
-            Zero-click answers have reshaped local health searches. A <a href="https://pressgazette.co.uk/news/health-coverage-google-ai-overviews-sistrix-data/" target="_blank" rel="noopener noreferrer" class="inline-link">Press Gazette report on Sistrix AI Overviews data</a> found top organic click-through rates drop from roughly 27% to 11% when AI summaries appear. BrightLocal's 2026 survey also shows 45% of shoppers now use AI tools like ChatGPT for local business research.
+            Zero-click answers have changed how patients look up care. A <a href="https://pressgazette.co.uk/media-audience-and-business-data/ai-overviews-publisher-traffic/" target="_blank" rel="noopener noreferrer" class="inline-link">Press Gazette report on Sistrix AI Overviews data</a> found top organic click-through rates drop from roughly 27% to 11% when AI summaries appear. BrightLocal's 2026 survey also notes that 45% of shoppers now use AI tools like ChatGPT for local research.
           </p>
           <p>
-            You don't need secret AI meta tags. Smart pharmacy SEO for independent pharmacies structures pages so answer engines extract clean facts fast. Phrase H2 and H3 headings as natural questions, then answer plainly before adding nuance. Put vaccine ages, compounding turnarounds, and co-pay rules in clean HTML tables or lists.
+            You don't need secret AI meta tags to get cited in those answers. Phrase your H2 and H3 headings as natural questions, and answer them cleanly before expanding on clinical nuances. Organize vaccine age thresholds, turnaround times, and co-pay rules inside clean HTML tables or lists.
           </p>
           <p>
-            Above all, publish local operational specifics that an AI summary can't perform on screen. ChatGPT can explain how a rapid strep swab works, but it can't swab a child's throat or deliver meds by 5:00 PM. List the regional Medicaid plans you accept, your same-day compounding cutoffs, bilingual counseling hours, and exact delivery zip codes so AI tools recommend your counter.
+            Most importantly, highlight local operational facts that an AI summary can't perform itself. ChatGPT can explain how a rapid strep swab works, but it can't swab a patient's throat. List the regional Medicaid plans you accept, your same-day compounding cutoffs, and bilingual counseling hours. Add your exact delivery zip codes so AI tools recommend your counter.
           </p>
 
           <h2 id="technical-seo-timeline">What Technical SEO Setup and Timeline Should Pharmacy Owners Expect?</h2>
@@ -744,7 +667,7 @@
 
           <h3>Mobile Speed, Pharmacy Schema, and Local Links</h3>
           <p>
-            Sick patients and older adults shouldn't have to pinch-zoom around intrusive chat widgets or slow carousels on cellular connections. Use high-contrast text, compressed WebP or JPEG images, and thumb-friendly tap buttons for phone calls and refill portals. Add <code>Pharmacy</code> JSON-LD structured data so search crawlers read your coordinates, hours, and clinical services cleanly. If you run two or three branches, give each store its own location URL and separate JSON-LD block.
+            Sick patients and older adults shouldn't have to pinch-zoom around intrusive pop-ups on cellular connections. Use high-contrast text, compressed images, and large tap buttons for phone calls and refill portals. Add <code>Pharmacy</code> JSON-LD structured data so search crawlers read your coordinates, hours, and services cleanly. If you run two or three branches, give each store its own location URL and separate JSON-LD block.
           </p>
 
           <div class="my-6 rounded-xl overflow-hidden border border-slate-300 bg-brandNavy shadow-sm">
@@ -811,7 +734,7 @@
           </div>
 
           <p>
-            Back that technical foundation with authentic links from neighborhood partners you already serve. Chamber of Commerce profiles, state pharmacy association directories, senior-center flu clinic calendars, and local veterinary or dental referral pages carry strong geographic trust that generic guest-post networks can't match.
+            Back that technical foundation with authentic links from local partners you already know. Chamber of Commerce profiles, state pharmacy association directories, senior-center vaccine clinic listings, and local dental or vet referral pages carry real local weight.
           </p>
 
           <h3>Realistic Ranking Timelines and Patient KPIs</h3>
@@ -849,15 +772,15 @@
           </div>
 
           <p>
-            Don't measure your store's SEO by out-of-state blog clicks that never become refills. Track four real numbers inside Google Business Profile and Search Console each month. Watch phone call taps, direction requests, transfer form submissions, and vaccine bookings.
+            Don't judge local search performance by out-of-state blog clicks that won't convert. Track four real acquisition numbers inside Google Business Profile and Search Console. Watch mobile call taps, map direction requests, prescription transfer submissions, and vaccine bookings.
           </p>
 
           <h2 id="conclusion-next-steps">What Should You Fix First in Your Local Pharmacy Search Strategy?</h2>
           <p>
-            Your smartest first move with pharmacy SEO for independent pharmacies is owning local commercial intent rather than chasing national health portal traffic. Big chains win on store count, yet they rarely match a trusted neighborhood pharmacist who answers specific local needs online.
+            Your smartest first move with pharmacy SEO for independent pharmacies is owning local commercial intent rather than chasing national health portal traffic. Big chains win on store count, but they can't match a trusted neighborhood pharmacist who answers specific local needs.
           </p>
           <p>
-            You don't need to rebuild your entire website overnight to start winning nearby prescriptions. Patients leaving closed or understaffed chain drugstores simply want verified pharmacist credentials and an easy mobile transfer path. Block out thirty minutes this week to open your Google Business Profile, list every clinical service, and test your prescription transfer button on your phone. Fixing that one digital handoff turns urgent neighborhood map lookups into multi-year household prescription relationships.
+            You don't have to rebuild your entire website overnight to start winning local prescriptions. When neighbors see verified pharmacist credentials and simple mobile transfers, they stop settling for impersonal corporate waiting lines. Patients leaving closed or understaffed chain stores just want a clear, trustworthy path to your counter. Block out thirty minutes this week to open your Google Business Profile, add every clinical service, and test your mobile transfer link. Fixing that single digital handoff turns urgent neighborhood map searches into loyal, multi-year household prescription relationships.
           </p>
           <p class="text-xs sm:text-sm text-brandMuted italic">
             Editorial note: This guide is for general educational purposes only and doesn't constitute individualized medical, regulatory, or legal advice for your pharmacy.
@@ -869,9 +792,9 @@
                 Turn Your Pharmacy Website Into a Trusted Local Patient Channel
               </div>
               <p class="!text-slate-200 text-sm sm:text-base leading-relaxed !mb-6">
-                Need FDA-aware compounding pages, a fast transfer page, or a clinical blog built for Google and AI search? Let's build an asset tailored to your store. Reach out directly to discuss your goals.
+                If you need FDA-aware compounding service pages, a fast prescription transfer page, or an ongoing clinical blog strategy built for Google and AI search, let's build an asset tailored to your neighborhood store. Reach out directly to discuss your pharmacy's goals.
               </p>
-              <a href="https://www.hagaryasser.com/#contact" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-brandAmber hover:bg-amber-600 text-white font-heading font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl transition-colors shadow-sm">
+              <a href="#contact" class="inline-flex items-center gap-2 bg-brandAmber hover:bg-brandRedDark text-white font-heading font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl transition-colors shadow-sm">
                 <span>Let's Talk About Your Project</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
@@ -880,10 +803,7 @@
             </div>
           </section>
 
-          <h2 id="pharmacy-seo-faq">What Common Questions Do Owners Ask About Independent Pharmacy SEO?</h2>
-          <p>
-            Independent pharmacy owners most often ask about monthly SEO budgets, competing against national chains, Google Ads trade-offs, and multi-store website setup. The answers below cover budget ranges, AI content risks, and Google Business Profile steps during a store acquisition.
-          </p>
+          <h2 id="pharmacy-seo-faq">Frequently Asked Questions About Independent Pharmacy SEO</h2>
           <div class="space-y-3.5 my-6">
 
             <details open class="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
@@ -906,7 +826,7 @@
                 </svg>
               </summary>
               <p class="mt-3 pt-3 border-t border-slate-100 text-sm sm:text-[15.5px] text-brandSlate !mb-0 leading-relaxed">
-                Yes, independent pharmacies regularly outrank national chains in both the local Map Pack and neighborhood service searches. Corporate chains rely on thin store-locator templates and often carry low local star ratings. Publishing dedicated clinical pages and earning recent patient reviews gives community stores a clear local edge.
+                Yes, independent pharmacies regularly outrank national chains in both the local Map Pack and neighborhood service searches. Corporate chains rely on thin store-locator templates and often carry low local star ratings. Publishing dedicated clinical pages and earning recent patient reviews gives community stores a decisive local edge.
               </p>
             </details>
 
@@ -918,7 +838,7 @@
                 </svg>
               </summary>
               <p class="mt-3 pt-3 border-t border-slate-100 text-sm sm:text-[15.5px] text-brandSlate !mb-0 leading-relaxed">
-                Yes, organic local SEO generates steady prescription transfers and phone calls without paying for every click. Paid search ads restrict healthcare targeting for many prescription terms and stop delivering patients once you pause your budget. Organic Map Pack rankings and clinical service pages build lasting value over time.
+                Yes, organic local SEO generates steady prescription transfers and phone calls without paying for every click. Paid search ads can restrict healthcare targeting for prescription terms and stop delivering patients the moment you pause your budget. Organic Map Pack rankings and clinical service pages compound in value over time.
               </p>
             </details>
 
@@ -930,7 +850,7 @@
                 </svg>
               </summary>
               <p class="mt-3 pt-3 border-t border-slate-100 text-sm sm:text-[15.5px] text-brandSlate !mb-0 leading-relaxed">
-                Give every pharmacy branch its own dedicated location page with a unique URL, direct phone number, hours, pharmacist-in-charge bio, and individual Pharmacy schema block. Link each store's Google Business Profile to its matching location page rather than a shared homepage. That way, your branches don't compete against one another.
+                Give every pharmacy branch its own dedicated location page with a unique URL, direct phone number, hours, pharmacist-in-charge bio, and individual Pharmacy schema block. Link each store's Google Business Profile to its matching location page rather than a shared homepage so branches don't compete against one another.
               </p>
             </details>
 
@@ -954,7 +874,7 @@
                 </svg>
               </summary>
               <p class="mt-3 pt-3 border-t border-slate-100 text-sm sm:text-[15.5px] text-brandSlate !mb-0 leading-relaxed">
-                Claim and update the existing Google Business Profile when taking over the same physical storefront so you keep years of neighborhood map history. Update the business name, website link, NPI citations, and signage photos at the same time. Avoid creating a duplicate listing at the same street address.
+                Claim and update the existing Google Business Profile when taking over the same physical storefront so you don't lose years of neighborhood map history. Update the business name, website link, NPI citations, and signage photos simultaneously, and avoid creating a duplicate listing at the same street address.
               </p>
             </details>
 
@@ -964,10 +884,9 @@
             <div class="flex flex-col sm:flex-row items-start gap-5">
               <div class="shrink-0 bg-brandAmberSoft border border-brandAmberBorder rounded-xl p-3 flex items-center justify-center">
                 <img
-                  src="../../brand/T.png"
+                  src="/icon-192.png"
                   alt="Hagar Toto, PharmD Brand Emblem"
                   class="h-[54px] w-[54px] object-contain"
-                  onerror="this.onerror=null;this.src=window.BRAND_LOGO_FALLBACK;"
                 >
               </div>
               <div class="flex-1">
@@ -987,7 +906,7 @@
                   Hagar Toto holds a Doctor of Pharmacy (PharmD) degree and specializes in search-optimized clinical content for independent pharmacies, dental practices, and healthcare brands. She combines frontline pharmacological training with modern local SEO and AEO strategy so healthcare providers can grow organic patient inquiries without compromising clinical accuracy or regulatory compliance.
                 </p>
                 <div class="flex flex-wrap items-center gap-4">
-                  <a href="https://www.hagaryasser.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-heading font-bold text-brandNavy hover:text-brandAmber transition-colors">
+                  <a href="/#about" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-heading font-bold text-brandNavy hover:text-brandAmber transition-colors">
                     <span>View Portfolio &amp; Services</span>
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/>
@@ -1009,7 +928,7 @@
               </li>
               <li>
                 JAMA Health Forum / PubMed Central.
-                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13329706/" target="_blank" rel="noopener noreferrer" class="inline-link">Bulk Prescription Transfers and Access After Chain Pharmacy Closures (2026)</a>.
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13329706/" target="_blank" rel="noopener noreferrer" class="inline-link">Bulk Prescription Transfers and Access After Chain Pharmacy Closures (2025)</a>.
               </li>
               <li>
                 Google Business Profile Help.
@@ -1033,7 +952,7 @@
               </li>
               <li>
                 Press Gazette.
-                <a href="https://pressgazette.co.uk/news/health-coverage-google-ai-overviews-sistrix-data/" target="_blank" rel="noopener noreferrer" class="inline-link">Google AI Overviews and Publisher Click-Through Rate Analysis (Sistrix Data)</a>.
+                <a href="https://pressgazette.co.uk/media-audience-and-business-data/ai-overviews-publisher-traffic/" target="_blank" rel="noopener noreferrer" class="inline-link">Google AI Overviews and Publisher Click-Through Rate Analysis (Sistrix Data)</a>.
               </li>
             </ol>
           </section>
@@ -1042,25 +961,23 @@
       </main>
     </div>
   </div>
-
-  <footer class="bg-white border-t border-slate-200 mt-12">
-    <div class="max-w-[1140px] mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-brandMuted">
-      <div class="flex items-center gap-2.5">
-        <img
-          src="../../brand/T.png"
-          alt="Hagar Toto PharmD Logo"
-          class="h-6 w-auto object-contain"
-          onerror="this.onerror=null;this.src=window.BRAND_LOGO_FALLBACK;"
-        >
-        <span>&copy; 2026 Hagar Toto, PharmD. All rights reserved.</span>
-      </div>
-      <div class="flex items-center gap-5">
-        <a href="https://www.hagaryasser.com/" target="_blank" rel="noopener noreferrer" class="hover:text-brandNavy transition-colors">Home</a>
-        <a href="https://www.hagaryasser.com/blog/" class="hover:text-brandNavy transition-colors">Blog</a>
-        <a href="https://www.hagaryasser.com/#contact" target="_blank" rel="noopener noreferrer" class="font-semibold text-brandNavy hover:text-brandAmber transition-colors">Contact</a>
-      </div>
-    </div>
-  </footer>
+<section id="contact" style="background: #14213D; color: #FFFFFF; padding: 48px 5%">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between">
+<h2 style="margin: 0; max-width: 640px; font: 600 clamp(30px, 3.6vw, 42px)/1.12 'Cormorant Garamond', Georgia, serif">Whoever you're writing for, let's make sure <span style="color: #F3C77A">they find you.</span></h2>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="https://wa.me/201128268746" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; background: #C8243A; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">WhatsApp</a>
+<a href="mailto:hagaryasser711@gmail.com?subject=Content%20project%20inquiry" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; border: 1.5px solid #FFFFFF; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">Email</a>
+<a href="https://www.linkedin.com/in/hagar-yasser/" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; border: 1.5px solid #FFFFFF; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">LinkedIn</a>
+</div>
+</div>
+</section>
+<footer style="background: #0C1428; color: #FFFFFF; padding: 24px 5%; border-top: 3px solid #C8243A">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<span style="font-size: 15px; color: #FFFFFF">Hagar Yasser Toto, PharmD</span>
+<span style="font-size: 15px; color: #C9D0E0">Medical Content Specialist and SEO Strategist</span>
+</div>
+</footer>
+<script>document.querySelectorAll('.menu nav a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));</script>
 
   <script>
     // Update top reading progress bar on scroll
