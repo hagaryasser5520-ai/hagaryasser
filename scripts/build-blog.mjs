@@ -8,6 +8,17 @@ const SITE_URL = 'https://www.hagaryasser.com';
 
 const EXISTING_GUIDES = [
   {
+    slug: 'ai-overviews-healthcare',
+    title: 'AI Overviews in Healthcare: How Pharmacies and Clinics Get Cited in Google and ChatGPT',
+    fullHeadline: 'AI Overviews in Healthcare: How Pharmacies and Clinics Get Cited in Google and ChatGPT',
+    description: 'Practical AI Overviews strategy for pharmacies and clinics, including how to earn visibility in Google AI summaries and ChatGPT.',
+    category: 'Medical Writing & Healthcare SEO',
+    date: '2026-12-20',
+    image: '/blog/ai-overviews-healthcare/featured.jpg',
+    image_alt: 'Independent pharmacist reviewing structured clinical service pages on a laptop',
+    readMinutes: 14
+  },
+  {
     slug: 'pharmacy-seo-for-independent-pharmacies',
     title: 'Pharmacy SEO for Independent Pharmacies: How to Rank Locally and Win More Patients',
     fullHeadline: 'Pharmacy SEO for Independent Pharmacies: How to Rank Locally and Win More Patients in 2027',
@@ -641,11 +652,11 @@ function updateBlogIndex(allGuides) {
       }).join('\n') + `\n</div>`
     : '';
 
-  const newGuidesSection = `<section id="guides" style="background: #F4F6FA; padding: 54px 5%">
+  const newGuidesSection = `<section id="medical-writing-seo" style="background: #F4F6FA; padding: 54px 5%">
 <div style="max-width: 1180px; margin: 0 auto">
 <div class="sec-head">
 <span class="sec-num" style="background: #C8243A">I</span>
-<div><h2>SEO guides for <span style="color: #C8243A">pharmacies and health brands</span></h2><p>How health content gets planned, fact-checked and ranked, with numbers from real projects.</p></div>
+<div><h2>Medical Writing <span style="color: #C8243A">&amp; Healthcare SEO</span></h2><p>Articles on medical writing, healthcare content strategy, and search optimization.</p></div>
 </div>
 ${featuredHtml}${olderGridHtml}
 <p style="margin: 18px 0 0; font-size: 15px; color: #4A5570">More guides on medical writing and SEO are on the way.</p>

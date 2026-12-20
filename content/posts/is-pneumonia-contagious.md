@@ -7,7 +7,7 @@ category: "Patient-Focused Health"
 date: "2026-12-20"
 image: "/cold.webp"
 image_alt: "Cold and respiratory illness care supplies on a table"
-published: true
+published: false
 ---
 ## Quick Overview
 
