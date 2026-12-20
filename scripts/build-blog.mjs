@@ -623,7 +623,7 @@ function updateBlogIndex(allGuides) {
 
   // 1. Update chip count: SEO guides <b>N</b>
   html = html.replace(
-    /(<a\s+class="chip"\s+href="#guides">\s*SEO guides\s*<b>)\d+(<\/b>\s*<\/a>)/i,
+    /(<a\s+class="chip"\s+href="#medical-writing-seo">\s*Medical Writing &amp; Healthcare SEO\s*<b>)\d+(<\/b>\s*<\/a>)/i,
     `$1${allGuides.length}$2`
   );
 
