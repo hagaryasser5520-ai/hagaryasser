@@ -5,6 +5,7 @@ meta_title: "Is Pneumonia Contagious? Spread and Prevention"
 description: "Is pneumonia contagious? Learn which pneumonia-causing germs spread, how transmission works, and practical steps to protect your household."
 category: "For Patients"
 date: "2026-12-20"
+reviewed_date: "2026-12-20"
 image: "/og-image.png"
 image_alt: "Hagar Toto medical writing and healthcare education brand image for patient readers"
 published: true
