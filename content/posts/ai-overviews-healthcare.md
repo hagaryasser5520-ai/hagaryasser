@@ -13,7 +13,7 @@ image: /images/blog/Gemini_Generated_Image_1ae8a46c52176a2c.jpeg
 image_alt: >-
   Independent pharmacist reviewing structured clinical service pages on a laptop
   at a wooden pharmacy consultation counter
-published: true
+published: false
 ---
 <!DOCTYPE html>
 <html lang="en">
