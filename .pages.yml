@@ -1,0 +1,52 @@
+media:
+  input: images/blog
+  output: /images/blog
+
+content:
+  - name: posts
+    label: Blog Posts
+    type: collection
+    path: content/posts
+    filename: "{fields.slug}.md"
+    view:
+      fields: [ title, date, published ]
+      primary: title
+      sort: [ date ]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Post Title (H1)
+        type: string
+        required: true
+      - name: slug
+        label: URL Slug (e.g. dental-seo-guide)
+        type: string
+        required: true
+      - name: meta_title
+        label: Meta Title (Under 65 chars)
+        type: string
+      - name: description
+        label: Meta Description (Under 155 chars)
+        type: text
+      - name: category
+        label: Category
+        type: string
+      - name: date
+        label: Publish Date
+        type: date
+        required: true
+      - name: image
+        label: Featured Image
+        type: image
+      - name: image_alt
+        label: Image Alt Text
+        type: string
+      - name: published
+        label: Published
+        type: boolean
+        default: true
+      - name: body
+        label: Article Content
+        type: rich-text
