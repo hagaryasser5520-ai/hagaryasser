@@ -4,6 +4,7 @@ import path from 'node:path';
 const ROOT = process.cwd();
 const POSTS_DIR = path.join(ROOT, 'content', 'posts');
 const BLOG_INDEX_PATH = path.join(ROOT, 'blog', 'index.html');
+const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
 const SITE_URL = 'https://www.hagaryasser.com';
 
 const EXISTING_GUIDES = [
@@ -280,7 +281,7 @@ function buildPostHtml(post) {
     : '';
 
   const schemaObj = {
-    "@context": "[https://schema.org](https://schema.org)",
+    "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "WebPage",
@@ -316,6 +317,18 @@ function buildPostHtml(post) {
     ]
   };
 
+  if (Array.isArray(post.faqs) && post.faqs.length > 0) {
+    schemaObj["@graph"].push({
+      "@type": "FAQPage",
+      "@id": `${postUrl}#faq`,
+      "mainEntity": post.faqs.map(faq => ({
+        "@type": "Question",
+        "name": faq.question,
+        "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
+      }))
+    });
+  }
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -344,11 +357,11 @@ function buildPostHtml(post) {
   <meta name="twitter:description" content="${escHtml(metaDesc)}">
   <meta name="twitter:image" content="${escHtml(imgUrl)}">
 
-  <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
-  <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
-  <link href="[https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Figtree:wght@400;500;600;700&amp;display=swap](https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Figtree:wght@400;500;600;700&amp;display=swap)" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
-  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -574,9 +587,9 @@ details[open] .faq-chevron{transform:rotate(180deg)}
 <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between">
 <h2 style="margin: 0; max-width: 640px; font: 600 clamp(30px, 3.6vw, 42px)/1.12 'Cormorant Garamond', Georgia, serif">Whoever you're writing for, let's make sure <span style="color: #F3C77A">they find you.</span></h2>
 <div style="display: flex; gap: 12px; flex-wrap: wrap">
-<a href="[https://wa.me/201128268746](https://wa.me/201128268746)" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; background: #C8243A; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">WhatsApp</a>
+<a href="https://wa.me/201128268746" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; background: #C8243A; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">WhatsApp</a>
 <a href="mailto:hagaryasser711@gmail.com?subject=Content%20project%20inquiry" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; border: 1.5px solid #FFFFFF; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">Email</a>
-<a href="[https://www.linkedin.com/in/hagar-yasser/](https://www.linkedin.com/in/hagar-yasser/)" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; border: 1.5px solid #FFFFFF; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">LinkedIn</a>
+<a href="https://www.linkedin.com/in/hagar-yasser/" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; border: 1.5px solid #FFFFFF; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">LinkedIn</a>
 </div>
 </div>
 </section>
@@ -617,55 +630,84 @@ details[open] .faq-chevron{transform:rotate(180deg)}
 </html>`;
 }
 
+function getGuideGroup(post) {
+  const category = String(post.category || '').toLowerCase();
+  if (category.includes('patient')) return 'patients';
+  if (category.includes('professional')) return 'professionals';
+  return 'seo';
+}
+
 function updateBlogIndex(allGuides) {
-  if (!fs.existsSync(BLOG_INDEX_PATH) || allGuides.length === 0) return;
+  if (!fs.existsSync(BLOG_INDEX_PATH)) return;
   let html = fs.readFileSync(BLOG_INDEX_PATH, 'utf8');
+  const groups = {
+    seo: allGuides.filter(p => getGuideGroup(p) === 'seo'),
+    patients: allGuides.filter(p => getGuideGroup(p) === 'patients'),
+    professionals: allGuides.filter(p => getGuideGroup(p) === 'professionals')
+  };
 
-  // 1. Update chip count: SEO guides <b>N</b>
-  html = html.replace(
-    /(<a\s+class="chip"\s+href="#medical-writing-seo">\s*Medical Writing &amp; Healthcare SEO\s*<b>)\d+(<\/b>\s*<\/a>)/i,
-    `$1${allGuides.length}$2`
-  );
+  const chipCounts = [
+    ['medical-writing-seo', groups.seo.length],
+    ['for-patients', groups.patients.length],
+    ['for-healthcare-professionals', groups.professionals.length]
+  ];
+  for (const [id, count] of chipCounts) {
+    const chipPattern = new RegExp('(<a\\s+class="chip"\\s+href="#' + id + '">[\\s\\S]*?<b>)\\d+(<\\/b>\\s*<\\/a>)', 'i');
+    html = html.replace(chipPattern, '$1' + count + '$2');
+  }
 
-  // 2. Build #guides section body (featured newest + grid of remaining guides)
-  const newest = allGuides[0];
-  const older = allGuides.slice(1);
-  const newestImg = newest.image
-    ? (newest.image.startsWith('http') || newest.image.startsWith('/') ? newest.image : `/${newest.image}`)
-    : '/og-image.png?v=4';
-  const newestMeta = `${(newest.category || 'HEALTHCARE SEO').toUpperCase()} · ${formatDateShort(newest.date)} · ${newest.readMinutes} MIN READ`;
+  const configs = [
+    { key: 'seo', id: 'medical-writing-seo', number: 'I', numberColor: '#C8243A', background: '#F4F6FA',
+      heading: 'Medical Writing <span style="color: #C8243A">&amp; Healthcare SEO</span>',
+      description: 'Articles on medical writing, healthcare content strategy, and search optimization.',
+      empty: 'More guides on medical writing and SEO are on the way.' },
+    { key: 'patients', id: 'for-patients', number: 'II', numberColor: '#14213D', background: '#FFFFFF',
+      heading: 'For <span style="color: #C8243A">Patients</span>',
+      description: 'Clear, evidence-based health information to help patients understand their health and make informed decisions.',
+      empty: 'New patient-focused articles are coming soon.' },
+    { key: 'professionals', id: 'for-healthcare-professionals', number: 'III', numberColor: '#C8243A', background: '#F4F6FA',
+      heading: 'For <span style="color: #C8243A">Healthcare Professionals</span>',
+      description: 'Clinical and professional content for pharmacists, clinicians, and other healthcare teams.',
+      empty: 'Professional articles are coming soon.' }
+  ];
 
-  const featuredHtml = `<a class="feat" href="/blog/${escHtml(newest.slug)}/">
-<div class="feat-img"><img src="${escHtml(newestImg)}" width="1600" height="900" alt="${escHtml(newest.image_alt || newest.title)}"><span class="feat-badge">NEW GUIDE</span></div>
-<div class="feat-body">
-<small class="meta">${escHtml(newestMeta)}</small>
-<h3>${escHtml(newest.title)}</h3>
-<p>${escHtml(newest.description || '')}</p>
-<span class="pill">Read the guide <span aria-hidden="true">→</span></span>
-</div>
-</a>`;
+  function renderSection(config) {
+    const items = groups[config.key];
+    let cards = '';
+    if (items.length > 0) {
+      const newest = items[0];
+      const newestImg = newest.image
+        ? (newest.image.startsWith('http') || newest.image.startsWith('/') ? newest.image : '/' + newest.image)
+        : '/og-image.png';
+      const newestMeta = (newest.category || 'HEALTHCARE SEO').toUpperCase() + ' · ' + formatDateShort(newest.date) + ' · ' + newest.readMinutes + ' MIN READ';
+      const featuredHtml = '<a class="feat" href="/blog/' + escHtml(newest.slug) + '/">' +
+        '<div class="feat-img"><img src="' + escHtml(newestImg) + '" width="1600" height="900" alt="' + escHtml(newest.image_alt || newest.title) + '"><span class="feat-badge">NEW GUIDE</span></div>' +
+        '<div class="feat-body"><small class="meta">' + escHtml(newestMeta) + '</small>' +
+        '<h3>' + escHtml(newest.title) + '</h3><p>' + escHtml(newest.description || '') + '</p>' +
+        '<span class="pill">Read the guide <span aria-hidden="true">→</span></span></div></a>';
+      const older = items.slice(1);
+      const olderGridHtml = older.length > 0
+        ? '\n<div class="grid3" style="margin-top: 22px">\n' + older.map(p => {
+            const meta = (p.category || 'HEALTHCARE SEO').toUpperCase() + ' · ' + formatDateShort(p.date) + ' · ' + p.readMinutes + ' MIN READ';
+            return '<article class="card"><small class="meta">' + escHtml(meta) + '</small><h3>' + escHtml(p.title) + '</h3><p>' + escHtml(p.description || '') + '</p><a href="/blog/' + escHtml(p.slug) + '/" style="margin-top: auto; padding-top: 10px">Read the guide →</a></article>';
+          }).join('\n') + '\n</div>'
+        : '';
+      cards = featuredHtml + olderGridHtml;
+    } else {
+      cards = '<p style="margin: 0; padding: 28px; border: 1px dashed var(--rule); border-radius: 16px; color: var(--muted); text-align: center">' + escHtml(config.empty) + '</p>';
+    }
+    return '<section id="' + config.id + '" style="background: ' + config.background + '; padding: 54px 5%">' +
+      '<div style="max-width: 1180px; margin: 0 auto"><div class="sec-head">' +
+      '<span class="sec-num" style="background: ' + config.numberColor + '">' + config.number + '</span>' +
+      '<div><h2>' + config.heading + '</h2><p>' + config.description + '</p></div></div>' +
+      cards + '</div></section>';
+  }
 
-  const olderGridHtml = older.length > 0
-    ? `\n<div class="grid3" style="margin-top: 22px">\n` + older.map(p => {
-        const meta = `${(p.category || 'HEALTHCARE SEO').toUpperCase()} · ${formatDateShort(p.date)} · ${p.readMinutes} MIN READ`;
-        return `<article class="card"><small class="meta">${escHtml(meta)}</small><h3>${escHtml(p.title)}</h3><p>${escHtml(p.description || '')}</p><a href="/blog/${escHtml(p.slug)}/" style="margin-top: auto; padding-top: 10px">Read the guide →</a></article>`;
-      }).join('\n') + `\n</div>`
-    : '';
+  for (const config of configs) {
+    const sectionPattern = new RegExp('<section id="' + config.id + '"[\\s\\S]*?<\\/section>');
+    html = html.replace(sectionPattern, renderSection(config));
+  }
 
-  const newGuidesSection = `<section id="medical-writing-seo" style="background: #F4F6FA; padding: 54px 5%">
-<div style="max-width: 1180px; margin: 0 auto">
-<div class="sec-head">
-<span class="sec-num" style="background: #C8243A">I</span>
-<div><h2>Medical Writing <span style="color: #C8243A">&amp; Healthcare SEO</span></h2><p>Articles on medical writing, healthcare content strategy, and search optimization.</p></div>
-</div>
-${featuredHtml}${olderGridHtml}
-<p style="margin: 18px 0 0; font-size: 15px; color: #4A5570">More guides on medical writing and SEO are on the way.</p>
-</div>
-</section>`;
-
-  html = html.replace(/<section id="medical-writing-seo"[\s\S]*?<\/section>/, newGuidesSection);
-
-  // 3. Update JSON-LD Blog schema blogPost array
   html = html.replace(
     /<script type="application\/ld\+json">([\s\S]*?)<\/script>/,
     (full, jsonText) => {
@@ -674,25 +716,40 @@ ${featuredHtml}${olderGridHtml}
         if (parsed['@type'] === 'Blog') {
           parsed.blogPost = allGuides.map(p => {
             const pImg = p.image
-              ? (p.image.startsWith('http') ? p.image : `${SITE_URL}${p.image.startsWith('/') ? '' : '/'}${p.image}`)
-              : `${SITE_URL}/og-image.png?v=4`;
+              ? (p.image.startsWith('http') ? p.image : SITE_URL + (p.image.startsWith('/') ? '' : '/') + p.image)
+              : SITE_URL + '/og-image.png';
             return {
               "@type": "BlogPosting",
               "headline": p.fullHeadline || p.title,
-              "url": `${SITE_URL}/blog/${p.slug}/`,
+              "url": SITE_URL + '/blog/' + p.slug + '/',
               "image": pImg,
               "datePublished": p.date,
               "author": { "@type": "Person", "name": "Hagar Yasser Toto" }
             };
           });
-          return `<script type="application/ld+json">${JSON.stringify(parsed)}</script>`;
+          return '<script type="application/ld+json">' + JSON.stringify(parsed) + '</script>';
         }
       } catch (_) {}
       return full;
     }
   );
-
   fs.writeFileSync(BLOG_INDEX_PATH, html, 'utf8');
+}
+
+function updateSitemap(allGuides) {
+  const existing = fs.existsSync(SITEMAP_PATH) ? fs.readFileSync(SITEMAP_PATH, 'utf8') : '';
+  const urls = new Map();
+  for (const match of existing.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*(?:<lastmod>([^<]+)<\/lastmod>)?\s*<\/url>/gs)) {
+    if (!match[1].includes('/blog/')) urls.set(match[1], match[2] || '');
+  }
+  const latestDate = allGuides.reduce((latest, post) => post.date > latest ? post.date : latest, '');
+  urls.set(SITE_URL + '/', urls.get(SITE_URL + '/') || latestDate);
+  urls.set(SITE_URL + '/blog/', latestDate);
+  for (const post of allGuides) urls.set(SITE_URL + '/blog/' + post.slug + '/', post.date);
+  const entries = [...urls.entries()].map(([url, date]) =>
+    '  <url><loc>' + escHtml(url) + '</loc>' + (date ? '<lastmod>' + escHtml(date) + '</lastmod>' : '') + '</url>'
+  );
+  fs.writeFileSync(SITEMAP_PATH, '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries.join('\n') + '\n</urlset>\n', 'utf8');
 }
 
 function main() {
@@ -712,6 +769,16 @@ function main() {
       const readMinutes = Math.max(2, Math.round(wordCount / 200));
       const { html, headings } = markdownToHtml(body);
 
+      const faqSection = body.match(/## Frequently Asked Questions\s*\n([\s\S]*?)(?=\n##\s|$)/i);
+      const faqs = [];
+      if (faqSection) {
+        const faqPattern = /(?:^|\n)###\s+([^\n]+)\n+([\s\S]*?)(?=\n###\s+|$)/g;
+        for (const match of faqSection[1].matchAll(faqPattern)) {
+          const answer = match[2].trim().replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_\x60]/g, '').replace(/\s+/g, ' ');
+          if (match[1].trim() && answer) faqs.push({ question: match[1].trim(), answer });
+        }
+      }
+
       const post = {
         slug,
         title: data.title || slug,
@@ -723,7 +790,8 @@ function main() {
         image_alt: data.image_alt || data.title || '',
         readMinutes,
         html,
-        headings
+        headings,
+        faqs
       };
 
       const outDir = path.join(ROOT, 'blog', slug);
@@ -742,7 +810,8 @@ function main() {
   ].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 
   updateBlogIndex(combined);
-  console.log(`Updated blog/index.html with ${combined.length} guide(s).`);
+  updateSitemap(combined);
+  console.log(`Updated blog/index.html and sitemap.xml with ${combined.length} guide(s).`);
 }
 
 main();
