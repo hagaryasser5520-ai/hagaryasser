@@ -663,7 +663,7 @@ ${featuredHtml}${olderGridHtml}
 </div>
 </section>`;
 
-  html = html.replace(/<section id="guides"[\s\S]*?<\/section>/, newGuidesSection);
+  html = html.replace(/<section id="medical-writing-seo"[\s\S]*?<\/section>/, newGuidesSection);
 
   // 3. Update JSON-LD Blog schema blogPost array
   html = html.replace(
