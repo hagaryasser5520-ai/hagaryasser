@@ -1,13 +1,14 @@
 ---
 title: "How Long Does the Flu Last? Symptoms, Recovery, and When to Seek Medical Care"
 slug: how-long-does-the-flu-last
-meta_title: "How Long Does the Flu Last? Recovery Timeline and Symptoms"
-description: "How long does the flu last? See the usual symptom timeline, how long you may be contagious, why fatigue lingers, and when to get medical care."
-category: "Patient-Focused Health"
-date: "2026-12-20"
-image: "/cold.webp"
-image_alt: "Cold and respiratory illness care supplies on a table"
-published: false
+meta_title: "How Long Does the Flu Last? Timeline and Recovery"
+description: "How long does the flu last? See fever, cough, contagious period, return to work rules, antiviral timing, testing, and warning signs that need urgent care."
+category: "For Patients"
+date: "2026-12-21"
+reviewed_date: "2026-12-21"
+image: "/blog/how-long-does-the-flu-last/featured.jpg"
+image_alt: "Illustration of fading influenza virus particles beside tea, tissues, thermometer, and a blanket by a sunny window"
+published: true
 ---
 ## Quick Overview
 
