@@ -6,8 +6,8 @@ description: "Is pneumonia contagious? Learn which pneumonia-causing germs sprea
 category: "For Patients"
 date: "2026-12-20"
 reviewed_date: "2026-12-20"
-image: "/og-image.png"
-image_alt: "Hagar Toto medical writing and healthcare education brand image for patient readers"
+image: "/blog/is-pneumonia-contagious/featured.jpeg"
+image_alt: "Pharmacist counseling an older adult across a pharmacy counter with a pulse oximeter and prescription bottle nearby"
 published: true
 ---
 ## Quick Overview
