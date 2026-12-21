@@ -284,6 +284,9 @@ function buildPostHtml(post) {
     ? (post.image.startsWith('http') || post.image.startsWith('/') ? post.image : `/${post.image}`)
     : '';
 
+  const serviceCta = /seo|marketing/i.test(post.category || '')
+    ? { href: '/services/healthcare-seo/', label: 'See Healthcare SEO Services', explore: 'Explore Healthcare SEO' }
+    : { href: '/services/medical-blog-writing/', label: 'See Medical Blog Writing Services', explore: 'Explore Medical Blog Writing' };
   const desktopToc = post.headings.length > 0
     ? post.headings.map((h, idx) => `<a href="#${h.id}" class="toc-link block py-1.5 px-3 rounded-r-md hover:text-brandNavy">${idx + 1}. ${escHtml(h.text)}</a>`).join('\n            ')
     : '';
@@ -499,8 +502,8 @@ details[open] .faq-chevron{transform:rotate(180deg)}
             <p class="text-xs text-brandMuted leading-relaxed mb-4">
               Clinical service pages, patient articles, and local search strategy written by a pharmacist who understands regulatory boundaries.
             </p>
-            <a href="#contact" class="inline-flex items-center gap-1.5 text-xs font-heading font-bold text-brandNavy hover:text-brandAmber transition-colors">
-              <span>Inquire About Content Strategy</span>
+            <a href="${serviceCta.href}" class="inline-flex items-center gap-1.5 text-xs font-heading font-bold text-brandNavy hover:text-brandAmber transition-colors">
+              <span>${serviceCta.explore}</span>
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/>
               </svg>
@@ -559,8 +562,8 @@ details[open] .faq-chevron{transform:rotate(180deg)}
               <p class="!text-slate-200 text-sm sm:text-base leading-relaxed !mb-6">
                 Need clinically accurate service pages, patient guides, or an ongoing healthcare SEO strategy built for Google and AI search? Reach out directly to discuss your content goals.
               </p>
-              <a href="#contact" class="inline-flex items-center gap-2 bg-brandAmber hover:bg-brandRedDark text-white font-heading font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl transition-colors shadow-sm">
-                <span>Let's Talk About Your Project</span>
+              <a href="${serviceCta.href}" class="inline-flex items-center gap-2 bg-brandAmber hover:bg-brandRedDark text-white font-heading font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl transition-colors shadow-sm">
+                <span>${serviceCta.label}</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
                 </svg>
