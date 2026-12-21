@@ -381,6 +381,28 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 .menu .sub{padding:4px 0 4px 14px;display:grid;border-left:2px solid var(--rule);margin:0 0 4px 14px}
 .menu .sub a{font-size:15px;padding:9px 12px}
 .menu .mh{padding:12px 14px 2px;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--red)}
+
+/* category contrast: Patients teal, HCP navy, SEO crimson */
+.audcard.cat-patient{background:#E6F4F5;border-top:6px solid #0E7C86}
+.audcard.cat-hcp{background:#E9EDF5;border-top:6px solid #14213D}
+.cat-patient .audlabel{background:#0E7C86;border-color:#0E7C86;color:#fff}
+.cat-hcp .audlabel{background:#14213D;border-color:#14213D;color:#fff}
+.cat-patient .exlabel{color:#0B646C}.cat-hcp .exlabel{color:#14213D}
+.cat-patient .exrow{border-left:5px solid #0E7C86;background:#fff}
+.cat-hcp .exrow{border-left:5px solid #14213D;background:#fff}
+.cat-patient .exrow .read{color:#0B646C}.cat-patient .exrow .arr{border-color:#0E7C86;color:#0B646C}
+.cat-hcp .exrow .read{color:#14213D}.cat-hcp .exrow .arr{border-color:#14213D;color:#14213D}
+.pcard{border-top:6px solid var(--navy)}
+.pcard.cat-patient{border-top-color:#0E7C86}.pcard.cat-hcp{border-top-color:#14213D}.pcard.cat-seo{border-top-color:#C8243A}
+.pcard.cat-patient .pin{background:#E6F4F5}.pcard.cat-hcp .pin{background:#E9EDF5}.pcard.cat-seo .pin{background:#FBE9EC}
+.pcard .pill{color:#fff;border:0}
+.pcard.cat-patient .pill{background:#0E7C86}.pcard.cat-hcp .pill{background:#14213D}.pcard.cat-seo .pill{background:#C8243A}
+.pcard .readmore{display:block;margin-top:14px;font:600 14px var(--sans)}
+.pcard.cat-patient .readmore{color:#0B646C}.pcard.cat-hcp .readmore{color:#14213D}.pcard.cat-seo .readmore{color:#C8243A}
+.anat .row:nth-child(1){border-left-color:#C8243A}.anat .row:nth-child(1) .n{background:#C8243A}
+.anat .row:nth-child(2){border-left-color:#E2A03F}.anat .row:nth-child(2) .n{background:#9A6A14}
+.anat .row:nth-child(3){border-left-color:#0E7C86}.anat .row:nth-child(3) .n{background:#0E7C86}
+.anat .row:nth-child(4){border-left-color:#14213D}.anat .row:nth-child(4) .n{background:#14213D}
 </style>
 </head>
 <body>
@@ -450,13 +472,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 <header class="sh"><span class="plate">IV</span><div><h2>Plain language for patients, <span class="hl">clinical depth for peers</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg></div></header>
 <p class="audintro">Same checking standard, two reading levels. Tap an example to read the article.</p>
 <div class="aud">
-<div class="audcard"><span class="audlabel">Patient content</span><h3>For Patients</h3><p>Practical questions and comparisons, in plain, safe language with clear next steps.</p>
+<div class="audcard cat-patient"><span class="audlabel">Patient content</span><h3>For Patients</h3><p>Practical questions and comparisons, in plain, safe language with clear next steps.</p>
 <p class="exlabel">Example articles</p>
 <div class="exlist">
 <a class="exrow" href="/blog/how-long-does-the-flu-last/"><span><b>How Long Does the Flu Last?</b><span class="read">Read article</span></span><span class="arr" aria-hidden="true">&#8594;</span></a>
 <a class="exrow" href="/blog/is-pneumonia-contagious/"><span><b>Is Pneumonia Contagious?</b><span class="read">Read article</span></span><span class="arr" aria-hidden="true">&#8594;</span></a>
 </div></div>
-<div class="audcard"><span class="audlabel">HCP content</span><h3>For Healthcare Professionals</h3><p>Clinical content in a pharmacist voice, built on current guidelines and primary sources.</p>
+<div class="audcard cat-hcp"><span class="audlabel">HCP content</span><h3>For Healthcare Professionals</h3><p>Clinical content in a pharmacist voice, built on current guidelines and primary sources.</p>
 <p class="exlabel">Example article</p>
 <div class="exlist">
 <a class="exrow" href="/blog/ada-standards-of-care-2027-pharmacists/"><span><b>ADA Standards of Care 2027: What Pharmacists Need to Know</b><span class="read">Read article</span></span><span class="arr" aria-hidden="true">&#8594;</span></a>
@@ -469,9 +491,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 <div class="wrap">
 <header class="sh"><span class="plate">V</span><div><h2>Read the writing <span class="hl">before you hire it</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg></div></header>
 <div class="proof">
-<a class="pcard" href="/blog/ada-standards-of-care-2027-pharmacists/"><img src="/blog/ada-standards-of-care-2027-pharmacists/featured.jpg" alt="Featured image for the ADA Standards of Care 2027 article for pharmacists" loading="lazy"><span class="pin"><span class="pill">For Healthcare Professionals</span><b>ADA Standards of Care 2027: What Pharmacists Need to Know</b><span class="d">Guideline changes, translated into pharmacy practice.</span></span></a>
-<a class="pcard" href="/blog/how-long-does-the-flu-last/"><img src="/blog/how-long-does-the-flu-last/featured.jpg" alt="Illustration of fading influenza virus particles beside tea, tissues, and a thermometer" loading="lazy"><span class="pin"><span class="pill">For Patients</span><b>How Long Does the Flu Last?</b><span class="d">Symptoms, recovery, and when to seek medical care.</span></span></a>
-<a class="pcard" href="/blog/ai-overviews-healthcare/"><img src="/blog/ai-overviews-healthcare/featured.jpg" alt="Featured image for the AI Overviews in Healthcare article" loading="lazy"><span class="pin"><span class="pill">Medical Writing and SEO</span><b>AI Overviews in Healthcare</b><span class="d">How pharmacies and clinics get cited in Google and ChatGPT.</span></span></a>
+<a class="pcard cat-hcp" href="/blog/ada-standards-of-care-2027-pharmacists/"><img src="/blog/ada-standards-of-care-2027-pharmacists/featured.jpg" alt="Featured image for the ADA Standards of Care 2027 article for pharmacists" loading="lazy"><span class="pin"><span class="pill">For Healthcare Professionals</span><b>ADA Standards of Care 2027: What Pharmacists Need to Know</b><span class="d">Guideline changes, translated into pharmacy practice.</span><span class="readmore">Read article &rarr;</span></span></a>
+<a class="pcard cat-patient" href="/blog/how-long-does-the-flu-last/"><img src="/blog/how-long-does-the-flu-last/featured.jpg" alt="Illustration of fading influenza virus particles beside tea, tissues, and a thermometer" loading="lazy"><span class="pin"><span class="pill">For Patients</span><b>How Long Does the Flu Last?</b><span class="d">Symptoms, recovery, and when to seek medical care.</span><span class="readmore">Read article &rarr;</span></span></a>
+<a class="pcard cat-seo" href="/blog/ai-overviews-healthcare/"><img src="/blog/ai-overviews-healthcare/featured.jpg" alt="Featured image for the AI Overviews in Healthcare article" loading="lazy"><span class="pin"><span class="pill">Medical Writing and SEO</span><b>AI Overviews in Healthcare</b><span class="d">How pharmacies and clinics get cited in Google and ChatGPT.</span><span class="readmore">Read article &rarr;</span></span></a>
 </div>
 </div>
 </section>

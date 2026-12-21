@@ -354,6 +354,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 .menu .sub{padding:4px 0 4px 14px;display:grid;border-left:2px solid var(--rule);margin:0 0 4px 14px}
 .menu .sub a{font-size:15px;padding:9px 12px}
 .menu .mh{padding:12px 14px 2px;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--red)}
+
+/* contrast: cluster nodes + DentalBase blue case */
+.cluster .spoke:first-child{background:#0E7C86;border:0;color:#fff}
+.cluster .spoke:last-child{background:#C8243A;border:0;color:#fff}
+.cluster .spoke:first-child b,.cluster .spoke:last-child b{color:#fff}
+.cluster .spoke:first-child span,.cluster .spoke:last-child span{color:#EAF6F7}
+.cluster .hub{background:linear-gradient(145deg,#04346C,#0A5AA6)}
+.case{background:linear-gradient(160deg,#04346C,#062A52)}
+.case .plate{color:#04346C}.case .hl{color:#F3C77A}
+.kpi:nth-child(1){background:#EAF1F8}.kpi:nth-child(2){background:#E6F4F5}.kpi:nth-child(3){background:#FDF3E2}.kpi:nth-child(4){background:#FBE9EC}
+.kpi .v{color:#04346C}
+.reading a:nth-child(1){border-top:6px solid #C8243A;background:#FBE9EC}
+.reading a:nth-child(2){border-top:6px solid #14213D;background:#E9EDF5}
+.reading .readmore{display:block;margin-top:14px;font:600 14px var(--sans);color:#C8243A}
+.reading a:nth-child(2) .readmore{color:#14213D}
 </style>
 </head>
 <body>
@@ -473,8 +488,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 <div class="wrap">
 <header class="sh"><span class="plate">VI</span><div><h2>How local and AI search <span class="hl">actually work</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg></div></header>
 <div class="reading">
-<a href="/blog/pharmacy-seo-for-independent-pharmacies/"><b>Pharmacy SEO for Independent Pharmacies</b><span>How to rank locally and win more patients, written for independent pharmacy owners.</span></a>
-<a href="/blog/ai-overviews-healthcare/"><b>AI Overviews in Healthcare</b><span>How pharmacies and clinics get cited in Google and ChatGPT answers.</span></a>
+<a href="/blog/pharmacy-seo-for-independent-pharmacies/"><b>Pharmacy SEO for Independent Pharmacies</b><span>How to rank locally and win more patients, written for independent pharmacy owners.</span><span class="readmore">Read article &rarr;</span></a>
+<a href="/blog/ai-overviews-healthcare/"><b>AI Overviews in Healthcare</b><span>How pharmacies and clinics get cited in Google and ChatGPT answers.</span><span class="readmore">Read article &rarr;</span></a>
 </div>
 </div>
 </section>
