@@ -96,9 +96,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 .pts a{color:var(--red)}
 .who{font:italic 600 22px var(--serif);color:var(--red);margin:4px 0 0}
 .toc-h{font:700 clamp(30px,3.4vw,38px)/1.15 var(--serif);color:#8A1527;margin:36px 0 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px var(--sans);text-decoration:none;border:1.5px solid var(--navy);color:var(--navy);background:#fff;transition:transform .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;white-space:nowrap;max-width:100%;box-sizing:border-box;border-radius:999px;font:600 16px var(--sans);text-decoration:none;border:1.5px solid var(--navy);color:var(--navy);background:#fff;transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}
 .btn .arr{width:18px;height:18px}
+.btn svg{flex:none;width:18px;height:18px}
 .btn.solid{background:var(--red);border-color:var(--red);color:#fff}
 
 /* I. websites */
@@ -359,6 +360,33 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 .bcard .rd svg{width:16px;height:16px}
 @media(max-width:900px){.blog3{grid-template-columns:minmax(0,1fr)}}
 .anchor-off{position:relative;top:-118px;display:block;height:0}
+
+/* brand contrast cards + pharmacy cases + about balance */
+.work-sub{margin:30px 0 6px;font:700 clamp(26px,3vw,34px)/1.15 var(--serif);color:var(--navy)}
+.work-sub:first-of-type{margin-top:0}
+.work-note{margin:0 0 16px;max-width:68ch;font-size:17px;line-height:1.55;color:var(--text)}
+.wcard{border-top:6px solid var(--brand,var(--red))}
+.wcard .dom{color:var(--brand-d,var(--red-d));background:var(--brand-soft,#FBE3E6)}
+.wcard .who{color:var(--brand-d,var(--red-d))}
+.wcard .pts li::before{background:var(--brand,var(--red))}
+.wcard .visit{border-left:4px solid var(--brand,var(--red))}
+.wcard .visit:hover{border-color:var(--brand,var(--red));color:var(--brand-d,var(--red-d))}
+.brand-reveal{--brand:#D87B34;--brand-d:#9A4E14;--brand-soft:#FBEEDD}
+.brand-dental{--brand:#04346C;--brand-d:#04346C;--brand-soft:#E1ECF7}
+.brand-w5{--brand:#28336A;--brand-d:#28336A;--brand-soft:#E7E9F4}
+.brand-basin{--brand:#AD2D37;--brand-d:#8E212B;--brand-soft:#F9E7E4}
+.brand-thrive{--brand:#117DA8;--brand-d:#0B5D7E;--brand-soft:#E0F1F7}
+.brand-propharm{--brand:#2D5DA1;--brand-d:#211F52;--brand-soft:#E6EBF6}
+.pharm4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.wcard.mini{padding:22px 22px 20px}
+.wcard.mini h3{font-size:clamp(27px,3vw,34px)}
+@media(max-width:900px){.pharm4{grid-template-columns:minmax(0,1fr)}}
+.about-grid{position:relative;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:36px;align-items:stretch}
+.about-checks{display:flex;flex-direction:column;gap:14px;height:100%}
+.about-checks>div{flex:1;display:flex;align-items:center;gap:14px;padding:18px 20px;border:1px solid #E3E6EE;border-radius:14px;background:rgba(255,255,255,.9)}
+.about-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.about-chips span{font-size:13.5px;font-weight:700;color:#14213D;background:#F4F6FA;border:1px solid #E3E6EE;border-radius:999px;padding:6px 13px}
+@media(max-width:900px){.about-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -441,16 +469,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 <section class="band alt" id="work">
 <span class="anchor-off" id="websites"></span><span class="anchor-off" id="b2b"></span>
   <div class="wrap">
-    <header class="sh"><span class="plate">II</span><div><h2>Selected work, <span class="hl">live on client sites</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg><p class="lead">Websites and content written for the companies behind pharmacies and clinics.</p></div></header>
+    <header class="sh"><span class="plate">II</span><div><h2>Selected work, <span class="hl">live on client sites</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg><p class="lead">Websites and content written for pharmacies, clinics, and the companies behind them.</p></div></header>
+    <h3 class="work-sub">For pharmacy and dental platforms</h3>
     <div class="work2">
-      <article class="wcard">
+      <article class="wcard brand-reveal">
         <span class="dom">REVEALSITE.COM</span>
         <h3>RevealSite</h3>
         <p class="who">Marketing platform for independent pharmacies</p>
         <ul class="pts"><li>Wrote the company's entire new website: homepage, services, success stories and FAQs</li><li>Wrote the script for the homepage hero video</li><li>B2B messaging for independent pharmacy owners, with SEO built into every page</li></ul>
         <a class="visit" href="https://revealsite.com/" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
-      <article class="wcard alt2">
+      <article class="wcard brand-dental">
         <span class="dom">DENTALBASE.AI</span>
         <h3>DentalBase</h3>
         <p class="who">AI-powered growth platform for dental practices</p>
@@ -458,14 +487,43 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
         <a class="visit" href="https://www.dentalbase.ai/" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
     </div>
+
+    <h3 class="work-sub">Pharmacy websites, written page by page</h3>
+    <p class="work-note">Complete website content for independent U.S. pharmacies, each in its own local voice. On several, I also shaped the page layouts and key sections, as noted on each card.</p>
+    <div class="pharm4">
+      <article class="wcard mini brand-w5">
+        <span class="dom">BRECKENRIDGE, TEXAS</span>
+        <h3>W5 Pharmacy</h3>
+        <p class="who">Full website content</p>
+        <a class="visit" href="https://w5pharmacy.vercel.app/" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="wcard mini brand-basin">
+        <span class="dom">BASIN, WYOMING</span>
+        <h3>Basin Pharmacy</h3>
+        <p class="who">Content and the layout for 21 service pages</p>
+        <a class="visit" href="https://basinpharmacy.vercel.app/services" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="wcard mini brand-thrive">
+        <span class="dom">DELAWARE, OHIO</span>
+        <h3>ThriveRx Health Pharmacy</h3>
+        <p class="who">Content and wellness section layouts</p>
+        <a class="visit" href="https://thriverx-health-pharmacy.vercel.app/" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="wcard mini brand-propharm">
+        <span class="dom">POTTSTOWN, PENNSYLVANIA</span>
+        <h3>ProPharm Compounding</h3>
+        <p class="who">Content and the eight compounding areas</p>
+        <a class="visit" href="https://propharmcompounding.vercel.app/services" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+    </div>
     <div class="proof">
       <p class="who" style="margin:0">One article, three pharmacies</p>
       <h3>Tylenol vs. Advil vs. Aleve: which pain reliever should you take?</h3>
       <p class="lead" style="margin-top:8px">A question pharmacists hear every day, written once and published on three pharmacy sites, each in its own design. Inside: a side-by-side table, daily limits in plain numbers, guidance for pregnancy and when to get help.</p>
       <div class="rows">
-        <a class="prow" href="https://w5pharmacy.vercel.app/health-news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>W5 Pharmacy</b><span>Breckenridge, Texas</span></span><span class="rd">Read article</span></a>
-        <a class="prow" href="https://basinpharmacy.vercel.app/news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>Basin Pharmacy</b><span>Basin, Wyoming</span></span><span class="rd">Read article</span></a>
-        <a class="prow" href="https://thriverx-health-pharmacy.vercel.app/blog/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>ThriveRx Health Pharmacy</b><span>Delaware, Ohio</span></span><span class="rd">Read article</span></a>
+        <a class="prow" style="border-left:4px solid #28336A" href="https://w5pharmacy.vercel.app/health-news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>W5 Pharmacy</b><span>Breckenridge, Texas</span></span><span class="rd">Read article</span></a>
+        <a class="prow" style="border-left:4px solid #AD2D37" href="https://basinpharmacy.vercel.app/news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>Basin Pharmacy</b><span>Basin, Wyoming</span></span><span class="rd">Read article</span></a>
+        <a class="prow" style="border-left:4px solid #117DA8" href="https://thriverx-health-pharmacy.vercel.app/blog/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>ThriveRx Health Pharmacy</b><span>Delaware, Ohio</span></span><span class="rd">Read article</span></a>
       </div>
     </div>
   </div>
@@ -485,28 +543,27 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
   </div>
 </section>
 
-<section id="about" style="position: relative; overflow: hidden; padding: 52px 5%">
-<img src="/brand/T.png" alt="" aria-hidden="true" style="position: absolute; right: -90px; top: -30px; height: 125%; width: auto; opacity: .06; pointer-events: none">
+<section id="about" style="position: relative; overflow: hidden; padding: 44px 5%">
+<img src="/brand/T.png" alt="" aria-hidden="true" style="position: absolute; right: -40px; top: 0; height: 100%; width: auto; opacity: .07; pointer-events: none">
 <div style="position: relative; max-width: 1180px; margin: 0 auto 24px; display: flex; flex-direction: column; gap: 12px">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .2em; color: #C8243A">ABOUT</p>
 <h2 style="margin: 0; font: 600 clamp(40px, 5vw, 64px)/1.1 'Cormorant Garamond', Georgia, serif; white-space: nowrap">So, who's <span class="tw"><img src="/brand/T.png" alt="T"><span class="shine" aria-hidden="true"></span></span><span class="oto" style="color: #C8243A">oto?</span></h2>
 </div>
-<div style="position: relative; max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 32px; align-items: start">
+<div class="about-grid">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; gap: 22px; align-items: flex-start; flex-wrap: wrap">
 <img src="/hagar-portrait.webp" width="700" height="860" alt="Hagar Yasser Toto" loading="lazy" style="flex: none; width: 230px; aspect-ratio: 230 / 280; border-radius: 120px 120px 16px 16px; background: #E8EBF3; border: 1.5px solid #14213D; outline: 1px solid #E3E6EE; outline-offset: -8px; height: auto; object-fit: cover; object-position: 50% 25%">
 <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px; font-size: 18px; line-height: 1.6; color: #34405A">
 <p style="margin: 0"><b style="color: #14213D; font-weight: 600">Hagar Yasser Toto, PharmD.</b> Books came first, then pharmacy: six years at Alexandria University and three behind the counter, learning how medicines work and how to explain them so people can follow along.</p>
 <p style="margin: 0">Now the two meet. I write for healthcare brands like RevealSite and DentalBase, and I enjoy what comes after the writing too: keyword data, site structure and Search Console.</p>
+<div class="about-chips"><span>PharmD, Alexandria University</span><span>3 years behind the counter</span><span>2 years evaluating AI models</span></div>
 </div>
 </div>
 </div>
-<div style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: grid; gap: 10px">
-<div style="display: flex; gap: 14px; padding: 14px 18px; border: 1px solid #E3E6EE; border-radius: 14px"><span style="flex: none; color: #C8243A; font-weight: 700">✓</span><div><b style="font: 600 21px/1.2 'Cormorant Garamond', serif">Clinical accuracy</b><p style="margin: 3px 0 0; font-size: 15px; color: #4A5570">Every claim checked by a pharmacist: doses, interactions and risks.</p></div></div>
-<div style="display: flex; gap: 14px; padding: 14px 18px; border: 1px solid #E3E6EE; border-radius: 14px"><span style="flex: none; color: #C8243A; font-weight: 700">✓</span><div><b style="font: 600 21px/1.2 'Cormorant Garamond', serif">SEO that fits health content</b><p style="margin: 3px 0 0; font-size: 15px; color: #4A5570">Written with the expertise and trust signals (E-E-A-T) Google expects.</p></div></div>
-<div style="display: flex; gap: 14px; padding: 14px 18px; border: 1px solid #E3E6EE; border-radius: 14px"><span style="flex: none; color: #C8243A; font-weight: 700">✓</span><div><b style="font: 600 21px/1.2 'Cormorant Garamond', serif">AI-assisted, human-reviewed</b><p style="margin: 3px 0 0; font-size: 15px; color: #4A5570">Two years evaluating AI models taught me where it speeds the work and where expert review is a must.</p></div></div>
-</div>
+<div class="about-checks">
+<div><span style="flex: none; color: #C8243A; font-weight: 700">✓</span><div><b style="font: 600 21px/1.2 'Cormorant Garamond', serif">Clinical accuracy</b><p style="margin: 3px 0 0; font-size: 15px; color: #4A5570">Every claim checked by a pharmacist: doses, interactions and risks.</p></div></div>
+<div><span style="flex: none; color: #C8243A; font-weight: 700">✓</span><div><b style="font: 600 21px/1.2 'Cormorant Garamond', serif">SEO that fits health content</b><p style="margin: 3px 0 0; font-size: 15px; color: #4A5570">Written with the expertise and trust signals (E-E-A-T) Google expects.</p></div></div>
+<div><span style="flex: none; color: #C8243A; font-weight: 700">✓</span><div><b style="font: 600 21px/1.2 'Cormorant Garamond', serif">AI-assisted, human-reviewed</b><p style="margin: 3px 0 0; font-size: 15px; color: #4A5570">Two years evaluating AI models taught me where it speeds the work and where expert review is a must.</p></div></div>
 </div>
 </div>
 </section>
