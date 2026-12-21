@@ -763,18 +763,7 @@ function updateSitemap(allGuides) {
   fs.writeFileSync(SITEMAP_PATH, '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries.join('\n') + '\n</urlset>\n', 'utf8');
 }
 
-function decodeStagedFeaturedImage() {
-  const stagedPath = path.join(ROOT, '.github', 'ada-2027-featured.jpg.b64');
-  if (!fs.existsSync(stagedPath)) return;
-  const outDir = path.join(ROOT, 'blog', 'ada-standards-of-care-2027-pharmacists');
-  fs.mkdirSync(outDir, { recursive: true });
-  const encoded = fs.readFileSync(stagedPath, 'utf8').replace(/\s+/g, '');
-  fs.writeFileSync(path.join(outDir, 'featured.jpg'), Buffer.from(encoded, 'base64'));
-  console.log('Decoded staged featured image for ADA Standards of Care 2027 article.');
-}
-
 function main() {
-  decodeStagedFeaturedImage();
   const cmsPosts = [];
 
   if (fs.existsSync(POSTS_DIR)) {
