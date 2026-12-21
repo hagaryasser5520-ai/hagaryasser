@@ -365,17 +365,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 .work-sub{margin:30px 0 6px;font:700 clamp(26px,3vw,34px)/1.15 var(--serif);color:var(--navy)}
 .work-sub:first-of-type{margin-top:0}
 .work-note{margin:0 0 16px;max-width:68ch;font-size:17px;line-height:1.55;color:var(--text)}
-.wcard{border-top:6px solid var(--brand,var(--red))}
-.wcard .dom{color:var(--brand-d,var(--red-d));background:var(--brand-soft,#FBE3E6)}
-.wcard .who{color:var(--brand-d,var(--red-d))}
-.wcard .pts li::before{background:var(--brand,var(--red))}
-.wcard .visit{border-left:4px solid var(--brand,var(--red))}
-.wcard .visit:hover{border-color:var(--brand,var(--red));color:var(--brand-d,var(--red-d))}
-.brand-reveal{--brand:#D87B34;--brand-d:#9A4E14;--brand-soft:#FBEEDD}
+.wcard{background:var(--brand-bg,var(--brand,var(--red)));border:none;color:#fff;box-shadow:0 24px 40px -30px rgba(20,33,61,.55)}
+.wcard h3{color:#fff}
+.wcard .dom{color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4)}
+.wcard .who{color:rgba(255,255,255,.94)}
+.wcard .pts li{color:rgba(255,255,255,.96)}
+.wcard .pts li::before{background:#fff}
+.wcard .visit{background:#fff;border:none;color:var(--brand-d,var(--red-d))}
+.wcard .visit:hover{background:rgba(255,255,255,.88);color:var(--brand-d,var(--red-d))}
+.work-cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.brand-reveal{--brand:#D87B34;--brand-d:#9A4E14;--brand-soft:#FBEEDD;--brand-bg:linear-gradient(135deg,#14213D 0%,#7A3E10 55%,#B45F1D 100%)}
 .brand-dental{--brand:#04346C;--brand-d:#04346C;--brand-soft:#E1ECF7}
 .brand-w5{--brand:#28336A;--brand-d:#28336A;--brand-soft:#E7E9F4}
 .brand-basin{--brand:#AD2D37;--brand-d:#8E212B;--brand-soft:#F9E7E4}
-.brand-thrive{--brand:#117DA8;--brand-d:#0B5D7E;--brand-soft:#E0F1F7}
+.brand-thrive{--brand:#117DA8;--brand-d:#0B5D7E;--brand-soft:#E0F1F7;--brand-bg:linear-gradient(135deg,#0B5D7E,#117DA8)}
 .brand-propharm{--brand:#2D5DA1;--brand-d:#211F52;--brand-soft:#E6EBF6}
 .pharm4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .wcard.mini{padding:22px 22px 20px}
@@ -473,9 +476,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
     <h3 class="work-sub">For pharmacy and dental platforms</h3>
     <div class="work2">
       <article class="wcard brand-reveal">
-        <span class="dom">REVEALSITE.COM</span>
+        <span class="dom">B2B PLATFORM &middot; REVEALSITE.COM</span>
         <h3>RevealSite</h3>
-        <p class="who">Marketing platform for independent pharmacies</p>
+        <p class="who">B2B marketing platform for independent pharmacies. Yes, I write B2B copy too.</p>
         <ul class="pts"><li>Wrote the company's entire new website: homepage, services, success stories and FAQs</li><li>Wrote the script for the homepage hero video</li><li>B2B messaging for independent pharmacy owners, with SEO built into every page</li></ul>
         <a class="visit" href="https://revealsite.com/" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
@@ -489,7 +492,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
     </div>
 
     <h3 class="work-sub">Pharmacy websites, written page by page</h3>
-    <p class="work-note">Complete website content for independent U.S. pharmacies, each in its own local voice. On several, I also shaped the page layouts and key sections, as noted on each card.</p>
+    <p class="work-note">Two of the pharmacy websites here. The full set lives on the Website Content page.</p>
     <div class="pharm4">
       <article class="wcard mini brand-w5">
         <span class="dom">BRECKENRIDGE, TEXAS</span>
@@ -503,29 +506,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
         <p class="who">Content and the layout for 21 service pages</p>
         <a class="visit" href="https://basinpharmacy.vercel.app/services" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
-      <article class="wcard mini brand-thrive">
-        <span class="dom">DELAWARE, OHIO</span>
-        <h3>ThriveRx Health Pharmacy</h3>
-        <p class="who">Content and wellness section layouts</p>
-        <a class="visit" href="https://thriverx-health-pharmacy.vercel.app/" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </article>
-      <article class="wcard mini brand-propharm">
-        <span class="dom">POTTSTOWN, PENNSYLVANIA</span>
-        <h3>ProPharm Compounding</h3>
-        <p class="who">Content and the eight compounding areas</p>
-        <a class="visit" href="https://propharmcompounding.vercel.app/services" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </article>
     </div>
-    <div class="proof">
-      <p class="who" style="margin:0">One article, three pharmacies</p>
-      <h3>Tylenol vs. Advil vs. Aleve: which pain reliever should you take?</h3>
-      <p class="lead" style="margin-top:8px">A question pharmacists hear every day, written once and published on three pharmacy sites, each in its own design. Inside: a side-by-side table, daily limits in plain numbers, guidance for pregnancy and when to get help.</p>
-      <div class="rows">
-        <a class="prow" style="border-left:4px solid #28336A" href="https://w5pharmacy.vercel.app/health-news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>W5 Pharmacy</b><span>Breckenridge, Texas</span></span><span class="rd">Read article</span></a>
-        <a class="prow" style="border-left:4px solid #AD2D37" href="https://basinpharmacy.vercel.app/news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>Basin Pharmacy</b><span>Basin, Wyoming</span></span><span class="rd">Read article</span></a>
-        <a class="prow" style="border-left:4px solid #117DA8" href="https://thriverx-health-pharmacy.vercel.app/blog/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>ThriveRx Health Pharmacy</b><span>Delaware, Ohio</span></span><span class="rd">Read article</span></a>
-      </div>
-    </div>
+    <div class="work-cta"><a class="btn solid" href="/services/website-content/#proof">See more website work <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
   </div>
 </section>
 

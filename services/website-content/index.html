@@ -396,6 +396,28 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 .menu .sub{padding:4px 0 4px 14px;display:grid;border-left:2px solid var(--rule);margin:0 0 4px 14px}
 .menu .sub a{font-size:15px;padding:9px 12px}
 .menu .mh{padding:12px 14px 2px;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--red)}
+
+.wcard{display:flex;flex-direction:column;background:var(--brand-bg,var(--brand,#14213D));border:none;color:#fff;box-shadow:0 24px 40px -30px rgba(20,33,61,.55)}
+.wcard .pin{display:flex;flex-direction:column;flex:1;box-sizing:border-box;padding:24px 22px 22px}
+.wcard .pill{align-self:flex-start;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4)}
+.wcard h3{color:#fff}
+.wcard .who{color:rgba(255,255,255,.94)}
+.wcard li{color:rgba(255,255,255,.96)}
+.wcard li::before{background:#fff}
+.wcard .exlist{margin-top:auto;padding-top:18px}
+.wcard .exrow{background:#fff;border:none}
+.wcard .exrow:hover{border-color:transparent;background:rgba(255,255,255,.88)}
+.wcard .exrow b{color:var(--brand-d,#14213D)}
+.wcard .exrow .read{color:var(--brand-d,#14213D)}
+.wcard .exrow .arr{border-color:var(--brand-d,#14213D);color:var(--brand-d,#14213D)}
+.brand-reveal{--brand:#D87B34;--brand-d:#9A4E14;--brand-bg:linear-gradient(135deg,#14213D 0%,#7A3E10 55%,#B45F1D 100%)}
+.brand-dental{--brand:#04346C;--brand-d:#04346C}
+.brand-w5{--brand:#28336A;--brand-d:#28336A}
+.brand-basin{--brand:#AD2D37;--brand-d:#8E212B}
+.brand-thrive{--brand:#117DA8;--brand-d:#0B5D7E;--brand-bg:linear-gradient(135deg,#0B5D7E,#117DA8)}
+.brand-propharm{--brand:#2D5DA1;--brand-d:#211F52}
+.work-sub{margin:30px 0 6px;font:600 clamp(26px,3vw,34px)/1.15 var(--serif);color:var(--navy)}
+.work-note{margin:0 0 16px;max-width:68ch;font-size:17px;line-height:1.55;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -459,7 +481,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 <div class="audcard"><span class="audlabel">From scratch</span><h3>New website, from scratch</h3><p>Page structure and copy for every page, built on your services and what your patients search for.</p>
 <p class="exlabel">Example websites</p>
 <div class="exlist">
-<a class="exrow" href="https://revealsite.com/" target="_blank" rel="noopener noreferrer"><span><b>RevealSite</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a>
+<a class="exrow" href="https://revealsite.com/" target="_blank" rel="noopener noreferrer"><span><b>RevealSite, B2B platform</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a>
 <a class="exrow" href="https://www.dentalbase.ai/" target="_blank" rel="noopener noreferrer"><span><b>DentalBase</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a>
 </div></div>
 <div class="audcard"><span class="audlabel">Rewrite</span><h3>Existing website, rewritten</h3><p>The same site with a clearer message and lighter pages, without throwing away what already works.</p>
@@ -473,10 +495,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 
 <section class="band alt" id="proof">
 <div class="wrap">
-<header class="sh"><span class="plate">V</span><div><h2>Two live sites, <span class="hl">written by a PharmD</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg></div></header>
+<header class="sh"><span class="plate">V</span><div><h2>All the website work, <span class="hl">live on client sites</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg></div></header>
+<h3 class="work-sub">For pharmacy and dental platforms</h3>
+<p class="work-note">Platform websites and B2B copy for the companies behind pharmacies and dental practices.</p>
 <div class="proof2">
-<div class="wcard"><img src="/revealsite.webp" width="960" height="447" alt="RevealSite homepage: Next-gen pharmacy marketing. Your Pharmacy Growth, Revealed" loading="lazy"><span class="pin"><span class="pill">Pharmacy marketing</span><h3>RevealSite</h3><p class="who">Marketing platform for independent pharmacies</p><ul><li>Wrote the company's entire new website: homepage, services, success stories and FAQs</li><li>Wrote the script for the homepage hero video</li><li>B2B messaging for independent pharmacy owners, with SEO built into every page</li></ul><span class="exlist"><a class="exrow" href="https://revealsite.com/" target="_blank" rel="noopener noreferrer"><span><b>revealsite.com</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a></span></span></div>
-<div class="wcard"><img src="/dentalbase.webp" width="960" height="547" alt="DentalBase homepage: Grow Your Practice. Automate Your Front Desk." loading="lazy"><span class="pin"><span class="pill">Dental platform</span><h3>DentalBase</h3><p class="who">AI-powered growth platform for dental practices</p><ul><li>A major contributor to the new website copy, from the platform story to the product pages</li><li>Contributing to a large share of the company's ongoing SEO and blog content</li></ul><span class="exlist"><a class="exrow" href="https://www.dentalbase.ai/" target="_blank" rel="noopener noreferrer"><span><b>dentalbase.ai</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a></span></span></div>
+<div class="wcard brand-reveal"><span class="pin"><span class="pill">B2B platform</span><h3>RevealSite</h3><p class="who">B2B marketing platform for independent pharmacies</p><ul><li>Wrote the company's entire new website: homepage, services, success stories and FAQs</li><li>Wrote the script for the homepage hero video</li><li>B2B messaging for independent pharmacy owners, with SEO built into every page</li></ul><span class="exlist"><a class="exrow" href="https://revealsite.com/" target="_blank" rel="noopener noreferrer"><span><b>revealsite.com</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a></span></span></div>
+<div class="wcard brand-dental"><span class="pin"><span class="pill">Dental platform</span><h3>DentalBase</h3><p class="who">AI-powered growth platform for dental practices</p><ul><li>A major contributor to the new website copy, from the platform story to the product pages</li><li>Contributing to a large share of the company's ongoing SEO and blog content</li></ul><span class="exlist"><a class="exrow" href="https://www.dentalbase.ai/" target="_blank" rel="noopener noreferrer"><span><b>dentalbase.ai</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a></span></span></div>
+</div>
+<h3 class="work-sub">Pharmacy websites, written page by page</h3>
+<p class="work-note">Complete website content for independent U.S. pharmacies, each in its own local voice. On several, I also shaped the page layouts and key sections, as noted on each card.</p>
+<div class="proof2">
+<div class="wcard brand-w5"><span class="pin"><span class="pill">Breckenridge, Texas</span><h3>W5 Pharmacy</h3><p class="who">Independent pharmacy website</p><ul><li>Full website content</li></ul><span class="exlist"><a class="exrow" href="https://w5pharmacy.vercel.app/" target="_blank" rel="noopener noreferrer"><span><b>w5pharmacy.vercel.app</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a></span></span></div>
+<div class="wcard brand-basin"><span class="pin"><span class="pill">Basin, Wyoming</span><h3>Basin Pharmacy</h3><p class="who">Independent pharmacy website</p><ul><li>Content and the layout for 21 service pages</li></ul><span class="exlist"><a class="exrow" href="https://basinpharmacy.vercel.app/services" target="_blank" rel="noopener noreferrer"><span><b>basinpharmacy.vercel.app</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a></span></span></div>
+<div class="wcard brand-thrive"><span class="pin"><span class="pill">Delaware, Ohio</span><h3>ThriveRx Health Pharmacy</h3><p class="who">Independent pharmacy website</p><ul><li>Content and wellness section layouts</li></ul><span class="exlist"><a class="exrow" href="https://thriverx-health-pharmacy.vercel.app/" target="_blank" rel="noopener noreferrer"><span><b>thriverx-health-pharmacy.vercel.app</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a></span></span></div>
+<div class="wcard brand-propharm"><span class="pin"><span class="pill">Pottstown, Pennsylvania</span><h3>ProPharm Compounding</h3><p class="who">Compounding pharmacy website</p><ul><li>Content and the eight compounding areas</li></ul><span class="exlist"><a class="exrow" href="https://propharmcompounding.vercel.app/services" target="_blank" rel="noopener noreferrer"><span><b>propharmcompounding.vercel.app</b><span class="read">Visit site</span></span><span class="arr" aria-hidden="true">&#8599;</span></a></span></span></div>
 </div>
 </div>
 </section>
