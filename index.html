@@ -417,6 +417,52 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 .tl{margin-top:12px}.tl li{padding:10px 0}.tools .tags{margin-bottom:0}
 @media(max-width:980px){.ai-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.ai-grid{grid-template-columns:minmax(0,1fr)}.midcta-in{padding:28px 22px}.midcta .btn{width:100%}}
+
+/* About, AI logos, Experience redesign */
+.about-sec{position:relative;overflow:hidden;padding:48px 5%}
+.about-snake{position:absolute;right:-30px;top:0;height:100%;width:auto;opacity:.05;pointer-events:none}
+.about-wrap{position:relative;max-width:1180px;margin:0 auto}
+.about-head{margin-bottom:26px}
+.about-head p{margin:0 0 10px;font-size:14px;font-weight:700;letter-spacing:.2em;color:#C8243A}
+.about-head h2{margin:0;font:600 clamp(40px,5vw,64px)/1.1 'Cormorant Garamond',Georgia,serif;white-space:nowrap;color:#14213D}
+.about-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:34px;align-items:start}
+.about-main{display:flex;gap:24px;align-items:flex-start}
+.about-photo{flex:none;width:210px;aspect-ratio:210/255;border-radius:110px 110px 16px 16px;background:#E8EBF3;border:1.5px solid #14213D;outline:1px solid #E3E6EE;outline-offset:-8px;height:auto;object-fit:cover;object-position:50% 25%}
+.about-bio{flex:1 1 280px;display:flex;flex-direction:column;gap:12px;font-size:17.5px;line-height:1.62;color:#34405A}
+.about-bio p{margin:0}.about-bio b{color:#14213D;font-weight:600}
+.about-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.about-chips span{font-size:13.5px;font-weight:700;color:#14213D;background:#F4F6FA;border:1px solid #E3E6EE;border-radius:999px;padding:6px 13px}
+.about-checks{display:grid;gap:12px}
+.about-check{display:flex;gap:13px;align-items:flex-start;padding:16px 18px;border:1px solid #E3E6EE;border-left:5px solid #C8243A;border-radius:14px;background:rgba(255,255,255,.94);box-sizing:border-box}
+.about-check:nth-child(2){border-left-color:#0E7C86}.about-check:nth-child(3){border-left-color:#E2A03F}
+.about-check .tick{flex:none;width:26px;height:26px;border-radius:50%;background:#FBE9EC;color:#C8243A;display:grid;place-items:center;font-weight:800;font-size:15px}
+.about-check:nth-child(2) .tick{background:#E0F1F2;color:#0E7C86}.about-check:nth-child(3) .tick{background:#FBF0DC;color:#9A6414}
+.about-check b{font:600 22px/1.15 'Cormorant Garamond',serif;color:#14213D}
+.about-check p{margin:3px 0 0;font-size:15px;line-height:1.5;color:#4A5570}
+@media(max-width:1020px){.about-grid{grid-template-columns:minmax(0,1fr)}.about-checks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.about-checks{grid-template-columns:minmax(0,1fr)}.about-main{flex-direction:column}.about-photo{width:180px}}
+.ai-logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.ai-logo{display:flex;gap:14px;align-items:center;background:#fff;border-radius:16px;padding:16px 18px;box-sizing:border-box;color:#14213D;box-shadow:0 18px 32px -26px rgba(0,0,0,.7)}
+.ai-logo .mark{flex:none;width:52px;height:52px;border-radius:14px;background:var(--tile,#F4F6FA);display:grid;place-items:center}
+.ai-logo svg{width:32px;height:32px}
+.ai-logo b{display:block;font-size:17px;line-height:1.2}
+.ai-logo span{display:block;margin-top:3px;font-size:13.5px;line-height:1.4;color:#4A5570}
+@media(max-width:1020px){.ai-logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ai-logos{grid-template-columns:minmax(0,1fr)}}
+.xp2{padding:50px 5%}
+.xp2 .wrap{max-width:1180px;margin:0 auto;display:block}
+.xp-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:24px}
+.xp-head h2{margin:0;font:600 clamp(34px,4vw,48px)/1.1 var(--serif);color:var(--navy)}
+.xp-langs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.xp-langs b{font-size:13px;letter-spacing:.14em;color:#C8243A;margin-right:2px}
+.xp-langs span{font-size:13.5px;font-weight:700;color:#14213D;background:#fff;border:1px solid #E3E6EE;border-radius:999px;padding:6px 13px}
+.xp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.xp-card{background:#fff;border:1px solid #E3E6EE;border-top:5px solid #14213D;border-radius:16px;padding:18px 20px;box-sizing:border-box}
+.xp-card:nth-child(2){border-top-color:#D87B34}.xp-card:nth-child(3){border-top-color:#0E7C86}.xp-card:nth-child(4){border-top-color:#C8243A}.xp-card:nth-child(5){border-top-color:#E2A03F;grid-column:1/-1}
+.xp-date{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.08em;color:#8E212B;background:#FBE9EC;border-radius:999px;padding:4px 11px;margin-bottom:10px}
+.xp-card b{display:block;font:600 23px/1.2 'Cormorant Garamond',serif;color:#14213D}
+.xp-card span{display:block;margin-top:4px;font-size:15px;line-height:1.5;color:#4A5570}
+@media(max-width:860px){.xp-grid{grid-template-columns:minmax(0,1fr)}.xp-card:nth-child(5){grid-column:auto}}
 </style>
 </head>
 <body>
@@ -560,67 +606,72 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
   </div>
 </section>
 
-<section id="about" style="position: relative; overflow: hidden; padding: 44px 5%">
-<img src="/brand/T.png" alt="" aria-hidden="true" style="position: absolute; right: -40px; top: 0; height: 100%; width: auto; opacity: .07; pointer-events: none">
-<div style="position: relative; max-width: 1180px; margin: 0 auto 24px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .2em; color: #C8243A">ABOUT</p>
-<h2 style="margin: 0; font: 600 clamp(40px, 5vw, 64px)/1.1 'Cormorant Garamond', Georgia, serif; white-space: nowrap">So, who's <span class="tw"><img src="/brand/T.png" alt="T"><span class="shine" aria-hidden="true"></span></span><span class="oto" style="color: #C8243A">oto?</span></h2>
-</div>
+<section class="about-sec" id="about">
+<img class="about-snake" src="/brand/T.png" alt="" aria-hidden="true">
+<div class="about-wrap">
+<div class="about-head"><p>ABOUT</p><h2>So, who's <span class="tw"><img src="/brand/T.png" alt="T"><span class="shine" aria-hidden="true"></span></span><span style="color:#C8243A">oto?</span></h2></div>
 <div class="about-grid">
-<div style="display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; gap: 22px; align-items: flex-start; flex-wrap: wrap">
-<img src="/hagar-portrait.webp" width="700" height="860" alt="Hagar Yasser Toto" loading="lazy" style="flex: none; width: 230px; aspect-ratio: 230 / 280; border-radius: 120px 120px 16px 16px; background: #E8EBF3; border: 1.5px solid #14213D; outline: 1px solid #E3E6EE; outline-offset: -8px; height: auto; object-fit: cover; object-position: 50% 25%">
-<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px; font-size: 18px; line-height: 1.6; color: #34405A">
-<p style="margin: 0"><b style="color: #14213D; font-weight: 600">Hagar Yasser Toto, PharmD.</b> Books came first, then pharmacy: six years at Alexandria University and three behind the counter, learning how medicines work and how to explain them so people can follow along.</p>
-<p style="margin: 0">Now the two meet. I write for healthcare brands like RevealSite and DentalBase, and I enjoy what comes after the writing too: keyword data, site structure and Search Console.</p>
+<div class="about-main">
+<img class="about-photo" src="/hagar-portrait.webp" width="700" height="860" alt="Hagar Yasser Toto" loading="lazy">
+<div class="about-bio">
+<p><b>Hagar Yasser Toto, PharmD.</b> Books came first, then pharmacy: six years at Alexandria University and three behind the counter, learning how medicines work and how to explain them so people can follow along.</p>
+<p>Now the two meet. I write for healthcare brands like RevealSite and DentalBase, and I enjoy what comes after the writing too: keyword data, site structure and Search Console.</p>
 <div class="about-chips"><span>PharmD, Alexandria University</span><span>3 years behind the counter</span><span>Patient education</span></div>
 </div>
 </div>
-</div>
 <div class="about-checks">
-<div><span style="flex: none; color: #C8243A; font-weight: 700">✓</span><div><b style="font: 600 21px/1.2 'Cormorant Garamond', serif">Clinical accuracy</b><p style="margin: 3px 0 0; font-size: 15px; color: #4A5570">Every claim checked by a pharmacist: doses, interactions and risks.</p></div></div>
-<div><span style="flex: none; color: #C8243A; font-weight: 700">✓</span><div><b style="font: 600 21px/1.2 'Cormorant Garamond', serif">SEO that fits health content</b><p style="margin: 3px 0 0; font-size: 15px; color: #4A5570">Written with the expertise and trust signals (E-E-A-T) Google expects.</p></div></div>
-<div><span style="flex: none; color: #C8243A; font-weight: 700">✓</span><div><b style="font: 600 21px/1.2 'Cormorant Garamond', serif">Clear next steps</b><p style="margin: 3px 0 0; font-size: 15px; color: #4A5570">Practical guidance patients can follow and clinicians can stand behind.</p></div></div>
+<div class="about-check"><span class="tick" aria-hidden="true">✓</span><div><b>Clinical accuracy</b><p>Every claim checked by a pharmacist: doses, interactions and risks.</p></div></div>
+<div class="about-check"><span class="tick" aria-hidden="true">✓</span><div><b>SEO that fits health content</b><p>Written with the expertise and trust signals (E-E-A-T) Google expects.</p></div></div>
+<div class="about-check"><span class="tick" aria-hidden="true">✓</span><div><b>Clear next steps</b><p>Practical guidance patients can follow and clinicians can stand behind.</p></div></div>
+</div>
 </div>
 </div>
 </section>
-
-
-<section class="band xp alt" id="experience">
-  <div class="wrap">
-    <div>
-      <h2>Experience</h2>
-      <svg class="orn" aria-hidden="true"><use href="#flourish"/></svg>
-      <ol class="tl">
-        <li><time>2025 to now</time><div><b>Medical Content Writer <span class="amp">&amp;</span> SEO Specialist, DentalBase</b><span>AI-powered growth platform for U.S. dental practices</span></div></li>
-        <li><time>2025 to now</time><div><b>Medical Content Writer, RevealSite</b><span>Marketing platform for U.S. independent pharmacies</span></div></li>
-        <li><time>2024 to now</time><div><b>AI Trainer <span class="amp">&amp;</span> Model Evaluation Specialist</b></div></li>
-        <li><time>2021 to 2024</time><div><b>Community Pharmacist</b><span>Multiple pharmacies, Alexandria</span></div></li>
-        <li><time>2020 to 2026</time><div><b>Doctor of Pharmacy (PharmD)</b><span>Faculty of Pharmacy, Alexandria University, with hospital and pharmaceutical industry training</span></div></li>
-      </ol>
-    </div>
-    <div class="tools">
-      <h3>Languages</h3>
-      <div class="tags"><span>Arabic, native</span><span>English, professional</span></div>
-    </div>
-  </div>
-</section>
-
-
 
 <section class="aiwf" id="ai-workflow">
   <div class="wrap">
     <p class="eyebrow">AI WORKFLOW</p>
     <h2>AI, with a pharmacist in the loop</h2>
     <p class="lead">Two years of AI model training and medical accuracy evaluation in Arabic and English taught me where these tools genuinely help, and where they need a clinician to step in. I use them to move faster, never to skip the checking.</p>
+    <div class="ai-logos" aria-label="AI tools I use">
+      <div class="ai-logo" style="--tile:#E6F4F1"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z"></path></svg></span><span><b>ChatGPT</b><span>Research, outlines and first drafts</span></span></div>
+      <div class="ai-logo" style="--tile:#FBEDE6"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z" fill="#D97757" fill-rule="nonzero"></path></svg></span><span><b>Claude</b><span>Long-form drafting and careful revision</span></span></div>
+      <div class="ai-logo" style="--tile:#E8EEFC"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="#3186FF"></path><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#lobe-icons-gemini-fill-0)"></path><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#lobe-icons-gemini-fill-1)"></path><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#lobe-icons-gemini-fill-2)"></path><defs><linearGradient gradientUnits="userSpaceOnUse" id="lobe-icons-gemini-fill-0" x1="7" x2="11" y1="15.5" y2="12"><stop stop-color="#08B962"></stop><stop offset="1" stop-color="#08B962" stop-opacity="0"></stop></linearGradient><linearGradient gradientUnits="userSpaceOnUse" id="lobe-icons-gemini-fill-1" x1="8" x2="11.5" y1="5.5" y2="11"><stop stop-color="#F94543"></stop><stop offset="1" stop-color="#F94543" stop-opacity="0"></stop></linearGradient><linearGradient gradientUnits="userSpaceOnUse" id="lobe-icons-gemini-fill-2" x1="3.5" x2="17.5" y1="13.5" y2="12"><stop stop-color="#FABC12"></stop><stop offset=".46" stop-color="#FABC12" stop-opacity="0"></stop></linearGradient></defs></svg></span><span><b>Gemini</b><span>Research checks and fresh angles</span></span></div>
+      <div class="ai-logo" style="--tile:#E7F0FE"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.897 4h-.024l-.031 2.615h.022c1.715 0 3.046 1.357 5.94 6.246l.175.297.012.02 1.62-2.438-.012-.019a48.763 48.763 0 00-1.098-1.716 28.01 28.01 0 00-1.175-1.629C10.413 4.932 8.812 4 6.896 4z" fill="url(#muse-meta-fill-0)"></path><path d="M6.873 4C4.95 4.01 3.247 5.258 2.02 7.17a4.352 4.352 0 00-.01.017l2.254 1.231.011-.017c.718-1.083 1.61-1.774 2.568-1.785h.021L6.896 4h-.023z" fill="url(#muse-meta-fill-1)"></path><path d="M2.019 7.17l-.011.017C1.2 8.447.598 9.995.274 11.664l-.005.022 2.534.6.004-.022c.27-1.467.786-2.828 1.456-3.845l.011-.017L2.02 7.17z" fill="url(#muse-meta-fill-2)"></path><path d="M2.807 12.264l-2.533-.6-.005.022c-.177.918-.267 1.851-.269 2.786v.023l2.598.233v-.023a12.591 12.591 0 01.21-2.44z" fill="url(#muse-meta-fill-3)"></path><path d="M2.677 15.537a5.462 5.462 0 01-.079-.813v-.022L0 14.468v.024a8.89 8.89 0 00.146 1.652l2.535-.585a4.106 4.106 0 01-.004-.022z" fill="url(#muse-meta-fill-4)"></path><path d="M3.27 16.89c-.284-.31-.484-.756-.589-1.328l-.004-.021-2.535.585.004.021c.192 1.01.568 1.85 1.106 2.487l.014.017 2.018-1.745a2.106 2.106 0 01-.015-.016z" fill="url(#muse-meta-fill-5)"></path><path d="M10.78 9.654c-1.528 2.35-2.454 3.825-2.454 3.825-2.035 3.2-2.739 3.917-3.871 3.917a1.545 1.545 0 01-1.186-.508l-2.017 1.744.014.017C2.01 19.518 3.058 20 4.356 20c1.963 0 3.374-.928 5.884-5.33l1.766-3.13a41.283 41.283 0 00-1.227-1.886z" fill="#0082FB"></path><path d="M13.502 5.946l-.016.016c-.4.43-.786.908-1.16 1.416.378.483.768 1.024 1.175 1.63.48-.743.928-1.345 1.367-1.807l.016-.016-1.382-1.24z" fill="url(#muse-meta-fill-6)"></path><path d="M20.918 5.713C19.853 4.633 18.583 4 17.225 4c-1.432 0-2.637.787-3.723 1.944l-.016.016 1.382 1.24.016-.017c.715-.747 1.408-1.12 2.176-1.12.826 0 1.6.39 2.27 1.075l.015.016 1.589-1.425-.016-.016z" fill="#0082FB"></path><path d="M23.998 14.125c-.06-3.467-1.27-6.566-3.064-8.396l-.016-.016-1.588 1.424.015.016c1.35 1.392 2.277 3.98 2.361 6.971v.023h2.292v-.022z" fill="url(#muse-meta-fill-7)"></path><path d="M23.998 14.15v-.023h-2.292v.022c.004.14.006.282.006.424 0 .815-.121 1.474-.368 1.95l-.011.022 1.708 1.782.013-.02c.62-.96.946-2.293.946-3.91 0-.083 0-.165-.002-.247z" fill="url(#muse-meta-fill-8)"></path><path d="M21.344 16.52l-.011.02c-.214.402-.519.67-.917.787l.778 2.462a3.493 3.493 0 00.438-.182 3.558 3.558 0 001.366-1.218l.044-.065.012-.02-1.71-1.784z" fill="url(#muse-meta-fill-9)"></path><path d="M19.92 17.393c-.262 0-.492-.039-.718-.14l-.798 2.522c.449.153.927.222 1.46.222.492 0 .943-.073 1.352-.215l-.78-2.462c-.167.05-.341.075-.517.073z" fill="url(#muse-meta-fill-10)"></path><path d="M18.323 16.534l-.014-.017-1.836 1.914.016.017c.637.682 1.246 1.105 1.937 1.337l.797-2.52c-.291-.125-.573-.353-.9-.731z" fill="url(#muse-meta-fill-11)"></path><path d="M18.309 16.515c-.55-.642-1.232-1.712-2.303-3.44l-1.396-2.336-.011-.02-1.62 2.438.012.02.989 1.668c.959 1.61 1.74 2.774 2.493 3.585l.016.016 1.834-1.914a2.353 2.353 0 01-.014-.017z" fill="url(#muse-meta-fill-12)"></path><defs><linearGradient id="muse-meta-fill-0" x1="75.897%" x2="26.312%" y1="89.199%" y2="12.194%"><stop offset=".06%" stop-color="#0867DF"></stop><stop offset="45.39%" stop-color="#0668E1"></stop><stop offset="85.91%" stop-color="#0064E0"></stop></linearGradient><linearGradient id="muse-meta-fill-1" x1="21.67%" x2="97.068%" y1="75.874%" y2="23.985%"><stop offset="13.23%" stop-color="#0064DF"></stop><stop offset="99.88%" stop-color="#0064E0"></stop></linearGradient><linearGradient id="muse-meta-fill-2" x1="38.263%" x2="60.895%" y1="89.127%" y2="16.131%"><stop offset="1.47%" stop-color="#0072EC"></stop><stop offset="68.81%" stop-color="#0064DF"></stop></linearGradient><linearGradient id="muse-meta-fill-3" x1="47.032%" x2="52.15%" y1="90.19%" y2="15.745%"><stop offset="7.31%" stop-color="#007CF6"></stop><stop offset="99.43%" stop-color="#0072EC"></stop></linearGradient><linearGradient id="muse-meta-fill-4" x1="52.155%" x2="47.591%" y1="58.301%" y2="37.004%"><stop offset="7.31%" stop-color="#007FF9"></stop><stop offset="100%" stop-color="#007CF6"></stop></linearGradient><linearGradient id="muse-meta-fill-5" x1="37.689%" x2="61.961%" y1="12.502%" y2="63.624%"><stop offset="7.31%" stop-color="#007FF9"></stop><stop offset="100%" stop-color="#0082FB"></stop></linearGradient><linearGradient id="muse-meta-fill-6" x1="34.808%" x2="62.313%" y1="68.859%" y2="23.174%"><stop offset="27.99%" stop-color="#007FF8"></stop><stop offset="91.41%" stop-color="#0082FB"></stop></linearGradient><linearGradient id="muse-meta-fill-7" x1="43.762%" x2="57.602%" y1="6.235%" y2="98.514%"><stop offset="0%" stop-color="#0082FB"></stop><stop offset="99.95%" stop-color="#0081FA"></stop></linearGradient><linearGradient id="muse-meta-fill-8" x1="60.055%" x2="39.88%" y1="4.661%" y2="69.077%"><stop offset="6.19%" stop-color="#0081FA"></stop><stop offset="100%" stop-color="#0080F9"></stop></linearGradient><linearGradient id="muse-meta-fill-9" x1="30.282%" x2="61.081%" y1="59.32%" y2="33.244%"><stop offset="0%" stop-color="#027AF3"></stop><stop offset="100%" stop-color="#0080F9"></stop></linearGradient><linearGradient id="muse-meta-fill-10" x1="20.433%" x2="82.112%" y1="50.001%" y2="50.001%"><stop offset="0%" stop-color="#0377EF"></stop><stop offset="99.94%" stop-color="#0279F1"></stop></linearGradient><linearGradient id="muse-meta-fill-11" x1="40.303%" x2="72.394%" y1="35.298%" y2="57.811%"><stop offset=".19%" stop-color="#0471E9"></stop><stop offset="100%" stop-color="#0377EF"></stop></linearGradient><linearGradient id="muse-meta-fill-12" x1="32.254%" x2="68.003%" y1="19.719%" y2="84.908%"><stop offset="27.65%" stop-color="#0867DF"></stop><stop offset="100%" stop-color="#0471E9"></stop></linearGradient></defs></svg></span><span><b>Muse</b><span>Day-to-day writing and site work</span></span></div>
+      <div class="ai-logo" style="--tile:#EDEFF5"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M8.086.457a6.105 6.105 0 013.046-.415c1.333.153 2.521.72 3.564 1.7a.117.117 0 00.107.029c1.408-.346 2.762-.224 4.061.366l.063.03.154.076c1.357.703 2.33 1.77 2.918 3.198.278.679.418 1.388.421 2.126a5.655 5.655 0 01-.18 1.631.167.167 0 00.04.155 5.982 5.982 0 011.578 2.891c.385 1.901-.01 3.615-1.183 5.14l-.182.22a6.063 6.063 0 01-2.934 1.851.162.162 0 00-.108.102c-.255.736-.511 1.364-.987 1.992-1.199 1.582-2.962 2.462-4.948 2.451-1.583-.008-2.986-.587-4.21-1.736a.145.145 0 00-.14-.032c-.518.167-1.04.191-1.604.185a5.924 5.924 0 01-2.595-.622 6.058 6.058 0 01-2.146-1.781c-.203-.269-.404-.522-.551-.821a7.74 7.74 0 01-.495-1.283 6.11 6.11 0 01-.017-3.064.166.166 0 00.008-.074.115.115 0 00-.037-.064 5.958 5.958 0 01-1.38-2.202 5.196 5.196 0 01-.333-1.589 6.915 6.915 0 01.188-2.132c.45-1.484 1.309-2.648 2.577-3.493.282-.188.55-.334.802-.438.286-.12.573-.22.861-.304a.129.129 0 00.087-.087A6.016 6.016 0 015.635 2.31C6.315 1.464 7.132.846 8.086.457zm-.804 7.85a.848.848 0 00-1.473.842l1.694 2.965-1.688 2.848a.849.849 0 001.46.864l1.94-3.272a.849.849 0 00.007-.854l-1.94-3.393zm5.446 6.24a.849.849 0 000 1.695h4.848a.849.849 0 000-1.696h-4.848z" fill="url(#codex-gradient)"/>
+  <defs>
+    <linearGradient id="codex-gradient" gradientUnits="userSpaceOnUse" x1="12" x2="12" y1="0" y2="24">
+      <stop stop-color="#B1A7FF"/>
+      <stop offset=".5" stop-color="#7A9DFF"/>
+      <stop offset="1" stop-color="#3941FF"/>
+    </linearGradient>
+  </defs>
+</svg></span><span><b>Codex</b><span>Code edits and site builds</span></span></div>
+      <div class="ai-logo" style="--tile:#FBEDE6"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path clip-rule="evenodd" d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z" fill="#D97757" fill-rule="evenodd"></path></svg></span><span><b>Claude Code</b><span>HTML, templates and publishing</span></span></div>
+      <div class="ai-logo" style="--tile:#ECEEF2"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span><span><b>GitHub</b><span>Version control and clean deploys</span></span></div>
+    </div>
     <div class="ai-grid">
       <article class="ai-card"><h3>Evaluate</h3><p>RLHF preference data and review of AI text, voice and video for factual accuracy and clinical soundness.</p></article>
       <article class="ai-card"><h3>Prompt and plan</h3><p>Prompt engineering, editorial SOPs and repeatable workflows for research, outlines and first drafts.</p></article>
       <article class="ai-card"><h3>Build and publish</h3><p>Coding assistants and GitHub for site builds, HTML edits and CMS publishing, with every change reviewed before it ships.</p></article>
       <article class="ai-card"><h3>Fact-check</h3><p>Doses, interactions, claims and sources checked by a PharmD before anything reaches patients.</p></article>
     </div>
-    <div class="ai-tools" aria-label="AI tools I use"><span>Muse</span><span>ChatGPT</span><span>Gemini</span><span>Codex</span><span>Claude Code</span><span>GitHub</span></div>
     <p class="ai-note">Prompt Engineering Basics, IBM (2025). AI speeds up the draft. Clinical judgment decides what gets published.</p>
+  </div>
+</section>
+
+<section class="band xp2 alt" id="experience">
+  <div class="wrap">
+    <div class="xp-head"><div><h2>Experience</h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg></div>
+    <div class="xp-langs" aria-label="Languages"><b>LANGUAGES</b><span>Arabic, native</span><span>English, professional</span></div></div>
+    <ol class="xp-grid">
+      <li class="xp-card"><span class="xp-date">2025 TO NOW</span><b>Medical Content Writer &amp; SEO Specialist, DentalBase</b><span>AI-powered growth platform for U.S. dental practices</span></li>
+      <li class="xp-card"><span class="xp-date">2025 TO NOW</span><b>Medical Content Writer, RevealSite</b><span>Marketing platform for U.S. independent pharmacies</span></li>
+      <li class="xp-card"><span class="xp-date">2024 TO NOW</span><b>AI Trainer &amp; Model Evaluation Specialist</b></li>
+      <li class="xp-card"><span class="xp-date">2021 TO 2024</span><b>Community Pharmacist</b><span>Multiple pharmacies, Alexandria</span></li>
+      <li class="xp-card"><span class="xp-date">2020 TO 2026</span><b>Doctor of Pharmacy (PharmD)</b><span>Faculty of Pharmacy, Alexandria University, with hospital and pharmaceutical industry training</span></li>
+    </ol>
   </div>
 </section>
 
