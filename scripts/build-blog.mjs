@@ -9,6 +9,17 @@ const SITE_URL = 'https://www.hagaryasser.com';
 
 const EXISTING_GUIDES = [
   {
+    slug: 'ada-standards-of-care-2027-pharmacists',
+    title: 'ADA Standards of Care 2027: What Pharmacists Need to Know',
+    fullHeadline: 'ADA Standards of Care 2027: What Pharmacists Need to Know',
+    description: 'ADA Standards of Care 2027 updates for pharmacists: earlier CGM, GMI use, AID, GLP-1 therapy, kidney protection, lipids, and MASH care in practice.',
+    category: 'For Healthcare Professionals',
+    date: '2026-12-21',
+    image: '/blog/ada-standards-of-care-2027-pharmacists/featured.jpg',
+    image_alt: 'Pharmacist reviewing diabetes care guidance on a laptop beside a glucose monitor and insulin pen',
+    readMinutes: 9
+  },
+  {
     slug: 'ai-overviews-healthcare',
     title: 'AI Overviews in Healthcare: How Pharmacies and Clinics Get Cited in Google and ChatGPT',
     fullHeadline: 'AI Overviews in Healthcare: How Pharmacies and Clinics Get Cited in Google and ChatGPT',
@@ -752,7 +763,18 @@ function updateSitemap(allGuides) {
   fs.writeFileSync(SITEMAP_PATH, '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries.join('\n') + '\n</urlset>\n', 'utf8');
 }
 
+function decodeStagedFeaturedImage() {
+  const stagedPath = path.join(ROOT, '.github', 'ada-2027-featured.jpg.b64');
+  if (!fs.existsSync(stagedPath)) return;
+  const outDir = path.join(ROOT, 'blog', 'ada-standards-of-care-2027-pharmacists');
+  fs.mkdirSync(outDir, { recursive: true });
+  const encoded = fs.readFileSync(stagedPath, 'utf8').replace(/\s+/g, '');
+  fs.writeFileSync(path.join(outDir, 'featured.jpg'), Buffer.from(encoded, 'base64'));
+  console.log('Decoded staged featured image for ADA Standards of Care 2027 article.');
+}
+
 function main() {
+  decodeStagedFeaturedImage();
   const cmsPosts = [];
 
   if (fs.existsSync(POSTS_DIR)) {
