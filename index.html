@@ -31,7 +31,7 @@
 <style>
 :root{--navy:#14213D;--navy-d:#0C1428;--red:#C8243A;--red-d:#A51E33;--gold:#E2A03F;--gold-l:#F3C77A;--text:#34405A;--muted:#4A5570;--rule:#E3E6EE;--mist:#F4F6FA;--serif:'Cormorant Garamond',Georgia,serif;--sans:Figtree,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
 body{margin:0;background:#fff;color:var(--navy);font-family:var(--sans);overflow-x:clip}
 img{max-width:100%}
 a{color:var(--navy)}a:hover{color:var(--red)}
@@ -40,7 +40,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 .wm{font-family:var(--serif);font-weight:700;line-height:1;white-space:nowrap}
 .tw{position:relative;display:inline-block;width:.583em;height:.871em;vertical-align:-.088em;margin-left:-.04em}
 .tw img{display:block;width:100%;height:100%}
-.go-in{animation:rise 1.5s cubic-bezier(.6,.1,.2,1)}
+.go-in{animation:none}
 .shine{position:absolute;inset:0;opacity:0;background:linear-gradient(0deg,transparent 0%,transparent 38%,#FFF4D6 50%,transparent 62%,transparent 100%);background-size:100% 300%;background-position:0 0;animation:shine 2.4s ease-in-out 1.4s 1;-webkit-mask:url(/brand/T-lines.png) 0 0/100% 100% no-repeat;mask:url(/brand/T-lines.png) 0 0/100% 100% no-repeat}
 .oto{margin-left:-.14em}
 .mk{background:linear-gradient(transparent 58%,rgba(200,36,58,.2) 58%,rgba(200,36,58,.2) 90%,transparent 90%)}
@@ -56,7 +56,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 /* top bar */
 .topbar{background:var(--navy);padding:0 5%;position:sticky;top:0;z-index:20}
 .topbar .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:12px}
-.plaque{align-self:flex-start;margin-bottom:-46px;display:flex;flex-direction:column;align-items:center;gap:10px;padding:20px 30px 16px;background:var(--navy);border-bottom:4px solid var(--red);border-radius:0 0 22px 22px;text-decoration:none;font-size:62px;box-shadow:0 22px 30px -20px rgba(20,33,61,.55)}
+.plaque{align-self:center;margin-bottom:0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 24px 10px;background:var(--navy);border-bottom:4px solid var(--red);border-radius:0 0 22px 22px;text-decoration:none;font-size:42px;box-shadow:0 22px 30px -20px rgba(20,33,61,.55)}
 .plaque .tag{font:600 11.5px/1 var(--sans);letter-spacing:.3em;color:var(--gold)}
 .links{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap;padding:18px 0}
 .links a{padding:10px 11px;font-size:16px;color:#D6DBE7;text-decoration:none}
@@ -69,13 +69,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 .menu nav a{padding:12px 14px;border-radius:10px;text-decoration:none;font-size:16px;color:var(--navy)}
 .menu nav a:hover{background:var(--mist)}
 @media(max-width:1120px){.links{display:none}.menu{display:block}.navcta{margin-left:auto}}
-@media(max-width:820px){.plaque{font-size:34px;padding:12px 16px 10px;margin-bottom:-28px;gap:7px}.plaque .tag{font-size:8.5px;letter-spacing:.2em}.navcta{padding:0 16px;font-size:14px}}
+@media(max-width:820px){.plaque{font-size:30px;padding:9px 14px 8px;margin-bottom:0;gap:5px}.plaque .tag{font-size:8.5px;letter-spacing:.2em}.navcta{padding:0 16px;font-size:14px}}
 
 /* hero */
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:24px;width:100%}
 .lead-hero{margin:0;max-width:820px;font-size:23px;line-height:1.6;color:var(--text)}
 @media(max-width:1100px){.side{display:none!important}.row{grid-template-columns:minmax(0,1fr)!important}}
-@media(max-width:820px){.lead-hero{font-size:19px}#top{padding-top:70px!important}}
+@media(max-width:820px){.lead-hero{font-size:19px}#top{padding-top:44px!important}html{scroll-padding-top:92px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media (prefers-reduced-motion:reduce){.stack>*+*{display:none}}
 
@@ -268,21 +268,112 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 @media(max-width:820px){.xp .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
 
+
+/* nav dropdown */
+.dd{position:relative}
+.dd summary{list-style:none;cursor:pointer;padding:10px 11px;font-size:16px;color:#D6DBE7;display:inline-flex;align-items:center;gap:6px}
+.dd summary::-webkit-details-marker{display:none}
+.dd summary:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:8px}
+.dd summary svg{width:13px;height:13px;transition:transform .2s}
+.dd[open] summary svg{transform:rotate(180deg)}
+.dd nav{position:absolute;left:0;top:calc(100% + 8px);min-width:270px;background:#fff;border-radius:14px;box-shadow:0 24px 40px -18px rgba(20,33,61,.5);padding:8px;display:grid;z-index:30}
+.dd nav a{padding:12px 14px;border-radius:10px;text-decoration:none;font-size:16px;color:var(--navy)}
+.dd nav a:hover{background:var(--mist);color:var(--red);text-decoration:none}
+.dd nav a b{display:block;font:600 19px/1.2 var(--serif)}
+.dd nav a span{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.menu .sub{padding:4px 0 4px 14px;display:grid;border-left:2px solid var(--rule);margin:0 0 4px 14px}
+.menu .sub a{font-size:15px;padding:9px 12px}
+.menu .mh{padding:12px 14px 2px;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--red)}
+
+/* hero photo card */
+.hero-wrap{position:relative;max-width:1340px;margin:0 auto}
+.photocard{display:flex;align-items:center;gap:16px;text-align:left;background:#fff;border:1px solid var(--rule);border-top:3px solid var(--red);border-radius:6px 6px 16px 16px;padding:16px 20px;box-shadow:0 22px 36px -28px rgba(20,33,61,.5);max-width:430px;width:100%;box-sizing:border-box}
+.photocard img{flex:none;width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:2px solid var(--navy);background:#E8EBF3}
+.photocard .nm{display:block;font:700 25px/1.15 var(--serif);color:var(--navy)}
+.photocard .rl{display:block;font-size:15px;color:var(--red);font-weight:600;margin-top:2px}
+.photocard .hl2{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.photocard .hl2 span{font-size:12.5px;font-weight:600;color:var(--navy);background:var(--mist);border:1px solid var(--rule);border-radius:999px;padding:3px 10px}
+.hero-cta-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:20px;width:100%}
+@media(max-width:820px){.hero-cta-row{flex-direction:column}.photocard{margin:0 auto}}
+
+/* service cards */
+.svc3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svc{display:flex;flex-direction:column;gap:8px;padding:26px 24px 22px;background:#fff;border:1px solid var(--rule);border-top:3px solid var(--red);border-radius:6px 6px 16px 16px;color:var(--navy);text-decoration:none;box-sizing:border-box;transition:transform .25s,box-shadow .25s}
+.svc:nth-child(2){border-top-color:var(--navy)}
+.svc:nth-child(3){border-top-color:var(--gold)}
+.svc:hover{transform:translateY(-4px);box-shadow:0 22px 36px -28px rgba(20,33,61,.5);color:var(--navy)}
+.svc .no{flex:none;width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:600 20px var(--serif)}
+.svc:nth-child(2) .no{background:var(--navy)}
+.svc:nth-child(3) .no{background:var(--gold);color:var(--navy)}
+.svc b{font:600 28px/1.15 var(--serif)}
+.svc p{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
+.svc .go2{margin-top:auto;padding-top:10px;display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:700;color:var(--red)}
+.svc .go2 svg{width:16px;height:16px}
+.secondary{margin:0;font-size:16px;color:var(--muted)}
+.secondary b{color:var(--navy)}
+@media(max-width:900px){.svc3{grid-template-columns:minmax(0,1fr)}}
+
+/* results */
+.kpi3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.kcard{background:#fff;color:var(--navy);border-radius:16px;padding:24px;box-sizing:border-box;box-shadow:0 30px 50px -34px rgba(0,0,0,.5)}
+.kcard .big{display:block;font:700 clamp(40px,4.4vw,56px)/1 var(--serif);color:var(--red-d)}
+.kcard .lab{display:block;font-weight:600;font-size:16px;margin-top:8px}
+.kcard .sub{display:block;font-size:14.5px;color:var(--muted);margin-top:3px}
+.case-note{margin:18px 0 0;font-size:15px;color:#FBE3E6}
+.case-cta{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn.light{background:#fff;border-color:#fff;color:var(--red-d)}
+.btn.light:hover{color:var(--red-d)}
+@media(max-width:980px){.kpi3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.kpi3{grid-template-columns:minmax(0,1fr)}}
+
+/* selected work */
+.work2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.wcard{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--rule);border-top:3px solid var(--red);border-radius:6px 6px 16px 16px;padding:26px 24px 22px;box-sizing:border-box}
+.wcard.alt2{border-top-color:var(--navy)}
+.wcard .dom{align-self:flex-start;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--red);background:#FBE3E6;border-radius:999px;padding:4px 12px}
+.wcard.alt2 .dom{color:var(--navy);background:#E8EBF3}
+.wcard h3{margin:0;font:700 clamp(32px,3.4vw,42px)/1.1 var(--serif);color:var(--navy)}
+.wcard .pts{margin-top:2px}
+.visit{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:12px;background:var(--mist);text-decoration:none;color:var(--navy);font-weight:700;font-size:16px;box-sizing:border-box}
+.visit:hover{border-color:var(--red);color:var(--red)}
+.visit svg{flex:none;width:18px;height:18px}
+.proof{margin-top:20px;background:#fff;border:1px solid var(--rule);border-top:3px solid var(--gold);border-radius:6px 6px 16px 16px;padding:26px 24px 22px;box-sizing:border-box}
+.proof h3{margin:4px 0 0;font:700 clamp(28px,3vw,36px)/1.15 var(--serif);color:var(--navy)}
+.proof .rows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border:1px solid var(--rule);border-radius:12px;background:var(--mist);text-decoration:none;color:var(--navy);box-sizing:border-box}
+.prow:hover{border-color:var(--red);color:var(--red)}
+.prow b{display:block;font:600 20px/1.2 var(--serif)}
+.prow span{display:block;font-size:13.5px;color:var(--muted)}
+.prow .rd{flex:none;font-size:13.5px;font-weight:700;color:var(--red);white-space:nowrap}
+@media(max-width:900px){.work2{grid-template-columns:minmax(0,1fr)}.proof .rows{grid-template-columns:minmax(0,1fr)}}
+
+/* latest blog */
+.blog3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.bcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--rule);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--navy);box-sizing:border-box;transition:transform .25s,box-shadow .25s}
+.bcard:hover{transform:translateY(-4px);box-shadow:0 22px 36px -28px rgba(20,33,61,.5);color:var(--navy)}
+.bcard img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.bcard .bin{display:block;padding:18px 20px 20px;box-sizing:border-box}
+.bcard .cat{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.05em;color:var(--red);background:#FBE3E6;border-radius:999px;padding:4px 11px}
+.bcard b{display:block;font:700 25px/1.2 var(--serif);margin-top:11px}
+.bcard .rd{display:inline-flex;align-items:center;gap:8px;margin-top:13px;font-size:15px;font-weight:700;color:var(--red)}
+.bcard .rd svg{width:16px;height:16px}
+@media(max-width:900px){.blog3{grid-template-columns:minmax(0,1fr)}}
+.anchor-off{position:relative;top:-118px;display:block;height:0}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="flourish" viewBox="0 0 200 14"><path d="M0 7h86M114 7h86" stroke="#C8243A" stroke-width="1.2"/><path d="M100 1l6 6-6 6-6-6z" fill="#C8243A"/><circle cx="86" cy="7" r="2" fill="#E2A03F"/><circle cx="114" cy="7" r="2" fill="#E2A03F"/></symbol></svg>
 <header class="topbar">
 <div class="in">
-<a href="#top" class="plaque" aria-label="Hagar Toto, home"><span class="wm" style="color: #FFFFFF">Hagar <span class="tw go-in"><img src="/brand/T-white.png" alt="" width="241" height="360"><span class="shine" aria-hidden="true"></span></span><span class="oto">oto</span></span><span class="tag">MEDICAL WRITING <span class="amp">&amp;</span> SEO</span></a>
-<nav class="links" aria-label="Main"><a href="#websites">Websites</a><a href="#b2b">B2B</a><a href="#seo">SEO</a><a href="#content">Patient content</a><a href="#social">Social</a><a href="#about">About</a><a href="/blog/">Blog</a></nav>
+<a href="#top" class="plaque" aria-label="Hagar Toto, home"><span class="wm" style="color: #FFFFFF">Hagar <span class="tw"><img src="/brand/T-white.png" alt="" width="241" height="360"><span class="shine" aria-hidden="true"></span></span><span class="oto">oto</span></span><span class="tag">MEDICAL WRITING <span class="amp">&amp;</span> SEO</span></a>
+<nav class="links" aria-label="Main"><details class="dd"><summary>Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><nav aria-label="Services"><a href="/services/medical-blog-writing/"><b>Medical Blog Writing</b><span>Articles for patients and HCPs</span></a><a href="/services/healthcare-seo/"><b>Healthcare SEO</b><span>Local, Google and AI visibility</span></a><a href="/services/website-content/"><b>Website Content</b><span>New sites and rewrites</span></a></nav></details><a href="#results">Results</a><a href="#work">Work</a><a href="/blog/">Blog</a><a href="#about">About</a></nav>
 <a href="#contact" class="navcta">Let's talk</a>
-<details class="menu"><summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><nav aria-label="Main"><a href="#websites">Websites</a><a href="#b2b">B2B</a><a href="#seo">SEO</a><a href="#content">Patient content</a><a href="#social">Social</a><a href="#about">About</a><a href="/blog/">Blog</a></nav></details>
+<details class="menu"><summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><nav aria-label="Main"><span class="mh">SERVICES</span><span class="sub"><a href="/services/medical-blog-writing/">Medical Blog Writing</a><a href="/services/healthcare-seo/">Healthcare SEO</a><a href="/services/website-content/">Website Content</a></span><a href="#results">Results</a><a href="#work">Work</a><a href="/blog/">Blog</a><a href="#about">About</a></nav></details>
 </div>
 </header>
 <main>
-<header id="top" style="padding: 92px 4% 48px">
-<div style="max-width: 1340px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+<header id="top" style="padding: 56px 4% 48px">
+<div class="hero-wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px" >
 <div class="row" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, auto) minmax(0, 1fr); align-items: center; gap: 24px; width: 100%">
 <span class="side stack" style="justify-self: center"><span class="pw" aria-hidden="true" style="rotate: -4deg; animation-delay: 0s">pharmacies</span><span class="pw" aria-hidden="true" style="rotate: -2deg; animation-delay: 8.4s">wellness brands</span></span>
 <div style="display: flex; flex-direction: column; align-items: center; gap: 14px"><p style="margin: 0; font: italic 600 26px/1.2 'Cormorant Garamond', Georgia, serif; color: #C8243A">Welcome to Toto Territory</p><svg width="200" height="14" viewBox="0 0 200 14" aria-hidden="true"><path d="M0 7h86M114 7h86" stroke="#C8243A" stroke-width="1.2"></path><path d="M100 1l6 6-6 6-6-6z" fill="#C8243A"></path><circle cx="86" cy="7" r="2" fill="#E2A03F"></circle><circle cx="114" cy="7" r="2" fill="#E2A03F"></circle></svg></div>
@@ -304,160 +395,93 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 <span style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 8px 14px; background: #FFFFFF; border: 1px solid #E3E6EE; border-radius: 999px; font: 600 15px Figtree, sans-serif; color: #14213D; box-shadow: 0 14px 26px -20px rgba(20,33,61,.5)"><span style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #FBEFD9; display: grid; place-items: center"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#A86F12" stroke-width="2.1" stroke-linejoin="round"><path d="M12 3l7 3v5.5c0 4.4-3 8-7 9.5-4-1.5-7-5.1-7-9.5V6z"></path></svg></span>E-E-A-T ready</span>
 </div>
 </div>
-<div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 8px">
-<a href="#websites" style="display: inline-flex; align-items: center; gap: 12px; min-height: 62px; padding: 0 38px; border-radius: 999px; background: #C8243A; color: #FFFFFF; font-size: 18px; font-weight: 600; text-decoration: none">See my work<svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"></path></svg></a>
-<a href="#contact" style="display: inline-flex; align-items: center; min-height: 62px; padding: 0 38px; border-radius: 999px; background: #14213D; color: #FFFFFF; font-size: 18px; font-weight: 600; text-decoration: none">Let's talk</a>
+<div class="hero-cta-row"><div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 8px">
+<a href="#contact" style="display: inline-flex; align-items: center; gap: 12px; min-height: 62px; padding: 0 38px; border-radius: 999px; background: #C8243A; color: #FFFFFF; font-size: 18px; font-weight: 600; text-decoration: none">Start a project<svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"></path></svg></a>
+<a href="#services" style="display: inline-flex; align-items: center; min-height: 62px; padding: 0 38px; border-radius: 999px; background: #FFFFFF; border: 1.5px solid #14213D; color: #14213D; font-size: 18px; font-weight: 600; text-decoration: none">See services</a>
+</div>
+<div class="photocard"><img src="/hagar-portrait.webp" width="700" height="860" alt="Hagar Yasser Toto"><span><span class="nm">Hagar Yasser Toto</span><span class="rl">PharmD, Medical Content Specialist</span><span class="hl2"><span>Pharmacies</span><span>Clinics</span><span>Dental practices</span></span></span></div>
 </div>
 </div>
 </header>
 
 <section id="services" style="padding: 52px 5%; border-top: 1px solid #E3E6EE">
+<span class="anchor-off" id="social"></span>
 <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 12px">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .2em; color: #C8243A">HOW CAN I HELP YOU?</p>
 <h2 style="margin: 0; font: 600 clamp(32px, 4vw, 48px)/1.1 'Cormorant Garamond', Georgia, serif">Services</h2>
 <p style="margin: 0; max-width: 640px; font-size: 18px; line-height: 1.6; color: #34405A">For pharmacies, clinics, dental practices and any healthcare or wellness brand, freelance or full time.</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 18px">
-<a href="#content" style="display: flex; gap: 18px; padding: 24px; background: #FFFFFF; border: 1px solid #E3E6EE; border-top: 3px solid #C8243A; border-radius: 6px 6px 16px 16px; color: #14213D; text-decoration: none"><span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #C8243A; color: #FFFFFF; display: grid; place-items: center; font: 600 20px 'Cormorant Garamond', serif">I</span><span style="display: flex; flex-direction: column; gap: 6px"><span style="font: 600 25px/1.2 'Cormorant Garamond', serif">Blogs and SEO articles</span><span style="font-size: 16px; line-height: 1.55; color: #4A5570">Evidence-based patient articles that answer what people search.</span><span style="margin-top: 4px; font-size: 14px; font-weight: 600; color: #C8243A">See examples →</span></span></a>
-<a href="#websites" style="display: flex; gap: 18px; padding: 24px; background: #FFFFFF; border: 1px solid #E3E6EE; border-top: 3px solid #14213D; border-radius: 6px 6px 16px 16px; color: #14213D; text-decoration: none"><span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #14213D; color: #FFFFFF; display: grid; place-items: center; font: 600 20px 'Cormorant Garamond', serif">II</span><span style="display: flex; flex-direction: column; gap: 6px"><span style="font: 600 25px/1.2 'Cormorant Garamond', serif">Website content from scratch</span><span style="font-size: 16px; line-height: 1.55; color: #4A5570">Sitemap, page structure, every page's copy, and layout suggestions.</span><span style="margin-top: 4px; font-size: 14px; font-weight: 600; color: #C8243A">See examples →</span></span></a>
-<a href="#seo" style="display: flex; gap: 18px; padding: 24px; background: #FFFFFF; border: 1px solid #E3E6EE; border-top: 3px solid #C8243A; border-radius: 6px 6px 16px 16px; color: #14213D; text-decoration: none"><span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #C8243A; color: #FFFFFF; display: grid; place-items: center; font: 600 20px 'Cormorant Garamond', serif">III</span><span style="display: flex; flex-direction: column; gap: 6px"><span style="font: 600 25px/1.2 'Cormorant Garamond', serif">SEO strategy and topic clusters</span><span style="font-size: 16px; line-height: 1.55; color: #4A5570">Keyword research, cluster plans, internal links, meta rewrites, tracking.</span><span style="margin-top: 4px; font-size: 14px; font-weight: 600; color: #C8243A">See examples →</span></span></a>
-<a href="#seo" style="display: flex; gap: 18px; padding: 24px; background: #FFFFFF; border: 1px solid #E3E6EE; border-top: 3px solid #14213D; border-radius: 6px 6px 16px 16px; color: #14213D; text-decoration: none"><span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #14213D; color: #FFFFFF; display: grid; place-items: center; font: 600 20px 'Cormorant Garamond', serif">IV</span><span style="display: flex; flex-direction: column; gap: 6px"><span style="font: 600 25px/1.2 'Cormorant Garamond', serif">Content audits and refreshes</span><span style="font-size: 16px; line-height: 1.55; color: #4A5570">Merging, redirecting and updating posts so they rank again.</span><span style="margin-top: 4px; font-size: 14px; font-weight: 600; color: #C8243A">See examples →</span></span></a>
-<a href="#b2b" style="display: flex; gap: 18px; padding: 24px; background: #FFFFFF; border: 1px solid #E3E6EE; border-top: 3px solid #C8243A; border-radius: 6px 6px 16px 16px; color: #14213D; text-decoration: none"><span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #C8243A; color: #FFFFFF; display: grid; place-items: center; font: 600 20px 'Cormorant Garamond', serif">V</span><span style="display: flex; flex-direction: column; gap: 6px"><span style="font: 600 25px/1.2 'Cormorant Garamond', serif">B2B website copy</span><span style="font-size: 16px; line-height: 1.55; color: #4A5570">Clear, credible messaging for healthcare marketing and SaaS brands.</span><span style="margin-top: 4px; font-size: 14px; font-weight: 600; color: #C8243A">See examples →</span></span></a>
-<a href="#social" style="display: flex; gap: 18px; padding: 24px; background: #FFFFFF; border: 1px solid #E3E6EE; border-top: 3px solid #14213D; border-radius: 6px 6px 16px 16px; color: #14213D; text-decoration: none"><span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #14213D; color: #FFFFFF; display: grid; place-items: center; font: 600 20px 'Cormorant Garamond', serif">VI</span><span style="display: flex; flex-direction: column; gap: 6px"><span style="font: 600 25px/1.2 'Cormorant Garamond', serif">Social media libraries</span><span style="font-size: 16px; line-height: 1.55; color: #4A5570">Content pillars, post series, captions, CTAs and design briefs.</span><span style="margin-top: 4px; font-size: 14px; font-weight: 600; color: #C8243A">See examples →</span></span></a>
+<div class="svc3">
+<a class="svc" href="/services/medical-blog-writing/"><span class="no">I</span><b>Medical Blog Writing</b><p>Evidence-based articles for patients and healthcare professionals, checked by a PharmD.</p><span class="go2">Explore service <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="svc" href="/services/healthcare-seo/"><span class="no">II</span><b>Healthcare SEO</b><p>Topic clusters and local SEO so nearby patients find you on Google and in AI answers.</p><span class="go2">Explore service <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="svc" href="/services/website-content/"><span class="no">III</span><b>Website Content</b><p>Sitemap, page structure and every page of copy for a new site or a rewrite.</p><span class="go2">Explore service <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
 </div>
+<p class="secondary">Also available: <b>B2B website copy</b> for healthcare marketing and SaaS brands, <b>social media libraries</b> for independent pharmacies, and <b>content audits and refreshes</b> for posts that slipped.</p>
 </div>
 </section>
 
-<section class="band alt" id="websites">
+
+<section class="band case" id="results">
+<span class="anchor-off" id="seo"></span>
   <div class="wrap">
-    <header class="sh"><span class="plate">I</span><div><h2>Pharmacy websites, <span class="hl">written page by page</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg><ul class="lead pts"><li>Complete website content for independent U.S. pharmacies, each in its own local voice</li><li>On several, I also shaped the page layouts and key sections, as noted on each label</li><li>Open any frame to visit the live site</li></ul></div></header>
-    <div class="hang">
-      <a class="print" href="https://w5pharmacy.vercel.app/" target="_blank" rel="noopener"><div class="frame"><img src="w5.webp" width="1088" height="520" alt="W5 Pharmacy homepage section with refills, delivery, drive-through and immunizations" loading="lazy"></div><div class="ticket"><b>W5 Pharmacy</b><span>Breckenridge, Texas: full website content</span></div></a>
-      <a class="print" href="https://basinpharmacy.vercel.app/services" target="_blank" rel="noopener"><div class="frame"><img src="basin-home.webp" width="960" height="733" alt="Basin Pharmacy homepage: Family-Owned Pharmacy in Basin, Wyoming" loading="lazy"></div><div class="ticket"><b>Basin Pharmacy</b><span>Basin, Wyoming: content and the layout for 21 service pages</span></div></a>
-      <a class="print" href="https://thriverx-health-pharmacy.vercel.app/" target="_blank" rel="noopener"><div class="frame"><img src="thrive-services.webp" width="960" height="700" alt="ThriveRx services section: Full service, front to back, with wellness programs" loading="lazy"></div><div class="ticket"><b>ThriveRx Health Pharmacy</b><span>Delaware, Ohio: content and wellness section layouts</span></div></a>
-      <a class="print" href="https://propharmcompounding.vercel.app/services" target="_blank" rel="noopener"><div class="frame"><img src="propharm-areas.webp" width="960" height="896" alt="ProPharm Compounding: Eight areas of personalized care" loading="lazy"></div><div class="ticket"><b>ProPharm Compounding</b><span>Pottstown, Pennsylvania: content and the eight compounding areas</span></div></a>
+    <header class="sh"><span class="plate">I</span><div><h2>Google clicks grew <span class="hl">14&times; in three months</span> for a New Hampshire dental practice</h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg><p class="lead">Peterborough Family Dental <span class="amp">&amp;</span> Implant Center, a team SEO project. I planned the topic clusters, wrote the new articles, refreshed the top posts and built the internal links.</p></div></header>
+    <div class="kpi3">
+      <div class="kcard"><span class="big">14&times;</span><span class="lab">More clicks</span><span class="sub">143 to 1,998 per four weeks</span></div>
+      <div class="kcard"><span class="big">25&times;</span><span class="lab">More impressions</span><span class="sub">14.4K to 360K per four weeks</span></div>
+      <div class="kcard"><span class="big">8.7</span><span class="lab">Average position</span><span class="sub">Up from 23.7, page 3 to page 1</span></div>
+      <div class="kcard"><span class="big">85%</span><span class="lab">Of clicks on blogs</span><span class="sub">2,773 of 3,274 clicks</span></div>
     </div>
+    <p class="case-note">Google Search Console data, peterboroughfamilydental.com, Aug 31 to Dec 5, 2026.</p>
+    <div class="case-cta"><a class="btn light" href="/services/healthcare-seo/#dental-case-study">See the dental case study <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
   </div>
 </section>
 
-<section class="band" id="b2b">
+
+<section class="band alt" id="work">
+<span class="anchor-off" id="websites"></span><span class="anchor-off" id="b2b"></span>
   <div class="wrap">
-    <header class="sh"><span class="plate">II</span><div><h2>B2B: writing for <span class="hl">the companies behind the clinics</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg><p class="lead">Healthcare marketing and SaaS brands sell to pharmacy owners and dentists, people with no time and a sharp eye for fluff. I write copy that respects both.</p></div></header>
-    <div class="b2b-row">
-      <div class="shots2">
-        <div class="browser"><div class="tb"><i></i><i></i><i></i><span>revealsite.com</span></div><img src="revealsite.webp" width="960" height="447" alt="RevealSite homepage: Next-gen pharmacy marketing. Your Pharmacy Growth, Revealed" loading="lazy"></div>
-      </div>
-      <div>
+    <header class="sh"><span class="plate">II</span><div><h2>Selected work, <span class="hl">live on client sites</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg><p class="lead">Websites and content written for the companies behind pharmacies and clinics.</p></div></header>
+    <div class="work2">
+      <article class="wcard">
+        <span class="dom">REVEALSITE.COM</span>
         <h3>RevealSite</h3>
         <p class="who">Marketing platform for independent pharmacies</p>
-        <ul class="pts d"><li>Wrote the company's entire new website: homepage, services, success stories and FAQs</li><li>Wrote the script for the homepage hero video</li><li>B2B messaging for independent pharmacy owners, with SEO built into every page</li></ul>
-        <a class="go" href="https://revealsite.com/" target="_blank" rel="noopener">Visit revealsite.com<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </div>
-    </div>
-    <div class="b2b-row flip">
-      <div class="shots2">
-        <div class="browser"><div class="tb"><i></i><i></i><i></i><span>dentalbase.ai</span></div><img src="dentalbase.webp" width="960" height="547" alt="DentalBase homepage: Grow Your Practice. Automate Your Front Desk." loading="lazy"></div>
-        <div class="browser"><div class="tb"><i></i><i></i><i></i><span>dentalbase.ai/platform</span></div><img src="dentalbase-platform.webp" width="960" height="667" alt="DentalBase platform section: a patient's whole journey in one place" loading="lazy"></div>
-      </div>
-      <div>
+        <ul class="pts"><li>Wrote the company's entire new website: homepage, services, success stories and FAQs</li><li>Wrote the script for the homepage hero video</li><li>B2B messaging for independent pharmacy owners, with SEO built into every page</li></ul>
+        <a class="visit" href="https://revealsite.com/" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="wcard alt2">
+        <span class="dom">DENTALBASE.AI</span>
         <h3>DentalBase</h3>
         <p class="who">AI-powered growth platform for dental practices</p>
-        <ul class="pts d"><li>A major contributor to the new website copy, from the platform story to the product pages</li><li>Contributing to a large share of the company's ongoing SEO and blog content</li></ul>
-        <a class="go" href="https://www.dentalbase.ai/" target="_blank" rel="noopener">Visit dentalbase.ai<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <ul class="pts"><li>A major contributor to the new website copy, from the platform story to the product pages</li><li>Contributing to a large share of the company's ongoing SEO and blog content</li></ul>
+        <a class="visit" href="https://www.dentalbase.ai/" target="_blank" rel="noopener"><span>Visit site</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+    </div>
+    <div class="proof">
+      <p class="who" style="margin:0">One article, three pharmacies</p>
+      <h3>Tylenol vs. Advil vs. Aleve: which pain reliever should you take?</h3>
+      <p class="lead" style="margin-top:8px">A question pharmacists hear every day, written once and published on three pharmacy sites, each in its own design. Inside: a side-by-side table, daily limits in plain numbers, guidance for pregnancy and when to get help.</p>
+      <div class="rows">
+        <a class="prow" href="https://w5pharmacy.vercel.app/health-news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>W5 Pharmacy</b><span>Breckenridge, Texas</span></span><span class="rd">Read article</span></a>
+        <a class="prow" href="https://basinpharmacy.vercel.app/news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>Basin Pharmacy</b><span>Basin, Wyoming</span></span><span class="rd">Read article</span></a>
+        <a class="prow" href="https://thriverx-health-pharmacy.vercel.app/blog/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span><b>ThriveRx Health Pharmacy</b><span>Delaware, Ohio</span></span><span class="rd">Read article</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="band case" id="seo">
-  <div class="wrap">
-    <header class="sh"><span class="plate">III</span><div><h2>Google clicks grew <span class="hl">14&times; in three months</span> for a New Hampshire dental practice</h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg><p class="lead">Peterborough Family Dental <span class="amp">&amp;</span> Implant Center, a team SEO project. My part is listed under the report.</p></div></header>
-    <div class="report">
-      <div class="rp-top"><div><b>Search performance</b><span>peterboroughfamilydental.com, Aug 31 to Dec 5, 2026</span></div><div class="rp-src"><i></i>Google Search Console data</div></div>
-      <div class="kpis">
-        <div class="kpi"><div class="l">Clicks, last 4 weeks</div><div class="v">1,998</div><div class="w">First 4 weeks: 143</div><span class="chip">14&times; more</span></div>
-        <div class="kpi"><div class="l">Impressions, last 4 weeks</div><div class="v">360K</div><div class="w">First 4 weeks: 14.4K</div><span class="chip">25&times; more</span></div>
-        <div class="kpi"><div class="l">Average position</div><div class="v">8.7</div><div class="w">First 4 weeks: 23.7</div><span class="chip">Page 3 to page 1</span></div>
-        <div class="kpi"><div class="l">Clicks landing on blogs</div><div class="v">85%</div><div class="w">2,773 of 3,274 clicks</div><span class="chip">Blogs drive the site</span></div>
-      </div>
-      <div class="rp-chart">
-        <div class="rp-ch"><b id="chT">Clicks per week</b><div class="seg" role="group" aria-label="Chart metric"><button type="button" data-m="c" aria-pressed="true">Clicks</button><button type="button" data-m="i" aria-pressed="false">Impressions</button><button type="button" data-m="p" aria-pressed="false">Position</button></div></div>
-        <div class="fig"><svg id="wk" role="img" aria-label="Weekly search performance chart"></svg></div>
-      </div>
-      <div class="tables">
-        <div>
-          <h3>Existing pages I refreshed</h3><p class="s">Updated, expanded, re-titled and relinked</p>
-          <table class="dt"><thead><tr><th>Page</th><th>Clicks</th><th class="hide">Impressions</th><th>Position</th></tr></thead><tbody id="tRef"></tbody><tfoot><tr><td>All 3 pages</td><td>1,275</td><td class="hide">171.2K</td><td></td></tr></tfoot></table>
-        </div>
-        <div>
-          <h3>New articles I planned and wrote</h3><p class="s">Two topic clusters, the top 2 from each</p>
-          <table class="dt"><thead><tr><th>Article</th><th>Clicks</th><th class="hide">Impressions</th><th>Position</th></tr></thead><tbody id="tNew"></tbody><tfoot><tr><td>All 17 articles</td><td>785</td><td class="hide">135.6K</td><td></td></tr></tfoot></table>
-        </div>
-      </div>
-      <div class="rp-foot">Search Console data for this site starts Aug 31, 2026. The last week has six days. Position is the average rank in Google results, lower is better.</div>
-    </div>
-    <div class="mypart">
-      <h3>My part of the work</h3>
-      <ul>
-        <li>Planned two topic clusters and a 25-article local plan for five towns</li>
-        <li>Wrote the new cluster articles</li>
-        <li>Planned each article's inline visuals: timelines, stat cards, comparison tables</li>
-        <li>Refreshed and expanded the top existing posts</li>
-        <li>Merged overlapping posts, set up redirects and rewrote meta titles</li>
-        <li>Built the internal links between every article</li>
-      </ul>
-    </div>
-    <p class="toc-h" style="margin-top:clamp(30px,4vw,46px)">Published articles I wrote for this project</p>
-    <ol class="toc2" id="toc"></ol>
-  </div>
-</section>
 
-<section class="band" id="content">
+<section class="band" id="latest">
+<span class="anchor-off" id="content"></span>
   <div class="wrap">
-    <header class="sh"><span class="plate">IV</span><div><h2>Patient articles, <span class="hl">checked by a pharmacist</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg><ul class="lead pts"><li>Answers to what patients actually search for, written to be found</li><li>Several run on more than one client site at once, like the one below</li></ul></div></header>
-    <div class="grid2">
-      <div class="fan">
-        <a href="https://w5pharmacy.vercel.app/health-news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span>W5 Pharmacy, Texas</span><img src="ty-w5.webp" width="720" height="500" alt="The article on the W5 Pharmacy site" loading="lazy"></a>
-        <a href="https://basinpharmacy.vercel.app/news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span>Basin Pharmacy, Wyoming</span><img src="ty-basin.webp" width="720" height="500" alt="The article on the Basin Pharmacy site" loading="lazy"></a>
-        <a href="https://thriverx-health-pharmacy.vercel.app/blog/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><span>ThriveRx, Ohio</span><img src="ty-thrive.webp" width="720" height="500" alt="The article on the ThriveRx site" loading="lazy"></a>
-      </div>
-      <div>
-        <p class="who" style="margin:0">One article, three pharmacies</p>
-        <h3 style="font-size:30px;margin-top:6px">Tylenol vs. Advil vs. Aleve: which pain reliever should you take?</h3>
-        <ul class="pts">
-          <li>A question pharmacists hear every day, answered the way I would answer it at the counter</li>
-          <li>Written once, published on three pharmacy sites, each in its own design</li>
-          <li>Inside: a side-by-side table, daily limits in plain numbers, and who should be careful with each</li>
-          <li>Guidance for pregnancy and when to get help</li>
-        </ul>
-      </div>
+    <header class="sh"><span class="plate">III</span><div><h2>From the blog, <span class="hl">one for each reader</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg><p class="lead">Clinical depth for professionals, plain answers for patients, and SEO thinking for practice owners.</p></div></header>
+    <div class="blog3">
+      <a class="bcard" href="/blog/ada-standards-of-care-2027-pharmacists/"><img src="/blog/ada-standards-of-care-2027-pharmacists/featured.jpg" width="1600" height="900" alt="Pharmacist reviewing diabetes care guidance on a laptop beside a glucose monitor and insulin pen" loading="lazy"><span class="bin"><span class="cat">FOR HEALTHCARE PROFESSIONALS</span><b>ADA Standards of Care 2027: What Pharmacists Need to Know</b><span class="rd">Read article <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a>
+      <a class="bcard" href="/blog/how-long-does-the-flu-last/"><img src="/blog/how-long-does-the-flu-last/featured.jpg" width="1600" height="900" alt="Illustration of fading influenza virus particles beside tea, tissues, thermometer, and a blanket by a sunny window" loading="lazy"><span class="bin"><span class="cat">FOR PATIENTS</span><b>How Long Does the Flu Last? Symptoms, Recovery, and When to Seek Medical Care</b><span class="rd">Read article <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a>
+      <a class="bcard" href="/blog/ai-overviews-healthcare/"><img src="/blog/ai-overviews-healthcare/featured.jpg" width="1600" height="900" alt="Independent pharmacist reviewing structured clinical service pages on a laptop" loading="lazy"><span class="bin"><span class="cat">MEDICAL WRITING &amp; HEALTHCARE SEO</span><b>AI Overviews in Healthcare: How Pharmacies and Clinics Get Cited in Google and ChatGPT</b><span class="rd">Read article <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a>
     </div>
-    <p class="toc-h" style="margin-top:clamp(40px,5vw,60px)">More pharmacy articles, also running on several client sites</p>
-    <div class="more2">
-      <a class="art2" href="https://basinpharmacy.vercel.app/news/adult-vaccines-2026-2027-guide" target="_blank" rel="noopener"><img src="vax.webp" width="720" height="500" alt="Article: Which Vaccines Do Adults Need This Year? A 2026-2027 Guide by Age" loading="lazy"><div><b>Which vaccines do adults need this year? A 2026-2027 guide by age</b><span>Flu, COVID, RSV, shingles and pneumonia shots, by age, with what changed this season and timing tips.</span></div></a>
-      <a class="art2" href="https://basinpharmacy.vercel.app/news/best-cold-medicine-by-symptom" target="_blank" rel="noopener"><img src="cold.webp" width="720" height="500" alt="Article: Cold Medicines That Actually Work: What to Take for Every Symptom" loading="lazy"><div><b>Cold medicines that actually work: what to take for every symptom</b><span>Which ingredient treats which symptom, why phenylephrine falls short, DayQuil vs NyQuil, and safe picks for kids.</span></div></a>
-    </div>
-
-    <p class="toc-h" style="margin-top:clamp(40px,5vw,60px)">Inline visuals, planned with the words</p>
-    <p class="iv-intro">I plan the visual blocks inside each article so readers can find their answer at a glance. A few from live articles:</p>
-    <div class="ivis">
-      <a class="iv" href="https://basinpharmacy.vercel.app/news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><svg viewBox="0 0 96 64" aria-hidden="true"><rect x="14" y="12" width="68" height="40" rx="3" fill="none" stroke="#D5DAE5"/><rect x="14" y="12" width="68" height="10" rx="3" fill="#14213D" opacity=".75"/><path d="M14 32h68M14 42h68M37 12v40M60 12v40" stroke="#D5DAE5"/></svg><div><b>Comparison table</b><span>Tylenol vs. Advil vs. Aleve, side by side</span></div></a>
-      <a class="iv" href="https://www.peterboroughfamilydental.com/blog/dental-implant-recovery-timeline" target="_blank" rel="noopener"><svg viewBox="0 0 96 64" aria-hidden="true"><path d="M26 10v44" stroke="#14213D" stroke-width="2"/><circle cx="26" cy="14" r="4" fill="#14213D"/><circle cx="26" cy="28" r="4" fill="#fff" stroke="#14213D" stroke-width="2"/><circle cx="26" cy="42" r="4" fill="#fff" stroke="#14213D" stroke-width="2"/><path d="M36 14h40M36 28h32M36 42h36" stroke="#D5DAE5" stroke-width="4" stroke-linecap="round"/></svg><div><b>Week-by-week timeline</b><span>Dental implant recovery, day one to the final crown</span></div></a>
-      <a class="iv" href="https://www.peterboroughfamilydental.com/blog/dental-implant-recovery-timeline" target="_blank" rel="noopener"><svg viewBox="0 0 96 64" aria-hidden="true"><path d="M16 52h66M16 10v42" stroke="#D5DAE5"/><rect x="24" y="18" width="12" height="34" fill="#14213D"/><rect x="44" y="34" width="12" height="18" fill="#14213D" opacity=".7"/><rect x="64" y="40" width="12" height="12" fill="#14213D" opacity=".45"/></svg><div><b>Sourced data chart</b><span>Discomfort by day after implant surgery</span></div></a>
-      <a class="iv" href="https://www.peterboroughfamilydental.com/blog/dental-implant-recovery-timeline" target="_blank" rel="noopener"><svg viewBox="0 0 96 64" aria-hidden="true"><rect x="12" y="10" width="72" height="18" rx="4" fill="#C8243A" opacity=".14"/><path d="M20 19h48" stroke="#C8243A" stroke-width="2.5" stroke-linecap="round"/><rect x="12" y="34" width="72" height="20" rx="4" fill="#14213D" opacity=".16"/><path d="M19 44l4 4 7-8" fill="none" stroke="#14213D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 44h38" stroke="#14213D" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg><div><b>Myth vs. fact box</b><span>When soreness fades but the bone is still healing</span></div></a>
-      <a class="iv" href="https://basinpharmacy.vercel.app/news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><svg viewBox="0 0 96 64" aria-hidden="true"><rect x="12" y="12" width="72" height="40" rx="5" fill="#E2A03F" opacity=".16"/><path d="M12 14v36" stroke="#E2A03F" stroke-width="4"/><path d="M28 22l8 14H20z" fill="none" stroke="#E2A03F" stroke-width="2" stroke-linejoin="round"/><path d="M44 24h32M44 32h26M20 44h56" stroke="#D5DAE5" stroke-width="3.5" stroke-linecap="round"/></svg><div><b>Warning callout</b><span>The hidden acetaminophen trap in combo products</span></div></a>
-      <a class="iv" href="https://basinpharmacy.vercel.app/news/tylenol-vs-advil-vs-aleve-which-pain-reliever-should-you-take" target="_blank" rel="noopener"><svg viewBox="0 0 96 64" aria-hidden="true"><rect x="12" y="9" width="34" height="21" rx="4" fill="#14213D" opacity=".2"/><rect x="50" y="9" width="34" height="21" rx="4" fill="#E2A03F" opacity=".22"/><rect x="12" y="34" width="34" height="21" rx="4" fill="#E2A03F" opacity=".22"/><rect x="50" y="34" width="34" height="21" rx="4" fill="#14213D" opacity=".2"/><path d="M18 20h20M56 20h20M18 45h20M56 45h20" stroke="#D5DAE5" stroke-width="3" stroke-linecap="round"/></svg><div><b>Decision tiles</b><span>Which pain reliever fits which situation</span></div></a>
-    </div>
-  </div>
-</section>
-
-<section class="band alt" id="social">
-  <div class="wrap">
-    <header class="sh"><span class="plate">V</span><div><h2>Social posts with <span class="hl">a pharmacist's voice</span></h2><svg class="orn" aria-hidden="true"><use href="#flourish"/></svg><ul class="lead pts"><li>A few favorites from a 112-post library I wrote for independent pharmacies</li><li>Each post comes with its caption, the call to action for the visual, and a suggested design</li></ul></div></header>
-    <div class="posts2" id="posts"></div>
-    <div class="libline"><p>The full library: 52 pillar posts, 23 myth-busters and 37 posts for specific audiences.</p><a class="btn ghost" href="https://docs.google.com/spreadsheets/d/1RzHMcc8vStPXM2SiEAv8SBi1L9Gyz_wdcpqZqm72Ys0/edit?usp=sharing" target="_blank" rel="noopener">Open the library<svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-    
+    <div style="margin-top:22px"><a class="btn" href="/blog/">Visit the blog <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
   </div>
 </section>
 
@@ -465,7 +489,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 <img src="/brand/T.png" alt="" aria-hidden="true" style="position: absolute; right: -90px; top: -30px; height: 125%; width: auto; opacity: .06; pointer-events: none">
 <div style="position: relative; max-width: 1180px; margin: 0 auto 24px; display: flex; flex-direction: column; gap: 12px">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .2em; color: #C8243A">ABOUT</p>
-<h2 style="margin: 0; font: 600 clamp(40px, 5vw, 64px)/1.1 'Cormorant Garamond', Georgia, serif; white-space: nowrap">So, who's <span class="tw go-in"><img src="/brand/T.png" alt="T"><span class="shine" aria-hidden="true"></span></span><span class="oto" style="color: #C8243A">oto?</span></h2>
+<h2 style="margin: 0; font: 600 clamp(40px, 5vw, 64px)/1.1 'Cormorant Garamond', Georgia, serif; white-space: nowrap">So, who's <span class="tw"><img src="/brand/T.png" alt="T"><span class="shine" aria-hidden="true"></span></span><span class="oto" style="color: #C8243A">oto?</span></h2>
 </div>
 <div style="position: relative; max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 32px; align-items: start">
 <div style="display: flex; flex-direction: column; gap: 16px">
@@ -487,6 +511,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 </div>
 </section>
 
+
 <section class="band xp alt" id="experience">
   <div class="wrap">
     <div>
@@ -502,8 +527,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
       <a class="btn ghost" style="margin-top:24px" href="/Hagar_Yasser_Toto_CV.pdf" target="_blank" rel="noopener">Download my resume<svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v11M5 9l5 5 5-5M4 17h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
     <div class="tools">
-      <h3>Tools I use</h3>
-      <div class="tags"><span>Google Search Console</span><span>Semrush</span><span>WordPress</span><span>HTML</span><span>Claude</span><span>Claude Code</span><span>Gemini</span><span>ChatGPT</span><span>Canva</span><span>Notion</span><span>Google Workspace</span></div>
       <h3>Languages</h3>
       <div class="tags"><span>Arabic, native</span><span>English, professional</span></div>
       <h3>How I work</h3>
@@ -512,6 +535,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
     </div>
   </div>
 </section>
+
 
 <section id="contact" style="background: #14213D; color: #FFFFFF; padding: 52px 5%">
 <div style="max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 40px; align-items: center">
@@ -534,88 +558,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 <span style="font-size: 15px; color: #C9D0E0">Medical Content Specialist and SEO Strategist</span>
 </div>
 </footer>
+
 <script>
 {
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const calm=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const base="https://www.peterboroughfamilydental.com/blog/";
-/* search demo */
 const qs=["tylenol or advil for a headache", "how long does dental numbing last", "how to write blogs for pharmacy patients", "which vaccines do adults need this year", "my crown fell off what do i do", "seo for independent pharmacies", "does phenylephrine actually work", "dental implant recovery timeline", "website content for a dental practice", "can i split an extended release tablet", "do cavities in baby teeth need to be filled", "how to rank a pharmacy website on google", "infant vs children's ibuprofen dose", "how often should dentures be replaced", "healthcare content writer for my clinic"];
 const q=document.getElementById("q");
-if(!calm){
+if(q&&!calm){
   let i=0;const wait=ms=>new Promise(r=>setTimeout(r,ms));
   (async()=>{for(;;){await wait(2200);let t=q.textContent;while(t.length){t=t.slice(0,-1);q.textContent=t;await wait(16);}i=(i+1)%qs.length;const f=qs[i];for(let c=1;c<=f.length;c++){q.textContent=f.slice(0,c);await wait(46);}}})();
 }
-
-const fmt=n=>n.toLocaleString("en-US");
-/* weekly performance */
-const wk=[["Aug 31",41,4336,28.7],["Sep 7",38,4414,24.1],["Sep 14",32,2143,25.4],["Sep 21",32,3496,16.1],["Sep 28",26,7517,13.6],["Oct 5",70,9631,11.8],["Oct 12",233,30078,7.2],["Oct 19",230,36661,7.6],["Oct 26",284,45844,7.7],["Nov 2",308,53650,7.9],["Nov 9",392,63245,8.2],["Nov 16",471,78004,8.1],["Nov 23",468,92546,9.0],["Nov 30",633,120538,9.1]];
-const M={c:{i:1,t:"Clicks per week",max:700,ticks:[0,200,400,600],f:v=>fmt(v),col:"#C8243A"},i:{i:2,t:"Impressions per week",max:130000,ticks:[0,40000,80000,120000],f:v=>v>=1000?Math.round(v/1000)+"K":v,col:"#14213D"},p:{i:3,t:"Average position per week (lower is better)",max:30,ticks:[1,10,20,30],f:v=>v,col:"#E2A03F",inv:1}};
-let met="c";
-const s=document.getElementById("wk");
-const draw=()=>{
-  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
-  const m=M[met],L=W<480?40:54,R=14,T=26,B=30,n=wk.length;
-  const x=k=>L+(W-L-R)*k/(n-1);
-  const y=v=>m.inv?T+(H-T-B)*(v-1)/(m.max-1):T+(H-T-B)*(1-v/m.max);
-  const ff='font-family="Figtree,system-ui,sans-serif"';
-  let g="";
-  m.ticks.forEach(t=>{g+=`<line x1="${L}" x2="${W-R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--rule)" stroke-opacity=".7"/><text x="${L-8}" y="${y(t)+4}" text-anchor="end" font-size="13" fill="var(--muted)" ${ff}>${m.f(t)}</text>`});
-  const pts=wk.map((r,k)=>[x(k),y(r[m.i])]);
-  const line=pts.map(p=>p.join(",")).join(" ");
-  if(!m.inv)g+=`<polygon points="${x(0)},${y(0)} ${line} ${x(n-1)},${y(0)}" fill="${m.col}" fill-opacity=".12"/>`;
-  g+=`<polyline points="${line}" fill="none" stroke="${m.col}" stroke-width="2.5" stroke-linejoin="round"/>`;
-  pts.forEach(([px,py],k)=>{g+=`<circle cx="${px}" cy="${py}" r="${k===n-1?5:3}" fill="var(--card)" stroke="${m.col}" stroke-width="2"/>`});
-  const gap=(W-L-R)/(n-1),room=64,every=Math.max(1,Math.ceil(room/gap));
-  wk.forEach((r,k)=>{if(k===n-1||(k%every===0&&(n-1-k)*gap>=room))g+=`<text x="${x(k)}" y="${H-8}" text-anchor="${k===n-1?'end':k===0?'start':'middle'}" font-size="13" fill="var(--muted)" ${ff}>${esc(r[0])}</text>`});
-  const last=wk[n-1][m.i],first=wk[0][m.i];
-  g+=`<text x="${x(n-1)-10}" y="${y(last)+(m.inv?22:-10)}" text-anchor="end" font-size="15" font-weight="600" fill="var(--ink)" ${ff}>${m.f(last)}</text>`;
-  g+=`<text x="${x(0)+8}" y="${y(first)+(m.inv?20:-10)}" text-anchor="start" font-size="13" fill="var(--muted)" ${ff}>${m.f(first)}</text>`;
-  s.innerHTML=g;
-};
-const ro=new ResizeObserver(draw);ro.observe(s);
-document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;met=b.dataset.m;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));document.getElementById("chT").textContent=M[met].t;draw();});
-
-/* tables */
-const ref=[["My crown fell off: what to do","crown-fell-off",563,43636,5.8],["How long does dental numbing last?","how-long-does-dental-numbing-last",427,83144,4.0],["Tooth extraction aftercare","tooth-extraction-aftercare-peterborough-nh",285,44454,7.4]];
-const row=([t,u,c,i,p],max,tag)=>`<tr><td><a href="${base}${u}" target="_blank" rel="noopener">${esc(t)}</a>${tag?`<span class="tag2">${tag}</span>`:""}<span class="bar" style="width:${Math.max(4,c/max*100).toFixed(0)}%"></span></td><td>${fmt(c)}</td><td class="hide">${(i/1000).toFixed(1)}K</td><td>${p.toFixed(1)}</td></tr>`;
-document.getElementById("tRef").innerHTML=ref.map(r=>row(r,563)).join("");
-const nw=[["Dental implant recovery timeline","dental-implant-recovery-timeline",197,23033,6.9,"Implants"],["How often should dentures be replaced?","how-often-should-dentures-be-replaced",144,11668,4.2,"Implants"],["Bone graft after a tooth extraction","bone-graft-after-tooth-extraction",121,9709,7.5,"Implants"],["Space maintainers for kids","space-maintainer-for-kids",111,30833,7.6,"Kids"],["Do cavities in baby teeth need filling?","do-cavities-in-baby-teeth-need-to-be-filled",68,15296,8.3,"Kids"],["Tongue tie and frenectomy","tongue-tie-frenectomy",57,22092,11.8,"Kids"],["Implants after years of dentures","dental-implants-after-wearing-dentures",17,2008,5.5,"Implants"],["Custom vs boil-and-bite mouthguards","custom-mouthguard-vs-boil-and-bite",15,3770,4.6,"Kids"]];
-const top2=[0,1,3,4].map(k=>nw[k]);
-document.getElementById("tNew").innerHTML=top2.map(r=>row(r.slice(0,5),197,r[5])).join("");
-
-/* contents */
-const toc=[["Dental Implant Recovery: A Week-by-Week Timeline","dental-implant-recovery-timeline","Implants"],["How Often Should Dentures Be Replaced?","how-often-should-dentures-be-replaced","Dentures"],["Do You Need a Bone Graft After a Tooth Extraction?","bone-graft-after-tooth-extraction","Oral surgery"],["Space Maintainers for Kids","space-maintainer-for-kids","Kids"],["Do Cavities in Baby Teeth Need to Be Filled?","do-cavities-in-baby-teeth-need-to-be-filled","Kids"],["Tongue Tie in Babies and Kids: A Frenectomy Guide","tongue-tie-frenectomy","Kids"],["Can You Get Dental Implants After Years of Wearing Dentures?","dental-implants-after-wearing-dentures","Implants"],["Custom Mouthguards vs Boil and Bite","custom-mouthguard-vs-boil-and-bite","Sports"]];
-document.getElementById("toc").innerHTML=toc.map(([t,u,c])=>`<li><a href="${base}${u}" target="_blank" rel="noopener">${esc(t)}</a><span class="dots"></span><b>${c}</b></li>`).join("");
-
-/* social posts */
-const posts=[
-{ser:"Myth-busting",sc:"#FBE3E6",st:"#A51E33",t:"Myth: stop antibiotics once you feel better",
-hook:"Feeling better is a sign the medicine is working, not that the infection is fully cleared.",
-pts:["Stopping early can leave the strongest bacteria behind, and those are the ones most likely to bounce back harder to treat.","That is also how resistance builds, for you and for everyone else.","Unless your prescriber tells you to stop, finish every dose."],
-ask:"Save this before your next course.",tags:"#antibiotics #medicationsafety #antibioticresistance",cta:"Finish the course",
-d:"Two-part bold typographic card. Top: the myth struck through in muted red. Bottom: the fact, \"Finish the full course, unless your prescriber says otherwise\", in confident green. Clean high-contrast sans-serif. No faces."},
-{ser:"Medication safety",sc:"#E8EBF3",st:"#14213D",t:"Splitting the wrong tablet can be dangerous",
-hook:"Splitting tablets can save money and make doses easier, but some pills should never be cut.",
-pts:["Many slow or extended-release tablets (often marked XR, SR, or ER) and enteric-coated pills are designed to release slowly.","Splitting them can send the whole dose in at once, which can be dangerous.","A scored line usually means it's fine, but not always. When in doubt, check before you cut."],
-ask:"Ask us which of your tablets are safe to split.",tags:"#medicationsafety #pilltips #knowyourmeds",cta:"Ask before you split",
-d:"Close-up flat illustration comparing a scored tablet (green check) with a coated tablet marked by a cross, clean contrast."},
-{ser:"For parents",sc:"#FBEFD9",st:"#8A5A12",t:"Dose by weight, not by age",
-hook:"Two children the same age can need very different doses, and here is why.",
-pts:["For many children's medicines, the right amount depends on weight far more than age.","The chart on the box is only a starting point.","That is exactly why the pharmacist asks how much your child weighs. It is not small talk, it is the safest way to get the dose right."],
-ask:"Screenshot this before your next pharmacy visit.",tags:"#kidshealth #medicationsafety #parentingtips",cta:"Screenshot this",
-d:"Infographic of two same-age child silhouettes on a balance scale tipping to different weights, clean icon style."},
-{ser:"For parents",sc:"#FBEFD9",st:"#8A5A12",t:"Infant and children's medicine are not the same",
-hook:"Same brand, same shelf, and yet the strengths and tools can differ, which makes mix-ups easy.",
-pts:["Children's and infant acetaminophen are now the same strength but come with different measuring devices.","Infant ibuprofen is more concentrated than the children's version.","Always use the medicine with its own measuring device, and remember ibuprofen is not for babies under six months."],
-ask:"Not sure which fits your child? Bring the box in and ask before you dose.",tags:"#medicationsafety #kidshealth #pharmacytips",cta:"Bring the box in",
-d:"Split-screen comparison of two near-identical bottles with their separate droppers side by side, flat product-style vector."}
-];
-document.getElementById("posts").innerHTML=posts.map(p=>`<article class="pc"><div class="pc-top"><span class="series" style="background:${p.sc};color:${p.st}">${esc(p.ser)}</span><span class="pc-av"><i>&#8478;</i>Pharmacy post</span></div><h3>${esc(p.t)}</h3><p class="hook">${esc(p.hook)}</p><ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="ask">${esc(p.ask)}</p><p class="tags">${esc(p.tags)}</p><div class="pc-foot"><span class="ctl">CTA on the visual</span><span class="ctv">${esc(p.cta)}</span><details><summary>Suggested design</summary><p>${esc(p.d)}</p></details></div></article>`).join("");
-}
-
-/* close the phone menu after a tap */
 document.querySelectorAll('.menu nav a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));
+document.addEventListener('click',e=>{document.querySelectorAll('.dd[open]').forEach(d=>{if(!d.contains(e.target))d.removeAttribute('open');});});
+}
 </script>
 </body>
 </html>
