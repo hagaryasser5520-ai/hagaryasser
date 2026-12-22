@@ -549,6 +549,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 @media(max-width:1120px){.links{display:none}.menu{display:block}.navcta{margin-left:auto}}
 @media(max-width:820px){.plaque{font-size:34px;padding:12px 16px 10px;margin-bottom:-28px;gap:7px}.plaque .tag{font-size:8.5px;letter-spacing:.2em}.navcta{padding:0 16px;font-size:14px}}
 .article-prose p{margin-bottom:1.35rem;color:#34405A}
+.article-prose .bg-brandNavy p,.article-prose .bg-brandNavy li{color:rgba(255,255,255,.92)}
+.article-prose .bg-brandNavy h2,.article-prose .bg-brandNavy h3,.article-prose .bg-brandNavy strong{color:#FFFFFF}
 .article-prose h1{font-weight:700;letter-spacing:-.01em}
 .article-prose h2{font-size:2.15rem;line-height:1.15;font-weight:700;margin-top:3rem;margin-bottom:1rem;scroll-margin-top:7rem}
 .article-prose h3{font-size:1.55rem;line-height:1.25;font-weight:700;margin-top:2rem;margin-bottom:.75rem}
