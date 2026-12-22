@@ -8578,7 +8578,7 @@ function writePharmacyAiImage() {
 writePharmacyAiImage();
 
 // Foundayo vs Wegovy pill featured image (two tablets on navy). Temporary embedded
-// copy because the publishing connector is text-only; remove after workflow commits it.
+// copy because the publishing connector is text-only; remove after workflow commits it. Build retrigger 2026-12-22.
 function writeFoundayoImage() {
   const b64 =
   '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcY' +
