@@ -699,12 +699,12 @@ function updateBlogIndex(allGuides) {
       heading: 'Medical Writing <span style="color: #C8243A">&amp; Healthcare SEO</span>',
       description: 'Articles on medical writing, healthcare content strategy, and search optimization.',
       empty: 'More guides on medical writing and SEO are on the way.' },
-    { key: 'patients', id: 'for-patients', number: 'II', numberColor: '#14213D', background: '#FFFFFF',
-      heading: 'For <span style="color: #C8243A">Patients</span>',
+    { key: 'patients', id: 'for-patients', number: 'II', numberColor: '#0E7C86', background: '#FFFFFF',
+      heading: 'For <span style="color: #0E7C86">Patients</span>',
       description: 'Clear, evidence-based health information to help patients understand their health and make informed decisions.',
       empty: 'New patient-focused articles are coming soon.' },
-    { key: 'professionals', id: 'for-healthcare-professionals', number: 'III', numberColor: '#C8243A', background: '#F4F6FA',
-      heading: 'For <span style="color: #C8243A">Healthcare Professionals</span>',
+    { key: 'professionals', id: 'for-healthcare-professionals', number: 'III', numberColor: '#14213D', background: '#F4F6FA',
+      heading: 'For <span style="color: #14213D">Healthcare Professionals</span>',
       description: 'Clinical and professional content for pharmacists, clinicians, and other healthcare teams.',
       empty: 'Professional articles are coming soon.' }
   ];
@@ -713,29 +713,20 @@ function updateBlogIndex(allGuides) {
     const items = groups[config.key];
     let cards = '';
     if (items.length > 0) {
-      const newest = items[0];
-      const newestImg = newest.image
-        ? (newest.image.startsWith('http') || newest.image.startsWith('/') ? newest.image : '/' + newest.image)
-        : '/blog/og-share.jpg?v=7';
-      const newestMeta = (newest.category || 'HEALTHCARE SEO').toUpperCase() + ' · ' + formatDateShort(newest.date) + ' · ' + newest.readMinutes + ' MIN READ';
-      const featuredHtml = '<a class="feat" href="/blog/' + escHtml(newest.slug) + '/">' +
-        '<div class="feat-img"><img src="' + escHtml(newestImg) + '" width="1600" height="900" alt="' + escHtml(newest.image_alt || newest.title) + '"><span class="feat-badge">NEW GUIDE</span></div>' +
-        '<div class="feat-body"><small class="meta">' + escHtml(newestMeta) + '</small>' +
-        '<h3>' + escHtml(newest.title) + '</h3><p>' + escHtml(newest.description || '') + '</p>' +
-        '<span class="pill">Read the guide <span aria-hidden="true">→</span></span></div></a>';
-      const older = items.slice(1);
-      const olderGridHtml = older.length > 0
-        ? '\n<div class="grid3" style="margin-top: 22px">\n' + older.map(p => {
-            const meta = (p.category || 'HEALTHCARE SEO').toUpperCase() + ' · ' + formatDateShort(p.date) + ' · ' + p.readMinutes + ' MIN READ';
-            const cardImg = p.image ? (p.image.startsWith('http') || p.image.startsWith('/') ? p.image : '/' + p.image) : '/blog/og-share.jpg?v=7';
-            return '<article class="card"><img src="' + escHtml(cardImg) + '" width="1280" height="720" alt="' + escHtml(p.image_alt || p.title) + '" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; margin-bottom: 14px"><small class="meta">' + escHtml(meta) + '</small><h3>' + escHtml(p.title) + '</h3><p>' + escHtml(p.description || '') + '</p><a href="/blog/' + escHtml(p.slug) + '/" style="margin-top: auto; padding-top: 10px">Read the guide →</a></article>';
-          }).join('\n') + '\n</div>'
-        : '';
-      cards = featuredHtml + olderGridHtml;
+      cards = '<div class="grid3">\n' + items.map((p, i) => {
+        const meta = (p.category || 'HEALTHCARE SEO').toUpperCase() + ' · ' + formatDateShort(p.date) + ' · ' + p.readMinutes + ' MIN READ';
+        const cardImg = p.image ? (p.image.startsWith('http') || p.image.startsWith('/') ? p.image : '/' + p.image) : '/blog/og-share.jpg?v=7';
+        const badge = i === 0 ? '<span class="feat-badge">NEW GUIDE</span>' : '';
+        return '<a class="card cat-' + config.key + '" href="/blog/' + escHtml(p.slug) + '/">' +
+          '<span class="card-img"><img src="' + escHtml(cardImg) + '" width="1280" height="720" alt="' + escHtml(p.image_alt || p.title) + '" loading="lazy">' + badge + '</span>' +
+          '<span class="card-body"><small class="meta">' + escHtml(meta) + '</small>' +
+          '<h3>' + escHtml(p.title) + '</h3><p>' + escHtml(p.description || '') + '</p>' +
+          '<span class="read">Read article <span aria-hidden="true">→</span></span></span></a>';
+      }).join('\n') + '\n</div>';
     } else {
       cards = '<p style="margin: 0; padding: 28px; border: 1px dashed var(--rule); border-radius: 16px; color: var(--muted); text-align: center">' + escHtml(config.empty) + '</p>';
     }
-    return '<section id="' + config.id + '" style="background: ' + config.background + '; padding: 54px 5%">' +
+    return '<section id="' + config.id + '" style="background: ' + config.background + '; padding: 44px 5%">' +
       '<div style="max-width: 1180px; margin: 0 auto"><div class="sec-head">' +
       '<span class="sec-num" style="background: ' + config.numberColor + '">' + config.number + '</span>' +
       '<div><h2>' + config.heading + '</h2><p>' + config.description + '</p></div></div>' +
