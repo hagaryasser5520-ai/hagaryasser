@@ -30,7 +30,7 @@ const EXISTING_GUIDES = [
     image: '/blog/foundayo-vs-wegovy-pill-pharmacists/featured.jpg',
     image_alt: 'Foundayo vs Wegovy pill comparison with two tablets facing each other on deep navy background',
     readMinutes: 12,
-    modified: '2026-12-22'
+    modified: '2026-12-23'
   },
   {
     slug: 'glemway-semaglutide-cagrilintide-pharmacists',
