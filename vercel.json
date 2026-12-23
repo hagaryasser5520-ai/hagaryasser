@@ -2,8 +2,13 @@
   "redirects": [
     {
       "source": "/Hagar_Yasser_Arafa_CV.pdf",
-      "destination": "/Hagar_Yasser_Toto_CV.pdf",
+      "destination": "/blog/Hagar_Yasser_Toto_CV.pdf",
       "permanent": true
+    },
+    {
+      "source": "/Hagar_Yasser_Toto_CV.pdf",
+      "destination": "/blog/Hagar_Yasser_Toto_CV.pdf",
+      "permanent": false
     },
     {
       "source": "/services",
