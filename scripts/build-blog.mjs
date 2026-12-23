@@ -42,7 +42,7 @@ const EXISTING_GUIDES = [
     image: '/blog/glemway-semaglutide-cagrilintide-pharmacists/featured.jpg',
     image_alt: 'Glemway for pharmacists dual chamber injection pen with two medicine streams on navy',
     readMinutes: 11,
-    modified: '2026-12-22'
+    modified: '2026-12-23'
   },
   {
     slug: 'galleri-fda-approval-pharmacists',
