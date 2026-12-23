@@ -2,13 +2,8 @@
   "redirects": [
     {
       "source": "/Hagar_Yasser_Arafa_CV.pdf",
-      "destination": "/blog/Hagar_Yasser_Toto_CV.pdf",
+      "destination": "/Hagar_Yasser_Toto_CV.pdf",
       "permanent": true
-    },
-    {
-      "source": "/Hagar_Yasser_Toto_CV.pdf",
-      "destination": "/blog/Hagar_Yasser_Toto_CV.pdf",
-      "permanent": false
     },
     {
       "source": "/services",
@@ -19,6 +14,26 @@
       "source": "/services/",
       "destination": "/#services",
       "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/hagar-portrait.webp",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/blog/og-share.jpg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }
