@@ -9,6 +9,18 @@ const SITE_URL = 'https://www.hagaryasser.com';
 
 const EXISTING_GUIDES = [
   {
+    slug: 'flu-vs-covid-vs-rsv',
+    title: 'Flu vs COVID vs RSV: Symptoms and Treatment Timing',
+    fullHeadline: 'Flu vs COVID vs RSV: Symptoms, Testing, and When Treatment Changes',
+    description: 'Flu, COVID, and RSV overlap. Learn which symptoms matter, when testing helps, antiviral windows, contagious periods, vaccine timing, and red flags.',
+    category: 'For Patients',
+    date: '2026-12-24',
+    image: '/blog/flu-vs-covid-vs-rsv/featured.jpg',
+    image_alt: 'Three stylized respiratory virus particles in navy, crimson, and gold beside a home test kit and thermometer',
+    readMinutes: 19,
+    modified: '2026-12-24'
+  },
+  {
     slug: 'how-long-is-norovirus-contagious',
     title: 'How Long Is Norovirus Contagious? 48-Hour Rule',
     fullHeadline: 'How Long Is Norovirus Contagious? The 48-Hour Rule, Explained by a Pharmacist',
