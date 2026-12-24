@@ -16,7 +16,7 @@ const EXISTING_GUIDES = [
     category: 'For Patients',
     date: '2026-12-24',
     image: '/blog/how-long-is-norovirus-contagious/featured.jpg',
-    image_alt: 'How long is norovirus contagious virus facing stomach and intestines behind a gold barrier on navy',
+    image_alt: 'Illustration of how long norovirus is contagious, showing a virus blocked from the stomach and intestines by a gold barrier',
     readMinutes: 14,
     modified: '2026-12-24'
   },
