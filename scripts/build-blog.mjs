@@ -17,7 +17,7 @@ const EXISTING_GUIDES = [
     date: '2026-12-26',
     image: '/blog/tamiflu-vs-xofluza/featured.jpg',
     image_alt: 'Balance scale holding one crimson capsule against ten smaller capsules on deep navy background',
-    readMinutes: 13,
+    readMinutes: 9,
     modified: '2026-12-26'
   },
   {
