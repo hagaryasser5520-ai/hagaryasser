@@ -10,14 +10,14 @@ const SITE_URL = 'https://www.hagaryasser.com';
 const EXISTING_GUIDES = [
   {
     slug: 'khondaya-ianalumab-sjogrens-disease',
-    title: 'Khondaya (Ianalumab): Dose, Trial Results, Safety',
+    title: 'Khondaya (Ianalumab) for Sjögren\'s: Dose & Safety',
     fullHeadline: 'Khondaya (Ianalumab): First Targeted Treatment for Severe Sjögren\'s Disease',
     description: 'Khondaya (ianalumab) is the first targeted treatment for severe Sjögren\'s disease. Dose, NEPTUNUS results, side effects, and pharmacist checks.',
     category: 'For Healthcare Professionals',
     date: '2026-12-26',
     image: '/blog/khondaya-ianalumab-sjogrens-disease/featured.jpg',
-    image_alt: 'Woman profile with glowing salivary and tear glands beside labeled Khondaya injection pen on navy',
-    readMinutes: 8,
+    image_alt: 'Illustration of woman profile with glowing glands beside labeled Khondaya injection pen',
+    readMinutes: 9,
     modified: '2026-12-26'
   },
   {
