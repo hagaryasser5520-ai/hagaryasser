@@ -520,23 +520,23 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 .hero-text{display:flex;flex-direction:column;align-items:flex-start;gap:18px;min-width:0}
 .hero-text .welcome{margin:0;font:italic 700 28px/1.2 'Cormorant Garamond',Georgia,serif;color:#C8243A}
 .hero-title{margin:0;font:800 clamp(42px,5.4vw,82px)/1.04 Figtree,system-ui,sans-serif;letter-spacing:-.03em;color:#14213D;text-align:left}
-.hero-title .accent{color:#C8243A}
+.hero-title .accent{color:#14213D}
 .hero-title .amp{font-size:.92em;font-weight:800}
 .hero-text .lead-hero{font:600 22px/1.55 Figtree,system-ui,sans-serif;color:#14213D;max-width:680px}
 .hero-title>span{display:block}
 .floatwords{display:flex;flex-wrap:wrap;gap:10px 22px;margin:2px 0}
 .floatwords span{font:italic 700 27px/1.15 'Cormorant Garamond',Georgia,serif;color:#C8243A;white-space:nowrap}
-.floatwords span:nth-child(even){color:#14213D;rotate:-2deg}
+.floatwords span:nth-child(even){color:#C8243A;rotate:-2deg}
 .floatwords span:nth-child(odd){rotate:1.5deg}
-.hero-side{display:flex;justify-content:stretch;align-self:start;width:100%}
-.hero-side .photocard{flex-direction:column;align-items:stretch;gap:0;max-width:none;width:100%;padding:0;overflow:hidden;border-radius:18px}
-.hero-side .photocard img{width:100%;height:clamp(430px,40vw,580px);border-radius:0;border:0;object-fit:cover;object-position:50% 16%}
-.hero-side .photocard>span{padding:18px 22px 20px}
-.hero-side .photocard .nm{font:800 26px/1.15 Figtree,system-ui,sans-serif;letter-spacing:-.02em}
-.hero-side .photocard .rl{font-size:16px;margin-top:4px}
-.teaser .wrap{display:grid;grid-template-columns:minmax(260px,320px) minmax(0,1fr);gap:44px;align-items:center}
+.hero-side{display:flex;justify-content:center;align-self:start;width:100%}
+.hero-side .photocard{flex-direction:column;align-items:stretch;gap:0;width:min(100%,460px);padding:22px 22px 0;background:#14213D;border:0;border-radius:10px;overflow:hidden;rotate:1.6deg;box-shadow:0 30px 50px -28px rgba(20,33,61,.55)}
+.hero-side .photocard img{width:100%;height:clamp(320px,30vw,430px);border-radius:6px;border:0;object-fit:cover;object-position:50% 16%}
+.hero-side .photocard>span{padding:20px 4px 24px;text-align:center}
+.hero-side .photocard .nm{font:italic 700 30px/1.15 'Cormorant Garamond',Georgia,serif;color:#FFFFFF;letter-spacing:0}
+.hero-side .photocard .rl{font-size:15px;margin-top:5px;color:#F3C77A}
+.teaser .wrap{display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);gap:56px;align-items:center;max-width:1240px}.teaser h2{font-size:clamp(44px,4.6vw,64px)}.teaser-points{list-style:none;margin:22px 0 6px;padding:0;display:grid;gap:16px}.teaser-points li{position:relative;padding-left:30px;font-size:20px;line-height:1.6;color:var(--text)}.teaser-points li::before{content:"";position:absolute;left:2px;top:11px;width:11px;height:11px;border-radius:50%;background:#C8243A}.teaser-points b{color:#14213D}
 .teaser-photo{width:100%;height:430px;object-fit:cover;object-position:50% 18%;border-radius:18px;display:block;box-shadow:0 22px 36px -28px rgba(20,33,61,.5)}
-@media(max-width:900px){.hero-cols{grid-template-columns:1fr;gap:36px}.hero-side{justify-content:flex-start}.hero-side .photocard img{height:460px}.teaser .wrap{grid-template-columns:1fr;gap:28px}.teaser-photo{max-width:none;height:380px}.hero-text .lead-hero{font-size:20px}}
+@media(max-width:900px){.hero-cols{grid-template-columns:1fr;gap:36px}.hero-side{justify-content:flex-start}.hero-side .photocard{width:min(100%,420px)}.hero-side .photocard img{height:380px}.teaser .wrap{grid-template-columns:1fr;gap:28px}.teaser-photo{max-width:none;height:380px}.hero-text .lead-hero{font-size:20px}}
 </style>
 </head>
 <body>
@@ -556,7 +556,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 <p class="welcome">Welcome to Toto Territory</p>
 <h1 class="hero-title"><span><span class="accent">Medical</span> Content Specialist</span><span><span class="amp">&amp;</span> <span class="accent">SEO</span> Strategist</span></h1>
 <p class="lead-hero">It's Hagar Toto, a Doctor of Pharmacy with better handwriting than most prescriptions. I write websites, blogs and SEO/AEO plans for pharmacies, clinics, dental practices and health brands, so patients find you on Google and in AI answers.</p>
-<div class="floatwords" aria-label="Who I write for"><span>pharmacies</span><span>clinics</span><span>dental practices</span><span>wellness brands</span><span>healthtech brands</span></div>
+<div class="floatwords" aria-label="Who I write for"><span>pharmacies</span><span>clinics</span><span>dental practices</span><span>healthtech brands</span></div>
 <div style="width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 12px; margin-top: 6px">
 <div style="width: 100%; display: flex; align-items: center; gap: 12px; background: #FFFFFF; border: 1px solid #DDE2EC; border-radius: 999px; padding: 14px 24px; min-height: 58px; box-sizing: border-box; text-align: left; box-shadow: 0 16px 30px -22px rgba(20,33,61,.5)">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A5570" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5l5 5"></path></svg>
@@ -715,8 +715,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px dashed va
 <div>
 <p class="eyebrow2">ABOUT</p>
 <h2>So, who's Toto?</h2>
-<p>Books came first, then pharmacy: six years at Alexandria University and three behind the counter, learning how medicines work and how to explain them so people can follow along. Now the two meet, in content for healthcare brands and in Search Console reports I read for fun. Yes, really.</p>
-<p>My faculty honored me at graduation for the work beyond the classroom, including the AI and content work that now runs this site.</p>
+<ul class="teaser-points">
+<li><b>Books came first, then pharmacy.</b> Six years at Alexandria University, learning how medicines work.</li>
+<li><b>Three years behind the counter,</b> learning how to explain them so people can actually follow along.</li>
+<li><b>Now the two meet:</b> content for healthcare brands, plus Search Console reports I read for fun. Yes, really.</li>
+<li><b>My faculty honored me at graduation</b> for the work beyond the classroom, including the AI and content work that now runs this site.</li>
+</ul>
 <div class="chips"><span>PharmD, Alexandria University</span><span>3 years behind the counter</span><span>Patient education</span><span>Arabic and English</span></div>
 <div class="actions">
 <a class="btn solid" href="/about/">Meet me properly</a>
