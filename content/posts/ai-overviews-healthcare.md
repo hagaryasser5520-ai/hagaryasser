@@ -316,7 +316,7 @@ details[open] .faq-chevron{transform:rotate(180deg)}
             Patient habits outside Google shifted just as fast. OpenAI reported in 2026 that more than 230 million people ask health questions in ChatGPT every week, and a <a href="https://www.techtarget.com/healthtechnology/news/366637406/OpenAI-expands-ChatGPT-Health" target="_blank" rel="noopener noreferrer" class="inline-link">TechTarget report citing KFF survey data</a> notes roughly 29% of U.S. adults use AI tools to answer medical questions. And doctors see it firsthand: over 80% of physicians now use AI in professional workflows according to the American Medical Association.
           </p>
           <p>
-             losing low-intent out-of-state readers isn't a business crisis for a neighborhood pharmacy or dental office. Someone in another state searching "amoxicillin side effects" was never going to transfer refills to your counter anyway. The real risk is letting invisible local pages keep you out of the neighborhood recommendations AI tools give nearby patients.
+             Losing low-intent out-of-state readers isn't a business crisis for a neighborhood pharmacy or dental office. Someone in another state searching "amoxicillin side effects" was never going to transfer refills to your counter anyway. The real risk is letting invisible local pages keep you out of the neighborhood recommendations AI tools give nearby patients.
           </p>
 
           <h2 id="queries-that-convert">Which Patient Searches Still Drive Clicks in an AI Overviews Healthcare Strategy?</h2>
