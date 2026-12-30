@@ -5,7 +5,7 @@ const ROOT = process.cwd();
 const POSTS_DIR = path.join(ROOT, 'content', 'posts');
 const BLOG_INDEX_PATH = path.join(ROOT, 'blog', 'index.html');
 const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
-const SITE_URL = 'https://www.hagaryasser.com';
+const SITE_URL = 'https://www.hagartoto.com';
 
 const EXISTING_GUIDES = [
 
@@ -343,7 +343,7 @@ function formatInline(text) {
   });
   s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, url) => {
     const href = url.trim();
-    const isExt = /^https?:\/\//i.test(href) && !href.includes('hagaryasser.com');
+    const isExt = /^https?:\/\//i.test(href) && !href.includes('hagartoto.com') && !href.includes('hagaryasser.com');
     const attrs = isExt ? ' target="_blank" rel="noopener noreferrer"' : '';
     return `<a href="${escHtml(href)}"${attrs} class="inline-link">${label}</a>`;
   });

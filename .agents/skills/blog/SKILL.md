@@ -50,10 +50,10 @@ The message gives: `slug`, `title`, `excerpt`, `category`, `date` (display | ISO
      (date in the meta line in capitals, e.g. `DEC 19, 2026`; escape `&` as `&amp;`).
    - If the page's `<style>` has no `.feat+.feat` rule, add `.feat+.feat{margin-top:18px}` just before `</style>`.
    - In the chip `<a class="chip" href="#guides">SEO guides <b>N</b></a>`, add 1 to N.
-   - In the page's JSON-LD `"blogPost"` array, add `{"@type": "BlogPosting", "headline": "TITLE", "url": "https://www.hagaryasser.com/blog/SLUG/", "image": "https://www.hagaryasser.com/blog/SLUG/featured.jpg", "datePublished": "YYYY-MM-DD", "author": {"@type": "Person", "name": "Hagar Yasser Toto"}}` as the first item. Keep the JSON valid.
+   - In the page's JSON-LD `"blogPost"` array, add `{"@type": "BlogPosting", "headline": "TITLE", "url": "https://www.hagartoto.com/blog/SLUG/", "image": "https://www.hagartoto.com/blog/SLUG/featured.jpg", "datePublished": "YYYY-MM-DD", "author": {"@type": "Person", "name": "Hagar Yasser Toto"}}` as the first item. Keep the JSON valid.
 
 6. **Sitemap:** if `sitemap.xml` exists and has no `/blog/<slug>/`, add
-   `<url><loc>https://www.hagaryasser.com/blog/<slug>/</loc><lastmod>YYYY-MM-DD</lastmod></url>` before `</urlset>`. For an update, change that URL's `<lastmod>` to today.
+   `<url><loc>https://www.hagartoto.com/blog/<slug>/</loc><lastmod>YYYY-MM-DD</lastmod></url>` before `</urlset>`. For an update, change that URL's `<lastmod>` to today.
 
 7. **Publish:**
    ```
@@ -63,4 +63,4 @@ The message gives: `slug`, `title`, `excerpt`, `category`, `date` (display | ISO
    ```
    (Only add the files that exist and changed.)
 
-8. **Report** in Arabic, short: "اتنشر ✅" + `https://www.hagaryasser.com/blog/<slug>/` + "استني دقيقة وافتحيه". If anything failed, say what in one or two lines.
+8. **Report** in Arabic, short: "اتنشر ✅" + `https://www.hagartoto.com/blog/<slug>/` + "استني دقيقة وافتحيه". If anything failed, say what in one or two lines.

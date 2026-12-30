@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.hagaryasser.com/sitemap.xml
+Sitemap: https://www.hagartoto.com/sitemap.xml
