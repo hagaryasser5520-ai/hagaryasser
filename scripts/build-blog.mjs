@@ -27,7 +27,7 @@ const EXISTING_GUIDES = [
 
     image_alt: 'Calendar page turning to a new year beside medicine bottles, inhaler, and injection pen with price tags',
 
-    readMinutes: 8,
+    readMinutes: 11,
 
     modified: '2026-12-29'
 
