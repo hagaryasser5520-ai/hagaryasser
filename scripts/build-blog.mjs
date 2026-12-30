@@ -8,6 +8,18 @@ const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
 const SITE_URL = 'https://www.hagartoto.com';
 
 const EXISTING_GUIDES = [
+  {
+    slug: 'dental-blog-topics',
+    title: 'Dental Blog Topics That Get Clicks: Real Practice Data',
+    fullHeadline: 'Dental Blog Topics That Get Clicks: What One Practice\'s Search Data Showed',
+    description: 'Which dental blog topics earn clicks? Three months of real Search Console data from one US practice, plus a simple way to pick your next five posts.',
+    category: 'Medical Writing & Healthcare SEO',
+    date: '2026-12-30',
+    image: '/blog/dental-blog-topics/featured.jpg',
+    image_alt: 'Dental chair and implant line drawing on navy with search topic cards for implant cost, tooth pain at night, and Invisalign vs braces',
+    readMinutes: 9,
+    modified: '2026-12-30'
+  },
 
   {
 
