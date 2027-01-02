@@ -268,7 +268,8 @@ const EXISTING_GUIDES = [
     date: '2026-12-21',
     image: '/blog/ada-standards-of-care-2027-pharmacists/featured.jpg',
     image_alt: 'Pharmacist reviewing diabetes care guidance on a laptop beside a glucose monitor and insulin pen',
-    readMinutes: 11
+    readMinutes: 12,
+    modified: '2027-01-02'
   },
   {
     slug: 'ai-overviews-healthcare',
